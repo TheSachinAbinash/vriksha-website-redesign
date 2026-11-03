@@ -1,0 +1,2408 @@
+[
+  {
+    "source": "https://www.vriksha.co.in/homepage/categories/brass-idols-on-gold-metal-vertical.webp",
+    "path": "assets/images/homepage/categories/brass-idols-on-gold-metal-vertical.webp",
+    "bytes": 292696,
+    "sha256": "024596b465346dcd9a5c126c812cd919d2cf17c792c8330158e7a4c1f98a22ee"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/categories/brass-idols-on-silk-vertical.webp",
+    "path": "assets/images/homepage/categories/brass-idols-on-silk-vertical.webp",
+    "bytes": 258856,
+    "sha256": "73f6e651da47ee22fae5d73d45a46a3350b9c56ac68ef6740c7b077e1197f868"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/categories/brass-on-solid-wood-vertical.webp",
+    "path": "assets/images/homepage/categories/brass-on-solid-wood-vertical.webp",
+    "bytes": 186728,
+    "sha256": "54532f6fcfae4ab4e428650df27121b4f6274314ca286ec7083d8ec87bc1dd81"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/categories/gold-metalart-vertical.webp",
+    "path": "assets/images/homepage/categories/gold-metalart-vertical.webp",
+    "bytes": 189092,
+    "sha256": "83427d27713a8cec3602fc6504811d078f5d90e40a59891a4f1cb947b5147374"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/categories/indian-art-on-prabhavali-vertical.webp",
+    "path": "assets/images/homepage/categories/indian-art-on-prabhavali-vertical.webp",
+    "bytes": 204144,
+    "sha256": "531f4c595ce5c6a3244f11aa42158f179fbab15fae06fc756229d969408fc5dd"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/categories/mementos-vertical.webp",
+    "path": "assets/images/homepage/categories/mementos-vertical.webp",
+    "bytes": 146610,
+    "sha256": "c165d77bfac7e72107eea9ca9f120dc2ad90380632c02487ed29c3583045952e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/categories/pooja-room-series-vertical.webp",
+    "path": "assets/images/homepage/categories/pooja-room-series-vertical.webp",
+    "bytes": 172062,
+    "sha256": "354ef62443f6f091f38648acfd28a56a046c173af2efa766353c1e0b7fa89c6f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/categories/serving-trays-vertical.webp",
+    "path": "assets/images/homepage/categories/serving-trays-vertical.webp",
+    "bytes": 139322,
+    "sha256": "ad648b3308c7e5ba131df21cd76d910b41414b32d8bf1c9282121b4f8006cb19"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/contact-image.webp",
+    "path": "assets/images/homepage/contact-image.webp",
+    "bytes": 17344,
+    "sha256": "910cf826ea9d4c51549cfcfc24774f5bdba431d0a5108d7a23381ec3f23b8bbf"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/contact-vriksha-logo.webp",
+    "path": "assets/images/homepage/contact-vriksha-logo.webp",
+    "bytes": 10648,
+    "sha256": "6b09fbdbc7740b1c70a2a8fda5ff1684dcf9a8c3fcb2813b0fed043ba45e9987"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/final1.webp",
+    "path": "assets/images/homepage/final1.webp",
+    "bytes": 147144,
+    "sha256": "00ca267656692059eab1a6b2b9e13de434217a8f995aa2f323f5e7bd9491d91e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/final2.webp",
+    "path": "assets/images/homepage/final2.webp",
+    "bytes": 201912,
+    "sha256": "b4c48c050fd913ca33d1e64f5675c8b662a8638ecf7ff0cda891641407f87553"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/final4.webp",
+    "path": "assets/images/homepage/final4.webp",
+    "bytes": 217250,
+    "sha256": "ac12965f3d3f9d3ecf11c742e608a7fbcd6b55f794879e75e7131b6ccf78643a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/hero7.webp",
+    "path": "assets/images/homepage/hero7.webp",
+    "bytes": 164824,
+    "sha256": "92c4ab957d7e784d613ffef4bf112b0523bd5155f003865ca904f6dbd576f243"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/hero8.webp",
+    "path": "assets/images/homepage/hero8.webp",
+    "bytes": 152114,
+    "sha256": "d9157448f76f70b6901a5d3b80293c8d1725cd85be9abe6e280914c529d5be40"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/logo.webp",
+    "path": "assets/images/homepage/logo.webp",
+    "bytes": 40066,
+    "sha256": "0f7f93e3723aeebc211d788e73f46fe695685bd021db9a349de42a87b34b2a48"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/logo2.webp",
+    "path": "assets/images/homepage/logo2.webp",
+    "bytes": 16678,
+    "sha256": "7de2e498df6bbc035ba4af7c6971c64403269b81f53d4beea57e6e84e01e4f06"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/mobile/brass-decor-mobile-version.webp",
+    "path": "assets/images/homepage/mobile/brass-decor-mobile-version.webp",
+    "bytes": 120924,
+    "sha256": "f6f43f1d2d573d85920554cbef0d7f6c4c947f6232ddc6424eb5fc5ab4bf5095"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/mobile/gold-metal-brass.webp",
+    "path": "assets/images/homepage/mobile/gold-metal-brass.webp",
+    "bytes": 120872,
+    "sha256": "5e918653916ba14b530b0c543ba81ef51e852ad722c806f8129d564c712c1a87"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/mobile/gold-metal-mobile-version.webp",
+    "path": "assets/images/homepage/mobile/gold-metal-mobile-version.webp",
+    "bytes": 157488,
+    "sha256": "823e1266fcaa7ce65698c6dad50cf9aac3c8429f9ce1e4ad5d45ba57123f310c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/mobile/mementos.webp",
+    "path": "assets/images/homepage/mobile/mementos.webp",
+    "bytes": 139906,
+    "sha256": "0d0be48ce6411c0d4926e21f835d233f9786846c74a6a171af42b388fcb1b3b8"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/mobile/prabhavali.webp",
+    "path": "assets/images/homepage/mobile/prabhavali.webp",
+    "bytes": 112570,
+    "sha256": "83d982deb9d9df4f4962b9b36ff5fc5a0c11e2c0d4c4dd740618134fa1c96c35"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/office1.webp",
+    "path": "assets/images/homepage/office1.webp",
+    "bytes": 28200,
+    "sha256": "24ce9185693c1ad2c58e979d232f070e1998929c68d052e6ec899dbc96cea6cc"
+  },
+  {
+    "source": "https://www.vriksha.co.in/homepage/our-products.webp",
+    "path": "assets/images/homepage/our-products.webp",
+    "bytes": 52370,
+    "sha256": "32db79cb126320a8f00d65687f5434e6afc7a0438f0aa9ddec8dbd7bc8cf202d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/logo-dark.webp",
+    "path": "assets/images/logo-dark.webp",
+    "bytes": 29394,
+    "sha256": "963b5f41636e8f4cca7a194d7ebccfb07c2bb2fdd911a87cea9697ef54763165"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/2-brass-idols-on-gold-metal-mobile1.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/2-brass-idols-on-gold-metal-mobile1.webp",
+    "bytes": 72086,
+    "sha256": "3f8fbeccc536b64284d253e8153cda798f7bd9b46c1dd2999c0de09af761cd6a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/brass-idols-on-silk-banner1.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/brass-idols-on-silk-banner1.webp",
+    "bytes": 82468,
+    "sha256": "3d065e454e69f66b77236317a649611ae4f92e13e182484eddc4b88a4dbcb228"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/aiyappa-on-gold-16x16-01.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/aiyappa-on-gold-16x16-01.webp",
+    "bytes": 260786,
+    "sha256": "697b05fe39813331c1450719e9ae1a0a76964c9e6fbae8c2149f423622bdf43c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/apsaras-on-gold-16x16.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/apsaras-on-gold-16x16.webp",
+    "bytes": 272094,
+    "sha256": "42134dff27ae83449cde843f6841c0c1468ff5e91d1a99af69bdb3582711302e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/ashtalakshmi.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/ashtalakshmi.webp",
+    "bytes": 138242,
+    "sha256": "b95950862e22c978a0b615b0f8573374b71ae969e6bbc2c2bd67dd22d095638b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/balaji-on-gold-16x16-01.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/balaji-on-gold-16x16-01.webp",
+    "bytes": 311004,
+    "sha256": "73071dce78be3cf7e3e00403750c7b5c626e6364a4bfc144e5fda18f2753550c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/budha-on-gold-16x16-01.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/budha-on-gold-16x16-01.webp",
+    "bytes": 281932,
+    "sha256": "d0230a0bcf89177be7ebd967a780db8997045e9dec87b7e293bb6563808d4cb4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/budha-on-gold-16x16.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/budha-on-gold-16x16.webp",
+    "bytes": 141232,
+    "sha256": "01dddaa5b6921afd96100b7e137e312690336e62d3c06d9717aef8268d4fe52b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/dasavatar-20x20.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/dasavatar-20x20.webp",
+    "bytes": 213448,
+    "sha256": "283c0e93eeb59d2ff173df309b00fc5c1a2829b0fe352fabfbb44990430856b9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/dasavatar-prabhavali.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/dasavatar-prabhavali.webp",
+    "bytes": 121114,
+    "sha256": "0ddb4f60dab7421ce77fd774b33f904bd7e6ac488f2c89c05830fee41037e4e0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/dasavatar.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/dasavatar.webp",
+    "bytes": 234726,
+    "sha256": "16414d1bf59fb6707254ff774bd425b94a013a91834498c2ab9e35791fa195b9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/durga-on-gold-16x16.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/durga-on-gold-16x16.webp",
+    "bytes": 150168,
+    "sha256": "528e7ea43df7ce0217edf29213e22c2de8582febebcc99156e106450419a938d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/krishna-on-gold-16x16-01.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/krishna-on-gold-16x16-01.webp",
+    "bytes": 268588,
+    "sha256": "8657c8e4399707600cde25e29e094ef287b90cb5695fac94e077acce41e0331f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/lakshmi-on-gold-16x16-01.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/lakshmi-on-gold-16x16-01.webp",
+    "bytes": 380150,
+    "sha256": "9ff430f5c31f5e62e488102fed09fd2808d0d3b77a6919ea5fb9684d22b994fa"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/lalita-on-gold-16x16-01.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/lalita-on-gold-16x16-01.webp",
+    "bytes": 240456,
+    "sha256": "2d000ea5c2fc568ba58643be3c99169a3000255e6917210e7464bbd99779c841"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/mahavishnu-on-gold.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/mahavishnu-on-gold.webp",
+    "bytes": 184376,
+    "sha256": "388f1350fe602e1c202c99fdd7617af02660d63a8fcf3a33babf02f3cc113e11"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/musical-ganesha-on-gold-01.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/musical-ganesha-on-gold-01.webp",
+    "bytes": 133562,
+    "sha256": "b56ea5e42c392b8953c55d28f7c1fc3d94cc101218848514959dd379826f72d7"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/musical-ganesha-on-gold-16x16-01.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/musical-ganesha-on-gold-16x16-01.webp",
+    "bytes": 105580,
+    "sha256": "885e5b47a4e80ab9b13abf1d26383f6e711484f3e40f2083ca381590b99113c3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/saraswati-on-gold.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/saraswati-on-gold.webp",
+    "bytes": 285774,
+    "sha256": "1bf0df61336235483ff2940b44981e87a628fcc35214fb4827a6b8a803943fb3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/siva-on-gold-16x16-01.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/siva-on-gold-16x16-01.webp",
+    "bytes": 313304,
+    "sha256": "98276d58e4bb762be7cb3235c689e5224da2c88acb41c9eadab1d14a034977c7"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-gold-metal-art/product-images/siva-parvati-on-gold.webp",
+    "path": "assets/images/products/brass-idols-on-gold-metal-art/product-images/siva-parvati-on-gold.webp",
+    "bytes": 207422,
+    "sha256": "0facce1661e68acc21207bd3aa45f5d1fab0c400f858cc010158c416593e4f3c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/brass-idols-on-silk-banner-mobile1.webp",
+    "path": "assets/images/products/brass-idols-on-silk/brass-idols-on-silk-banner-mobile1.webp",
+    "bytes": 50304,
+    "sha256": "2f16bc8013f2c5af6d33aa9000ff905fc3582fd29ec879c5592469d08fb8a48d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/brass-idols-on-silk-banner.webp",
+    "path": "assets/images/products/brass-idols-on-silk/brass-idols-on-silk-banner.webp",
+    "bytes": 68852,
+    "sha256": "a51aeeb27d541a40fb945102fe892b05102fbf00122df06750bab7ff088911d0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/01-ganesha-face.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/01-ganesha-face.webp",
+    "bytes": 227162,
+    "sha256": "122e780cfd3396b7302707916a6ac7ae6359a5d1984803696bfabfddc582b69d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/02-ganesha-with-bell.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/02-ganesha-with-bell.webp",
+    "bytes": 205016,
+    "sha256": "c5bdc5f1684c8faf9683c7b048cf8540e5489159e637f781ad212850a34773ab"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/03-kandrishti-ganesha.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/03-kandrishti-ganesha.webp",
+    "bytes": 288282,
+    "sha256": "60bb76f489a39686a08a18834f84dff3fcc649a46f00356254e2f5fbb5eff1f0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/04-wall-hanging-ganesha.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/04-wall-hanging-ganesha.webp",
+    "bytes": 203930,
+    "sha256": "d584164d9ae1f6e09e387aa049262522b03e73aebb70bbacd53c748a794f3f78"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/05-maa-durga-big.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/05-maa-durga-big.webp",
+    "bytes": 254916,
+    "sha256": "7c2aaa101748d38275181a86473b13c90e514c099b42bcdcc17ae878c6009bad"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/06-balaji-medium.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/06-balaji-medium.webp",
+    "bytes": 257698,
+    "sha256": "22b4a86f3a8b6994b5f55d5cb843e875eb00ffb73ab39ea0c21f0906b72858a5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/07-balaji-face.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/07-balaji-face.webp",
+    "bytes": 220054,
+    "sha256": "df4cb20d6986571a6e68612dc16937320c44b27d433df19a897183cdbce801db"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/08-balaji-big.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/08-balaji-big.webp",
+    "bytes": 218652,
+    "sha256": "d86c02b708f381e548d1f775f7a4af6a818dbdcfd845f65c1bc3d44977975000"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/09-dasavatar.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/09-dasavatar.webp",
+    "bytes": 157970,
+    "sha256": "d5bfedd739e3c690eff3d0db537558c34a01bb552754791f0aa7f2eb29f20853"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/10-lamp-with-parrots.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/10-lamp-with-parrots.webp",
+    "bytes": 188580,
+    "sha256": "a4de3b2e57a68cf460153f89a2c2bf8b7a06d7040189a6dee5230854371e6b7c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/11-prabhavali.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/11-prabhavali.webp",
+    "bytes": 290562,
+    "sha256": "9e45226dedf0569b194f6c5355f669b969c3f29ea99a68f8f61b9cb1f6f069fe"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/12-prabhavali-with-ganesha.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/12-prabhavali-with-ganesha.webp",
+    "bytes": 304456,
+    "sha256": "06fe83f655d6bdb0b7da906d9e834fd60b5a39c52c77be2903e5923ae022a8e5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/13-prabhavali-with-krishna.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/13-prabhavali-with-krishna.webp",
+    "bytes": 253442,
+    "sha256": "3a748542068c825282eba179b6720aa7442a9103d54fca1b6c59a5ab20dd431c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/14-prabhavali-with-vel.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/14-prabhavali-with-vel.webp",
+    "bytes": 285634,
+    "sha256": "da1d84085c83aa0d096c5ce30017c41362140914d05c541564723743eedaf631"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/15-prabhavali-with-shank.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/15-prabhavali-with-shank.webp",
+    "bytes": 266514,
+    "sha256": "f9aa4ed4c8f2013fb1b8af11ec9a640326cd691b01c52c3c1bfd0dcb0baddf27"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-silk/product-images/16-prabhavali-with-chakra.webp",
+    "path": "assets/images/products/brass-idols-on-silk/product-images/16-prabhavali-with-chakra.webp",
+    "bytes": 207874,
+    "sha256": "4e0e35a38d9660fead087bb5e9b8a5149efea86b86c35176704bbafc950951e4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/3-brass-on-solid-wood-mobile1.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/3-brass-on-solid-wood-mobile1.webp",
+    "bytes": 59752,
+    "sha256": "f9bc379014758d54b336778f0ac7eeead3fe6816dceb121e3cc081bc1ecf99b0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/brass-on-solid-wood.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/brass-on-solid-wood.webp",
+    "bytes": 67918,
+    "sha256": "23ecfc61611d136a2b4bc0a19b3b9979d03d5727985000bbca203cf2d7424d2c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/aandaal.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/aandaal.webp",
+    "bytes": 208094,
+    "sha256": "8f0994fa99cb3dd373e31533a41b4a8b72101d506642af243031ff87b0c85d69"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/balaji-on-lotuss.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/balaji-on-lotuss.webp",
+    "bytes": 205500,
+    "sha256": "c460a832cacf11b59bf8b165f6dfadb4de6358ee93dcb550582425e88788c8d6"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/balaji.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/balaji.webp",
+    "bytes": 249648,
+    "sha256": "365636b17ed2daf8fcf729ebb9f527cddfe8f04c55340443def0171256705c28"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/ganesha-on-lotuss.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/ganesha-on-lotuss.webp",
+    "bytes": 265160,
+    "sha256": "87226f50c086776f0ceacd97ee74cd3007dab0ece238ea94d08c00ef42bd031e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/ganesha.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/ganesha.webp",
+    "bytes": 241378,
+    "sha256": "bfaaee878f6ce81b9b79d6c33706373234fa9ba50e4f02698789130cc1762fc7"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/hanuman.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/hanuman.webp",
+    "bytes": 218960,
+    "sha256": "618e9104f253b358f0e031f9ec35eef76697ef5373f10ee9308351bc30230365"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/kamakshi.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/kamakshi.webp",
+    "bytes": 134554,
+    "sha256": "c8b616bd9ef1a653d0750af5afdfbec776e21fcac6905423073e1bfdb6657184"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/krishna.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/krishna.webp",
+    "bytes": 208802,
+    "sha256": "1e64f8ad5c71b5b1f8622e19647e15107d44c3a8e4007de2d8065648852ad2bd"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/lakshmi-on-lotuss.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/lakshmi-on-lotuss.webp",
+    "bytes": 201388,
+    "sha256": "bf725281464f9a625e89c0d9ef973a0e9d74d285692166b46f603ede70c30f9d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/lakshmi.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/lakshmi.webp",
+    "bytes": 238518,
+    "sha256": "6f352d814ce5847aed66abacc44131f2cc1c3a9702cf7a0d601d1a1754fb69b0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/ragavendra-on-lotuss.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/ragavendra-on-lotuss.webp",
+    "bytes": 232078,
+    "sha256": "964d0e219a0bf623c318ef545443f2444148af88dca724a0856a18d69a574c53"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/saibaba.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/saibaba.webp",
+    "bytes": 161244,
+    "sha256": "2729075cb2e556171d0ad198d6e98e2de5d0b382d0bff1f76612e00722cc727e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/saraswati-on-lotuss.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/saraswati-on-lotuss.webp",
+    "bytes": 204032,
+    "sha256": "397c654e3efad99ac81eb5550323e925b373a10edc3a5b9f7962a3aa50fbd213"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/saraswati.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/saraswati.webp",
+    "bytes": 259956,
+    "sha256": "e07d606716277f27c06e1e93a8402103e810d2013cb5940e05f6256ffb8857eb"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/siva-parvati.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/siva-parvati.webp",
+    "bytes": 151730,
+    "sha256": "d4004b2d92c87aa5a52f733cdade602ceb1ea05d780c6db6703011bfb950d4d1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/subramanya-on-lotuss.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/subramanya-on-lotuss.webp",
+    "bytes": 219852,
+    "sha256": "532025ff6f42d7854972490321d6274417ff8308856c26b957c23f1f0ea1643a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/brass-idols-on-solid-wood/product-images/subramanya.webp",
+    "path": "assets/images/products/brass-idols-on-solid-wood/product-images/subramanya.webp",
+    "bytes": 213908,
+    "sha256": "2ddffccc57bb9c2e7d27de060a265d47055d4cfddf5d3b53781aadb66fbded83"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/4-gold-metalart-banner-mobile1.webp",
+    "path": "assets/images/products/gold-metal-art/4-gold-metalart-banner-mobile1.webp",
+    "bytes": 54932,
+    "sha256": "185166d95da05a8884cd6315608653f30a67c619190b8480ebed1982791fa40d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/gold-metalart-banner.webp",
+    "path": "assets/images/products/gold-metal-art/gold-metalart-banner.webp",
+    "bytes": 70324,
+    "sha256": "28268cb3c2e58b45117cb50ef9baa1fab0347bd2d2a74a5c36f9cecb02998a5c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/apsara-jaipur-palace.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/apsara-jaipur-palace.webp",
+    "bytes": 238704,
+    "sha256": "5185f9b4371fffe9a82ee345052ec5e7d0643b9d3f2593b05046bc9c065c8438"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/apsaras-on-gold-18x24.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/apsaras-on-gold-18x24.webp",
+    "bytes": 257300,
+    "sha256": "df51814330dae86dd076614427f8712c1d8994744514058e2deca5dde0f93c78"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/budha-with-tree-of-life.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/budha-with-tree-of-life.webp",
+    "bytes": 221888,
+    "sha256": "0008622a5d0172a475005a2cff812d9f26d537e8bc61a631d3ff59d891463323"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/budha.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/budha.webp",
+    "bytes": 181524,
+    "sha256": "d13b727167b94bf717dd4777a49a28783c8951cb67cfb03d0e5a730dec0ea708"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/ganesha-12x12.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/ganesha-12x12.webp",
+    "bytes": 134340,
+    "sha256": "98f2ad3c7e21e039e7bc92a22fa236c4fca42497ad7779f1c4c2cbf51a96f61b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/ganesha-on-gold.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/ganesha-on-gold.webp",
+    "bytes": 235334,
+    "sha256": "3b44e10e4efaff4ac57eb51d630f267194229789f66f63bd63adb8fb527249c3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/ganesha-on-lillies-6x6.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/ganesha-on-lillies-6x6.webp",
+    "bytes": 298368,
+    "sha256": "1c9b4513cd1c6787435b1ea08f180e7a37a96fc1e702804e02420d33eadf5bcf"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/kamakshi-on-gold-metal-6x6.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/kamakshi-on-gold-metal-6x6.webp",
+    "bytes": 231356,
+    "sha256": "11aec78f38a45f1f36244ab2b00e59960b67114e985240a875e8377721e55124"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/krishna-jaipur-palace.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/krishna-jaipur-palace.webp",
+    "bytes": 274504,
+    "sha256": "897e6e7ddf9b02ea717c5ba896a36d36b78c56cb9072fdb40e8d5d9a60c223d5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/krishna-tree-of-life.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/krishna-tree-of-life.webp",
+    "bytes": 181856,
+    "sha256": "b914f64d1758aba9eca038eb946444b1eb655c10ebb04581bb4a31b8871c7589"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/lakshmi-gold-metal.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/lakshmi-gold-metal.webp",
+    "bytes": 215192,
+    "sha256": "e04b66202dc361031a1085cbdebe8908fc7ffae9362412c25c205ff81736ddc9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/lakshmi-on-gold-metal-6x6.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/lakshmi-on-gold-metal-6x6.webp",
+    "bytes": 154034,
+    "sha256": "8338500375b32b84faac2c4a4dcd5b6496d3ea4fa742b7e129af801b544442f9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/lillies-2x2.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/lillies-2x2.webp",
+    "bytes": 169042,
+    "sha256": "033732179437141d953639661bfa3251b18e92a3eaea0f0b41975d2b128800d1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/lillies-on-gold-12x12.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/lillies-on-gold-12x12.webp",
+    "bytes": 226746,
+    "sha256": "1138af8b912d8e0405fbf24d557037609d8f8fbd62bb3423509bd4a808f32437"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/peacock.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/peacock.webp",
+    "bytes": 165570,
+    "sha256": "ad162caa23e2e3f1d23c1a7b07192e0825e93952b57263afbf19b2ba09f23af1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/photoframe-01.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/photoframe-01.webp",
+    "bytes": 297318,
+    "sha256": "fc75c2a70d0b2fed0c735289a71f17d5c7296bb2b128be9caf4a3a290b9c4423"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/photoframe-02.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/photoframe-02.webp",
+    "bytes": 289934,
+    "sha256": "1f2bf88c1c7b1c071a255fde69e5ff22c13653089033344bc2def433386a4bef"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/pichwai-gold-metal.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/pichwai-gold-metal.webp",
+    "bytes": 106252,
+    "sha256": "3a4251279292bc9e0ee088de6a017a6acdd9a15763ce46ca13adca8b3917145b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/quote.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/quote.webp",
+    "bytes": 202762,
+    "sha256": "8d6f97465d57b767a52d775aa1c6fc7bd6bdc910a157e341ca5e2bdd9cd5573a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/saraswati-on-gold-metal-6x6.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/saraswati-on-gold-metal-6x6.webp",
+    "bytes": 109324,
+    "sha256": "a0fd0d36185bbece624b36509c60ca7906f17838d94c1cbca211db3a9704729b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/saraswati.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/saraswati.webp",
+    "bytes": 211494,
+    "sha256": "65e5dc60956c0e555c8959f0c06de23ff5b68a82512041f34392f8dd46242aff"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/siva-on-gold-metal-6x6.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/siva-on-gold-metal-6x6.webp",
+    "bytes": 173128,
+    "sha256": "12325c7cef4ff22e84802e67d9245fe49a58545aca4be9a7e1a68eab9083fd6b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/sree-yantra.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/sree-yantra.webp",
+    "bytes": 154190,
+    "sha256": "2c2ae9abd3bd70cb9476a20addd2a3b3b80a798a2524e37ebb7de7557902d892"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/tree-of-life-with-cows-16x16.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/tree-of-life-with-cows-16x16.webp",
+    "bytes": 230928,
+    "sha256": "7bbb718b75138901f6fba56ca5ff31ef7f7b97177aa80999097f4d10ce69ae9c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/tree-of-life-with-cows.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/tree-of-life-with-cows.webp",
+    "bytes": 250860,
+    "sha256": "0a521e8ce17640a7fe1c99099e8b53b9945953451a2c9e251d857cb3aba1328f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/yasodha-krishna-1.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/yasodha-krishna-1.webp",
+    "bytes": 183440,
+    "sha256": "78840795c82e58050c3a39119e7ee95a0314c1823a36fb150eb6a8c5c73f3433"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/gold-metal-art/product-images/yasodha-krishna.webp",
+    "path": "assets/images/products/gold-metal-art/product-images/yasodha-krishna.webp",
+    "bytes": 184304,
+    "sha256": "e9c23344fb90d1c1b4201f0c6426c25f64b1ad59101f05ced45edab6c4589297"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali//indian-god-with-gold-on-prabhavali/indian-god-on-gold-prabhavali-banner-mobile1.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali//indian-god-with-gold-on-prabhavali/indian-god-on-gold-prabhavali-banner-mobile1.webp",
+    "bytes": 59298,
+    "sha256": "0b74c3153722e3819f734c68855b855b14b4aa3c9710c6b745665372b83f027c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali//indian-god-with-gold-on-prabhavali/indian-god-on-gold-prabhavali-banner.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali//indian-god-with-gold-on-prabhavali/indian-god-on-gold-prabhavali-banner.webp",
+    "bytes": 71534,
+    "sha256": "082722f7249a47a5062a7bf49d7f63238909c86c596e875d6aa72b5ffe23ec98"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/5-indian-art-on-prabhavali-banner-mobile1.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/5-indian-art-on-prabhavali-banner-mobile1.webp",
+    "bytes": 60094,
+    "sha256": "9990efed415880e2236ef658ce40a42ca5497a0796188dcb1c385b67356205e9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/aiyappan.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/aiyappan.webp",
+    "bytes": 213548,
+    "sha256": "1d7061daf35f9151ba58671a10183dd3de042264d9130467bee7f14688fff1f5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/alamelu-thayar.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/alamelu-thayar.webp",
+    "bytes": 213382,
+    "sha256": "1f939bb8d2062bc2b1514fc9501890f0a460400183abb4c25c89ce6f7edfe109"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/annapoorani.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/annapoorani.webp",
+    "bytes": 202202,
+    "sha256": "f161ef82e3deecdc0bd457584059ed875f3bcd8039259cb06f7a5979753a2f48"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/balathiripura-sundaar.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/balathiripura-sundaar.webp",
+    "bytes": 204592,
+    "sha256": "d5cac3c2925c76a23d3728543a6dac732882474c09108aed7f803a8b572710f1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/dakshniamurthy.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/dakshniamurthy.webp",
+    "bytes": 212392,
+    "sha256": "8182ce05c77bfd5cb57932c983e4d9fe4c0eacaaec0cb6bd9b56974b2c04e6e2"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/gajalakshmi-01.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/gajalakshmi-01.webp",
+    "bytes": 202600,
+    "sha256": "55b7b5c323176a2ddf95d3b5f65f8a8e1c431c14102b7d0d76f3e63ea76918a6"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/gajalakshmi-02.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/gajalakshmi-02.webp",
+    "bytes": 211682,
+    "sha256": "f390091c0f9428fc6117fcc80ddee387e86d18c6b291ecace5b31a2118275941"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/gajalakshmi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/gajalakshmi.webp",
+    "bytes": 164202,
+    "sha256": "020d59b45bc7b496653354c044396a97b6a0bda04db86c8a078e2a7ba6320dba"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/ganapathy-01.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/ganapathy-01.webp",
+    "bytes": 145640,
+    "sha256": "cc6349b11039a78e0635abb2972474f47c302ad14511eecff17b86bff83c0a06"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/ganapathy.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/ganapathy.webp",
+    "bytes": 171358,
+    "sha256": "c4709b6646b200a27ceb902e02966894a31eaec61a545777391175404e286e68"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/ganesha.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/ganesha.webp",
+    "bytes": 232074,
+    "sha256": "291910bea6ac8883cd62c36fccaca07b1300f5105f787ad4303fca8a4701abbc"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/govarthana.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/govarthana.webp",
+    "bytes": 196586,
+    "sha256": "d616917076e0b56fbec3b010f908d9c3f4d00322a8083dfc6325fd85d8534a19"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/grahalakshmi-01.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/grahalakshmi-01.webp",
+    "bytes": 212852,
+    "sha256": "ca9260ff4b70bccd6bf4f3082e6fe793c356eac702de4372c99f84dc46341577"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/grahalakshmi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/grahalakshmi.webp",
+    "bytes": 207732,
+    "sha256": "766f2e49a38731b544b8296ac9f38e215a1c9d7dc04c28ee7dd3d67c7f1bb92d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/hanuman-01.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/hanuman-01.webp",
+    "bytes": 198776,
+    "sha256": "129c6822773eca59d14cf08b4a4f51919047d8574f398e93e33163fba5811a1b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/hanuman-02.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/hanuman-02.webp",
+    "bytes": 197534,
+    "sha256": "5b668d6a155af82ffdc04fbd4b9bc7e21ce25353fa6f34424fb6144d51e59249"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/hanuman-03.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/hanuman-03.webp",
+    "bytes": 197866,
+    "sha256": "095525418a12e826beb3a9e236fae30be941249891d7fa01361fb3631d4000a0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/indian-god-on-prabhavali-banner-mobile1.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/indian-god-on-prabhavali-banner-mobile1.webp",
+    "bytes": 51666,
+    "sha256": "4c0ecb0dbdda5ec521f69189600141e5c4019f816c5fc3af199346c6e786f3f1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/indian-god-on-prabhavali-banner.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/indian-god-on-prabhavali-banner.webp",
+    "bytes": 72298,
+    "sha256": "dc4ec755103f51e808d91ab6aa029bf697fd7431b6b4ccd977e99c34427483c3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/kamakshi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/kamakshi.webp",
+    "bytes": 207044,
+    "sha256": "c99e0f5666c684776665d6ca6ba6824cae7604957133edd2fd1972e15cde6ce8"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/krishna-01.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/krishna-01.webp",
+    "bytes": 215964,
+    "sha256": "1ade5e14eff6960b7af40389379c4670d7673e62fd85376e4c9505405fcd061c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/krishna-02.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/krishna-02.webp",
+    "bytes": 208998,
+    "sha256": "b5d8712ae37be21e33aa7238bf6ca738ec2bb1e5d14dea00c8e0735b4833b5aa"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/krishna-03.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/krishna-03.webp",
+    "bytes": 205088,
+    "sha256": "13b84d4ead2bc18b6aea2bf2e3b67816a2523aaf5455d35415bf54009c2a0a33"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/kubera-lakshmi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/kubera-lakshmi.webp",
+    "bytes": 219888,
+    "sha256": "6d066e9e045f9e32b1f8dc3f5a473f7fe2378594e168d25ee2dc8679624c3612"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/lakshmi-narasimha.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/lakshmi-narasimha.webp",
+    "bytes": 214894,
+    "sha256": "2cf2645a7e1c2fe2f59c1a920e1a31e2ad056ec6382849b54f8f301465012dde"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/lakshmi-saras-ganesh.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/lakshmi-saras-ganesh.webp",
+    "bytes": 168474,
+    "sha256": "d439b41cfd682ddcac5caee21509980d3935014566ecc912efa46dbad0df0598"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/lakshmi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/lakshmi.webp",
+    "bytes": 212978,
+    "sha256": "e614b5cb4b0937d93448bcebe7e38f0250c6ed21aec14ca00e43acf6a32b7c94"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/lalitha-01.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/lalitha-01.webp",
+    "bytes": 168674,
+    "sha256": "765be67b91ea370a860f36afc3c6140452f61b47de781854c7e12da0946660ec"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/lalitha.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/lalitha.webp",
+    "bytes": 204682,
+    "sha256": "83b14fef68c07b91f2bfb4c7404d54f1148f1aff1fa4f76d83c7b01621f09a45"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/mahaperiyava.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/mahaperiyava.webp",
+    "bytes": 200184,
+    "sha256": "c0ba1d83ad4d262cc081e0fbddce2c8adf810d5b3d9012acecdab45d27d896a9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/meenakshi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/meenakshi.webp",
+    "bytes": 163400,
+    "sha256": "b69c018d4be9b13532b34ade1a0830496c269db9c357cb6743523fba0bbb76b9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/mookambika.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/mookambika.webp",
+    "bytes": 214804,
+    "sha256": "8e719cb0b09e54e069c0c678dbba8f214fe54ddf15be31a6dfcb241b62ab0676"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-01.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-01.webp",
+    "bytes": 210298,
+    "sha256": "54bcc8866dfcb488537784993fb2fb4b5264f0ba37a7d8ad67e4951b169cf533"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-02.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-02.webp",
+    "bytes": 206912,
+    "sha256": "5038e486ac81900cba10b7c90620e4ce12e81db33b49c36dfa99d2bcf12e17a2"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-03.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-03.webp",
+    "bytes": 206532,
+    "sha256": "5e8e52a41caadc2abe02b503159791fbe99a333d67b5286de46a32dd41709048"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-04.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-04.webp",
+    "bytes": 207240,
+    "sha256": "f8594ec27b1b658f1e4520e556d58fece01104d2615aafbede98fe458891d8b2"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-05.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-05.webp",
+    "bytes": 201326,
+    "sha256": "d189293ddd0dc980f8f22fe9af172bb15f02c61dbc9de6149e8a3b8fcc77ad0b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-06.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-06.webp",
+    "bytes": 202842,
+    "sha256": "72c26d662215dcb07ed142615e9833d82f031772af9ac4465a0262d48ba363ab"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/nataraja.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/nataraja.webp",
+    "bytes": 207166,
+    "sha256": "9b2c33e016a3ea840a12e3daa4775d99876cf395c0f74fc930795b157ebbdc59"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/radhakrishna.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/radhakrishna.webp",
+    "bytes": 205320,
+    "sha256": "65ff1fa7f7fc6960f9ddc6f877df699320e31cb3294452eca8d4338f013a6361"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/ram-lalla.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/ram-lalla.webp",
+    "bytes": 200376,
+    "sha256": "e8720150b378ccb3daf2813c8d12c698b48b20cecd67476e74e229ab6da13010"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/ramdarbar-01.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/ramdarbar-01.webp",
+    "bytes": 240182,
+    "sha256": "463f6f478ca943e41b661e1c3c4712304321ffe2db5a2c7c950f47869d9bcc46"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/ramdarbar.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/ramdarbar.webp",
+    "bytes": 211656,
+    "sha256": "8fb66bb1ba8feb88b3abb55c5faa09be2f5a512fb10bcd525c1055e13ee2cebe"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/rammdarbar-02.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/rammdarbar-02.webp",
+    "bytes": 223402,
+    "sha256": "c308bd319056767fcd8300d68cccce64bb1f40521222a7eb37c23b8d24750dbd"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/sainath.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/sainath.webp",
+    "bytes": 209848,
+    "sha256": "6afa3c00894e7445fb8c959783cb0d79cdc4e26ca52475cc396097b4f92f9c51"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/saraswathi-02.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/saraswathi-02.webp",
+    "bytes": 207550,
+    "sha256": "c0a4befce9d28fc07b16d64000c9dd69381ea2d399a5324b2755d3fc142edff3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/saraswathi-03.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/saraswathi-03.webp",
+    "bytes": 234420,
+    "sha256": "ba2a4cdf92e88de45973faf84d4ac8a9ca91d1c149d9027e2a01f0820ba40cc0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/saraswathi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/saraswathi.webp",
+    "bytes": 213476,
+    "sha256": "6184ca1ac44c355c9e8cb45a2477bc64c7da9bf1c6d6fd6f38a1a2d8eb76ab32"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/shiva-on-rishabam.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/shiva-on-rishabam.webp",
+    "bytes": 221512,
+    "sha256": "938c6881fc5cf3059daf596c0f2a8fa5e6fde20294c995ca344efc8e02abeb84"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/shyamala.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/shyamala.webp",
+    "bytes": 211670,
+    "sha256": "b1fcfc726cba25502ccf8b16bc523d8c6d8ea8e890ded8e7f612881c0babac8a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/sivaparivar-01.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/sivaparivar-01.webp",
+    "bytes": 208442,
+    "sha256": "cfe1eec08807086e1d1cdbe99f87caaf476a506500b9e0dd9edb6949ae134048"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/sivaparivar.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/sivaparivar.webp",
+    "bytes": 208734,
+    "sha256": "ba5e2993b3d3cc2cc1b6b3e7265e0cbfac4f40fe70d8792cca4bc8260c3053bf"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/thumb-indian-gods-on-prabhavali-and-silk-series.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/thumb-indian-gods-on-prabhavali-and-silk-series.webp",
+    "bytes": 33704,
+    "sha256": "6424a0590c3cc422e41a09f033aed829cc3718b6936a041c1a27e6094d0b9c47"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/tirupati-balaji.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/tirupati-balaji.webp",
+    "bytes": 217998,
+    "sha256": "2781760b8ff1d102f88175334a71fb13086932023032f43568a5969740fa0610"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/gods-on-prabhavali/venkateswara.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/gods-on-prabhavali/venkateswara.webp",
+    "bytes": 222256,
+    "sha256": "8a8be73af1cc117d04b92360e988a4ed9075c502135a102e914faed766887a75"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/aandaal.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/aandaal.webp",
+    "bytes": 214894,
+    "sha256": "1981857888f3681d462bbe923e70dadeecaee5950fa594c196278b0c527a82f6"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/aiyappa.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/aiyappa.webp",
+    "bytes": 200014,
+    "sha256": "5eb8c554e277bfdced12aa15b2ea12496a3a67acddf1203a53c9ddc6ed737ae2"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/alamelu.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/alamelu.webp",
+    "bytes": 198410,
+    "sha256": "958a4eca4c7d8a83812713de04535f7c6605ed4d2df710356463057a6c1d6ef3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/annalakshmi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/annalakshmi.webp",
+    "bytes": 198792,
+    "sha256": "e0976cd82a8641516ee91f7ad54bdb5aef5d0db981c4b118fb79bbccf108c3c7"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/balaji.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/balaji.webp",
+    "bytes": 220716,
+    "sha256": "66e66741f8047df4c31beca5aa1adf10873adea2889e641659a53d274a5afc9a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/balambal.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/balambal.webp",
+    "bytes": 188546,
+    "sha256": "c965dea8e043c604e9139bb1311645af8e69f73e73eb1143a93fbf3151eda05c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/ganesha.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/ganesha.webp",
+    "bytes": 200744,
+    "sha256": "73baa9032f4cee8fcc6a890b9ab20223309fa059c9eb621d22c66a8279c2d089"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/gowri-ganesha.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/gowri-ganesha.webp",
+    "bytes": 200162,
+    "sha256": "a367595d9a777b97fc6be089b15f68b896b84d27a52fc81e8e86f770b62727f4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/hanuman.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/hanuman.webp",
+    "bytes": 195334,
+    "sha256": "6079dabe509d657d4625b2534069b150d85261cc0ec9f7a2d6defd79c602fa10"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/kamadenu.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/kamadenu.webp",
+    "bytes": 250436,
+    "sha256": "beddd2d87b597d0ebd06c7902cbc66564e0fa185de922b733a480cafb26eb5c1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/krishna.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/krishna.webp",
+    "bytes": 208464,
+    "sha256": "cc0a263948e834453aba34ce87ba92210bc6bb233dd88b6f38d88fa09b92ac21"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/lalita.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/lalita.webp",
+    "bytes": 204356,
+    "sha256": "dbb28133d0f120f25ef4d90749f3de086a1ab5510110e94c5183c4af2f10f545"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/maa-durga.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/maa-durga.webp",
+    "bytes": 225218,
+    "sha256": "20161743340335d261e2aab55cab086ce09c2ed045932dd5657d600089b99ff6"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/mahalakshmi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/mahalakshmi.webp",
+    "bytes": 207184,
+    "sha256": "d936ba01e960881987be9e148e7f968c539d8bd8d77ca1574f07fdcfd2e42f15"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/mahaperiava.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/mahaperiava.webp",
+    "bytes": 189718,
+    "sha256": "40848a3ded41188c919b769118dd291989794403fe306400a32a8f4b1db8e651"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/mookambika.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/mookambika.webp",
+    "bytes": 201200,
+    "sha256": "b827fac399eecd46beb10951ea98da9320ce2b729f0fe7ab094a1daec5ce988c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/murruawith-consorts.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/murruawith-consorts.webp",
+    "bytes": 218498,
+    "sha256": "88cb8f30c12306e7260205587054e0d590f55a9510b258df75ad99627faa94d4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/murugan.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/murugan.webp",
+    "bytes": 209916,
+    "sha256": "42966fe7efac573b71b022990d1476f0ab86ecd4961b81bc136a38a5fa1b6b44"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/sainath.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/sainath.webp",
+    "bytes": 198852,
+    "sha256": "2517085578522cf4f602b991d1448755224bfafda1f062433998d8eb4cace51b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/sarada.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/sarada.webp",
+    "bytes": 213596,
+    "sha256": "bc316ecf47194bdb5436efb24af49392eb930dd32dce1274010d4682086e8bcc"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/saraswati.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/saraswati.webp",
+    "bytes": 194392,
+    "sha256": "2aadbac7ca183c7d64058d83e0dd66c75d6607f6feeed650fe1d1272616f2694"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/satyanarayana.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/satyanarayana.webp",
+    "bytes": 204716,
+    "sha256": "d40e6fe50ae946e33854c0bde70ce112924b838a80db5b77fccaa4a7bb784803"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/shyamala.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/shyamala.webp",
+    "bytes": 199034,
+    "sha256": "c33ab51ab2aa97e417302d3b0419c3dbd1e1110206f7ccfdfe468f723080c3fe"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/siva.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/siva.webp",
+    "bytes": 209630,
+    "sha256": "3bb719c638dd695e18c8975736138122c24af678a3dfa59dcc876c97ee6a7bfe"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/sivaparivar.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/sivaparivar.webp",
+    "bytes": 221490,
+    "sha256": "914ec6fcb274c3bd4b84d3094ddecc5ed2a66ce7095ea86d03d7dd7c9d3207e1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/srinath.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/srinath.webp",
+    "bytes": 247008,
+    "sha256": "0bf0ae281a405c5a844c710a23f09568bba0ac7ef9d28a6ee136b490833d8822"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/thumb-indian-gods-on-prabhavali-and-gold.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/thumb-indian-gods-on-prabhavali-and-gold.webp",
+    "bytes": 36288,
+    "sha256": "2d3fafb50bb4939a26ba3eb711f95dc039d6f945893d523dd653a9a26165c5cf"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/varahi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/varahi.webp",
+    "bytes": 206540,
+    "sha256": "2496e6a2efa2340b370882495d0b702122c9b336a5c7f7d4dbd13699486e37e3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/venkat-lakshmi.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/venkat-lakshmi.webp",
+    "bytes": 207754,
+    "sha256": "698ec08ca2a5fe97600b53088ea415079097fab9e0ab5c47d441b6c18cde8d73"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/01.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/01.webp",
+    "bytes": 126394,
+    "sha256": "bf5952055d7b63c103f0d32df8f353a7889d7c102e0a649cbef467070fb1973f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/02.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/02.webp",
+    "bytes": 201390,
+    "sha256": "4df34edd8a7a96069f8786a18a3270a0d78d2c276d21ada256c5be4a656be1fa"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/03.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/03.webp",
+    "bytes": 129054,
+    "sha256": "f560eb1a7182c11b31e736b207f602309ae4753d9dcb5bbf2bf685e1c5e74c2e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/04.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/04.webp",
+    "bytes": 188810,
+    "sha256": "b301ba187606ce727d1a9c6f6b80f86fe3823d0b6500cca8699b9d2375a0c129"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/05.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/05.webp",
+    "bytes": 135368,
+    "sha256": "d62a0249531b472ba17e1d6b4b9b89651e306b2ec945429cacef0c419b12964c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/06.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/06.webp",
+    "bytes": 127116,
+    "sha256": "34e2c4bf5fa7f1b471d4a83dbb01b972061ca4d77ac86e5aa81c35083d0cc4ee"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/07.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/07.webp",
+    "bytes": 129056,
+    "sha256": "94d6e354f9ecea69c740b38a499de3afec8616c403a63fd4e2753cd0aa3d2f41"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/08.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/08.webp",
+    "bytes": 128690,
+    "sha256": "1e0d12d57de1cb3a586784792d2faf70432ef8eae1672db0363e0dfaf533effc"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/09.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/09.webp",
+    "bytes": 147124,
+    "sha256": "b4471fb36639d4a965044b1e258947d297bd17069de7195def6745d4d79bb6b9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/10.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/10.webp",
+    "bytes": 142952,
+    "sha256": "745de7e8c6ac09ba59d57fc4258cc687fa501af3e107b06f98812e1b6afd878b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/11.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/11.webp",
+    "bytes": 146562,
+    "sha256": "831bc26fd07d9e9c14930268a945645c8f54f228f907d6af5563682f962c965f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/12.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/12.webp",
+    "bytes": 228170,
+    "sha256": "6e2867b62b00250366c3e354f7b7b3bde373f032a53a2686b43f81c8b089b923"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/13.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/13.webp",
+    "bytes": 128830,
+    "sha256": "33023ef12a89ad01b6d97918e4be901a41e38264b6ce904144b2b9a9a9412b1b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/14.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/14.webp",
+    "bytes": 150702,
+    "sha256": "127bc1672f7c0940f9161a5d817e7fbc2a601efc3e9863978c3fc03e8f9d42d6"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/15.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/15.webp",
+    "bytes": 150296,
+    "sha256": "66074a8e1c08716f7e8b369865d1daa8a4c2d086eccc90a5e24723c1ea2e1bdf"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/16.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/16.webp",
+    "bytes": 141252,
+    "sha256": "98d635465035b80510b7cb05d870d57b10b6b0133d230137f32ddeca28bd6658"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/17.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/17.webp",
+    "bytes": 133528,
+    "sha256": "e1abf9830a71b3e949b5e7c308262e5888abd4d4e097fc6a72412434f571b701"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/18.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/18.webp",
+    "bytes": 127470,
+    "sha256": "674006d6942dc606eae3f891be34a18a2585109ea9ccc9b6ca42bda0f87e19f0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/20.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/20.webp",
+    "bytes": 157386,
+    "sha256": "721d572c308f9f9d6775e897873bf86969615bc5d9ba3e9e0e834d999eb913f5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/21.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/21.webp",
+    "bytes": 147816,
+    "sha256": "8e4baf694e148e477802fc5e70e214aa44a815ca766de6776be22b07475c6a43"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/22.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/22.webp",
+    "bytes": 240320,
+    "sha256": "6274f1c83aff35f53fccf49c2d565c9c0522b5d3899a1651f1a697bb1a6834e0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/23.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/23.webp",
+    "bytes": 137030,
+    "sha256": "78dd971d3fdff98e87afe297ec5cb733c95790708df748a7e811d917cc61342d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/24.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/24.webp",
+    "bytes": 137018,
+    "sha256": "3bd727e49013c7a991a78c0d7b6dfa1fe8ac507fee351f267a0dea29f38f8eee"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/25.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/25.webp",
+    "bytes": 134544,
+    "sha256": "f9b61006d496c962a99493f6b10ef60343442c862bf0fe1f598c86a35b53a9ce"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/26.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/26.webp",
+    "bytes": 126822,
+    "sha256": "995e4d23e4f8a45930260580bbc08f7713e6527785be33fbb6677e486789dd28"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/27.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/27.webp",
+    "bytes": 134540,
+    "sha256": "a26f41855335f23199e9ba6c975a9b690564ed1e126820b0b0965e88aaf6a790"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/28.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/28.webp",
+    "bytes": 135344,
+    "sha256": "e6f033d7e10d9baa6bddd4fc2dd8500ecf46f64fb3f99e139b7fbca10ad08eb5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/indian-art-on-prabhavali-banner.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/indian-art-on-prabhavali-banner.webp",
+    "bytes": 73928,
+    "sha256": "c77694bc4621d819372df43244ece77f82fdd6042793cf2d2bd2a59c4cddfa4a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/indianart-on-prabhavali/thumb-indian-art-on-prabhavali-and-silk.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/indianart-on-prabhavali/thumb-indian-art-on-prabhavali-and-silk.webp",
+    "bytes": 21406,
+    "sha256": "266466f13c5ea4def20b8266033ade9cb0ef8d3b7d14ef051ccca474033b413c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/indian-art-on-prabhavali/prabhavali-series-banner.webp",
+    "path": "assets/images/products/indian-art-on-prabhavali/prabhavali-series-banner.webp",
+    "bytes": 73890,
+    "sha256": "c2ea55a9764b66267ec6af012153fb3101cd9f0bfee6f28912e60cd0f58e6444"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/mementos-mobile1.webp",
+    "path": "assets/images/products/mementos/mementos-mobile1.webp",
+    "bytes": 52958,
+    "sha256": "f722632fcea0087809710376daeaa9cdf8149ce4449ab48722ea0986bf40c878"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/mementos.webp",
+    "path": "assets/images/products/mementos/mementos.webp",
+    "bytes": 68152,
+    "sha256": "5a5cc624b4f3c6627b0c69a01ae12f76033910c3bdb8ef51bafe9585d420e7e7"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/01.webp",
+    "path": "assets/images/products/mementos/product-images/01.webp",
+    "bytes": 136056,
+    "sha256": "7aa3b68ed7b0827c34e0335ac1e5a24446e099f0e875cfe22e671961823a8e2f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/02.webp",
+    "path": "assets/images/products/mementos/product-images/02.webp",
+    "bytes": 132808,
+    "sha256": "b5109d4a66791b46dcdc16ea0df9b1e4f577b0b7cd0b5d1c84eeebb79ded7a5f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/03.webp",
+    "path": "assets/images/products/mementos/product-images/03.webp",
+    "bytes": 200610,
+    "sha256": "f5f04c288ee9d1a066cd87e23bdfe0152ecd83a29efed74b0e317269c325f050"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/04.webp",
+    "path": "assets/images/products/mementos/product-images/04.webp",
+    "bytes": 235022,
+    "sha256": "ce01faf57b6e982f908751a58bacfc05b2d601269b2eec1c2068fd7b9aa774df"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/05.webp",
+    "path": "assets/images/products/mementos/product-images/05.webp",
+    "bytes": 128976,
+    "sha256": "5215b737f7576c8c3997cc0139d251d2d8e03108031464f626b8283f7bbc68bd"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/06.webp",
+    "path": "assets/images/products/mementos/product-images/06.webp",
+    "bytes": 199038,
+    "sha256": "905a56bfcfa8ce94c619102b70b4eb7c15609957b88a77e9cae267a429995d98"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/07.webp",
+    "path": "assets/images/products/mementos/product-images/07.webp",
+    "bytes": 161534,
+    "sha256": "e4f68fe7f2f610da71ca8e22146c8c18297e4eff34106d89263ebed84bd31b7d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/08.webp",
+    "path": "assets/images/products/mementos/product-images/08.webp",
+    "bytes": 146108,
+    "sha256": "30d6719a3e62dcc519bc2b46af91160fad876fb74c24b2e56fabc8be4b9f9744"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/09.webp",
+    "path": "assets/images/products/mementos/product-images/09.webp",
+    "bytes": 126388,
+    "sha256": "7e2569718c448b5ddb02792a00c3f3f634eebf6ee1324ff561cf64d23fd45219"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/10.webp",
+    "path": "assets/images/products/mementos/product-images/10.webp",
+    "bytes": 158688,
+    "sha256": "9128abf849bf9e053c30f0cca2d27f1f5f0969bbe96b40e081b3d90b6d8bb0dc"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/11.webp",
+    "path": "assets/images/products/mementos/product-images/11.webp",
+    "bytes": 106110,
+    "sha256": "fe3e3ac2535293871946c4a77a9fb7e6a6005e96de7d4176c7bc837ef10a6ca0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/12.webp",
+    "path": "assets/images/products/mementos/product-images/12.webp",
+    "bytes": 168112,
+    "sha256": "12cf48d685462908b112b55bfdd8d9e0fd8ae4610158bbc3ae4088be4b1250a5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/13.webp",
+    "path": "assets/images/products/mementos/product-images/13.webp",
+    "bytes": 127008,
+    "sha256": "e5e6b4ae56d0f657cc56f94466ee97bd62ffe6d39a270c688065162ca53f010a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/14.webp",
+    "path": "assets/images/products/mementos/product-images/14.webp",
+    "bytes": 146108,
+    "sha256": "e75130d79fe15db78bcc593ab584f1361ffaec70e04628d3cbc644679ac548ea"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/15.webp",
+    "path": "assets/images/products/mementos/product-images/15.webp",
+    "bytes": 70574,
+    "sha256": "56f1de6e34ccd08cbf0518a35f16648122d696615fc31b4f3fe6ccf60f019f07"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/16.webp",
+    "path": "assets/images/products/mementos/product-images/16.webp",
+    "bytes": 166510,
+    "sha256": "6fcb5b018160ed20dc039d6df1f3efcfceee741c545df48b17723d7aac3fd0f3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/17.webp",
+    "path": "assets/images/products/mementos/product-images/17.webp",
+    "bytes": 159736,
+    "sha256": "1e6741e78385b027056710031e1e154df881ddca1e39d06983041b608d06ebaa"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/18.webp",
+    "path": "assets/images/products/mementos/product-images/18.webp",
+    "bytes": 88652,
+    "sha256": "0001d0b72a95c921ebee4e252f930f9b7d738a31c97282570f822a5e16bd6388"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/19.webp",
+    "path": "assets/images/products/mementos/product-images/19.webp",
+    "bytes": 86584,
+    "sha256": "145581cd27c9c4c0cee658450c0b5b4591b656170c9fbe0b1ec9081c45365c60"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/20.webp",
+    "path": "assets/images/products/mementos/product-images/20.webp",
+    "bytes": 213846,
+    "sha256": "8d0d3843ea3eaff29c234d648c69af51cf66e9827cd6f9dd123342d910508738"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/21.webp",
+    "path": "assets/images/products/mementos/product-images/21.webp",
+    "bytes": 253186,
+    "sha256": "2f314a985e8428cf05fcce5b35563c4b6ce6f5bb61de385f18ab58de1e56d87f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/22.webp",
+    "path": "assets/images/products/mementos/product-images/22.webp",
+    "bytes": 188912,
+    "sha256": "2a9e5729073d8523ee7be8a022f554d27773694bb6e09041b351a567700af4f3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/mementos/product-images/23.webp",
+    "path": "assets/images/products/mementos/product-images/23.webp",
+    "bytes": 238230,
+    "sha256": "c176b3826388d2b99ea02657f324e7630609efb459c5b19302b8a1c04759230e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/arupadai-veedu/arupadai-veedu-banner-mobile1.webp",
+    "path": "assets/images/products/pooja-room-series/arupadai-veedu/arupadai-veedu-banner-mobile1.webp",
+    "bytes": 61508,
+    "sha256": "14809222d2a5a733b94106c18302939b8282cd3152846e770635f615524f2deb"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/arupadai-veedu/arupadai-veedu-banner.webp",
+    "path": "assets/images/products/pooja-room-series/arupadai-veedu/arupadai-veedu-banner.webp",
+    "bytes": 73250,
+    "sha256": "8ccd14ce9824b5aef6b7d2b483172c1cb6a9d8d68307c275c721c8c53628f131"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/arupadai-veedu/pazhamudhir.webp",
+    "path": "assets/images/products/pooja-room-series/arupadai-veedu/pazhamudhir.webp",
+    "bytes": 193526,
+    "sha256": "ac7d64b218f4eb57bca5c053c097db724ea9d0e9c15261cb577ac42ea0752ca5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/arupadai-veedu/pazhani.webp",
+    "path": "assets/images/products/pooja-room-series/arupadai-veedu/pazhani.webp",
+    "bytes": 190242,
+    "sha256": "c1c817ca9471875c180f8fb725ce034a37e23b9afafaccc95f11a56e3532f82d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/arupadai-veedu/swamy malai.webp",
+    "path": "assets/images/products/pooja-room-series/arupadai-veedu/swamy malai.webp",
+    "bytes": 170128,
+    "sha256": "ff2f4206085e6b7c26253cae9a5bad5348d21c4972e1ca61c313c9db630b7a2f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/arupadai-veedu/thiruchendhur.webp",
+    "path": "assets/images/products/pooja-room-series/arupadai-veedu/thiruchendhur.webp",
+    "bytes": 154548,
+    "sha256": "1b290685d67ac33454ea30c060b41c244fcb5297e98095b5c427d753f92ba879"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/arupadai-veedu/thiruparamkundram.webp",
+    "path": "assets/images/products/pooja-room-series/arupadai-veedu/thiruparamkundram.webp",
+    "bytes": 175288,
+    "sha256": "0c98edc1e1fcd5fac02c27e3e37f44f15278056d9404c7895e36bcdb39d331a0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/arupadai-veedu/thiruthanigai.webp",
+    "path": "assets/images/products/pooja-room-series/arupadai-veedu/thiruthanigai.webp",
+    "bytes": 188478,
+    "sha256": "473bf2456b48253318e4a6d726f750920711833bf97195a03e9747e689af7d71"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/arupadai-veedu/thumb.webp",
+    "path": "assets/images/products/pooja-room-series/arupadai-veedu/thumb.webp",
+    "bytes": 14860,
+    "sha256": "a89d933b65bb8a88ffe4e950c557f0ad82333481c3cc64d336a4cfba2cdfcdc8"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/aadhilakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/aadhilakshmi.webp",
+    "bytes": 173490,
+    "sha256": "f39ea1551ef08d667d48ef9c18a3b1f828b15648b890277c5a81036556186372"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/ashtalakshmi-series-banner-mobile1.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/ashtalakshmi-series-banner-mobile1.webp",
+    "bytes": 57736,
+    "sha256": "3f38b21d99bb19e3821134203a29f824d0b602fcd840f056ad7419de3c9f03d9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/ashtalakshmi-series-banner.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/ashtalakshmi-series-banner.webp",
+    "bytes": 68922,
+    "sha256": "2439d36406a73623fe930b4d5a846f641b866a7587f9384cb8d41def176c1952"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/dhana-lakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/dhana-lakshmi.webp",
+    "bytes": 174238,
+    "sha256": "15f370a123020a2d8b511babf0247de2b605a747166aa4bb4da1e75482cc70ed"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/dhanyalakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/dhanyalakshmi.webp",
+    "bytes": 152602,
+    "sha256": "9e2c996752c68db732c9c51d6c08a62deef73bd0ba8c14bbfe062494710289db"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/gajalakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/gajalakshmi.webp",
+    "bytes": 157546,
+    "sha256": "3da000f44d7056ae67030fb276a69110fb0f3af63fca07c8ae958659a7becaf5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/santhanalakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/santhanalakshmi.webp",
+    "bytes": 157928,
+    "sha256": "01e28edcb800497c90c75f8fc0b5eb33ba9a9659a3cadfdd2e31fc843119d74c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/thumb-ashtalakshami.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/thumb-ashtalakshami.webp",
+    "bytes": 14568,
+    "sha256": "d247ed7d311f9adf1d1513191396b2781748a3c5eacac8e30a4150f738781520"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/veeralakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/veeralakshmi.webp",
+    "bytes": 157052,
+    "sha256": "dfb7bffcc9b5dcd448610c011334dff811671a3193279163523addf3d57336da"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/vidyalakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/vidyalakshmi.webp",
+    "bytes": 170384,
+    "sha256": "e39533ac8d6ae8265756cb4d85709488fd3087edaa5adf14d857d2e853de89f4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/ashtalakshmi-series/vijayalakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/ashtalakshmi-series/vijayalakshmi.webp",
+    "bytes": 160734,
+    "sha256": "7f2da083128830c82f03f8b7ac2c1000b31b6adfe485e91df4559c7b03bbd6b7"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/balaram.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/balaram.webp",
+    "bytes": 181884,
+    "sha256": "76008a120c3531098cd10a67bb0131e7cdd045fbc1cd9bc4468d6096aa518135"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/dasavatar-series-banner-mobile1.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/dasavatar-series-banner-mobile1.webp",
+    "bytes": 56958,
+    "sha256": "e0b04ebb9687d8599553f1c9effd68175e10e7d66a707f00604f2c047cc5a304"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/dasavatar-series-banner.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/dasavatar-series-banner.webp",
+    "bytes": 72250,
+    "sha256": "f7d11d5560c8a258d81acba12918b5c8d6e82fbdc727e0f80ee18be08c126c08"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/kalki.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/kalki.webp",
+    "bytes": 184034,
+    "sha256": "c78618d83d121cb5e4fce74a3154e5a2b4f62208cb32f68a9b48d266093ad21a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/koorma.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/koorma.webp",
+    "bytes": 209518,
+    "sha256": "8d6068643be1162f53569714ff22e5a088e770f28b43f76d37189b3c2be7dbaa"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/krishna.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/krishna.webp",
+    "bytes": 191230,
+    "sha256": "464200d9ab03096d8110bf00dd2586c1c74f55aca80bffa62589a1d3de9cdfad"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/matsya.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/matsya.webp",
+    "bytes": 191354,
+    "sha256": "d39ec6b8bc81cb3d53c6094e22cdae4d7630143c8036252257efe6330b1c9ec8"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/narasimha.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/narasimha.webp",
+    "bytes": 187188,
+    "sha256": "3fde2443ba401eee9855e184365291ee4b364c28ee00e51253768b3716af26de"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/parasurama.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/parasurama.webp",
+    "bytes": 166376,
+    "sha256": "101e45405a9c89e5529dbe28493548fd4025b6667ae859e726b51881495d3858"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/rama.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/rama.webp",
+    "bytes": 176994,
+    "sha256": "ee2b19e167243ba10fba98daede56086ef9324dcd6d9bc067bbf7d02637addd5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/thumb-dasavatar.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/thumb-dasavatar.webp",
+    "bytes": 15712,
+    "sha256": "d49ddc00cfdf77ffd77134e10c8d31db38b1e10215f95edf71806e91059b815d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/vamana.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/vamana.webp",
+    "bytes": 173420,
+    "sha256": "7ca41c18321041aa4267f4c2ef538da7913a137c4a145c01ab9652d5bb1a1c6f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/dasavatar/varaha.webp",
+    "path": "assets/images/products/pooja-room-series/dasavatar/varaha.webp",
+    "bytes": 193686,
+    "sha256": "d3b5cec8f83c69e5bb4664dbd5a8c7e9c4560a4507a8110bcdc732c622996cf8"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/aandaal.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/aandaal.webp",
+    "bytes": 326220,
+    "sha256": "ec1015d8c23fa21843d87d93af514cd329f10b673e157f9e8de47c6eea8f1dc4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/aiyappan.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/aiyappan.webp",
+    "bytes": 272768,
+    "sha256": "5cfaa65e58b8e2d680819eb91bbac1b1df5fb51fcbd816979552aba23929169f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/alamelu-face.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/alamelu-face.webp",
+    "bytes": 275474,
+    "sha256": "500b3349d375371d8704c104be98ac87b8af58fe25015fa5670fb5bf675c1ccd"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/annapoorani.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/annapoorani.webp",
+    "bytes": 375162,
+    "sha256": "f149bc8973818378e6526c410e47522dc7044e2983752ef35acf54130ca7d74e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/arthanareeswara.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/arthanareeswara.webp",
+    "bytes": 288710,
+    "sha256": "197f6f5e705c3274fd1da13124a37be24f9145731b76f5c11a5c89fac21d4c10"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/balaji-face.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/balaji-face.webp",
+    "bytes": 351160,
+    "sha256": "03c1c41ce78b88f3faa33670bfd7df658a137ac4acd2da61583536f3859f4812"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/balaji-with-lakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/balaji-with-lakshmi.webp",
+    "bytes": 304194,
+    "sha256": "fef17ce231c88f35090420458b5099434da4d7389fad88231a8b4e997345ca1a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/danvantri.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/danvantri.webp",
+    "bytes": 201876,
+    "sha256": "b843c8bb99a328971da6252b0088f8496854aafbd08e7090243b68494602dd3e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/ganesha.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/ganesha.webp",
+    "bytes": 298276,
+    "sha256": "fdbb026c47400a059a7af0f86915139206a19f1dbf09ce2fa61cd9aa428ac13b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/gods-on-gold-metal-banner-mobile1.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/gods-on-gold-metal-banner-mobile1.webp",
+    "bytes": 71590,
+    "sha256": "38fc22bce9c6ae8fe63262ee60605740c196a1e9b8356e4b84d62bbb076f254b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/gods-on-gold-metal-banner.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/gods-on-gold-metal-banner.webp",
+    "bytes": 87518,
+    "sha256": "4966192d331873d0f558a100eba4c00e33bd289508a11d1d9d249732a6b35f6e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/gowri-ganesha.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/gowri-ganesha.webp",
+    "bytes": 307050,
+    "sha256": "5941009bd1f9a5a17b751f52f31b018b788766662498c264680a1b4f07c41d2d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/guruvayurappan.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/guruvayurappan.webp",
+    "bytes": 320036,
+    "sha256": "40cc6c90909405f5514d3ea91a2e9ab9142e39f27de6d6740c8586028712e15e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/hanuman.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/hanuman.webp",
+    "bytes": 289174,
+    "sha256": "73096691cfb564f7f3a175d5b81dde9dea746b8166ba8d9bb854bf55d6cc7b84"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/Jesus.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/Jesus.webp",
+    "bytes": 310882,
+    "sha256": "db66ae8e01d4aed7c4260c268a30c04d137e5ea4a9f407ff5e6417ff49c0b5d5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/krishna.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/krishna.webp",
+    "bytes": 287984,
+    "sha256": "5f63513974d8af36332bf8e762cae53ca54c77d12952a7c0c0108e379aea1db2"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/lalitha-01.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/lalitha-01.webp",
+    "bytes": 301044,
+    "sha256": "bd69d941f638051e5ff9bcf7f4c5a7fceeaf7e748470960e874c85095391df24"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/lalitha.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/lalitha.webp",
+    "bytes": 311246,
+    "sha256": "c40f0abbc98c1cd7b20156c1021f070a82f6a12710171d8a5c1f8af0bfccb1c6"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/maa-durga.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/maa-durga.webp",
+    "bytes": 354356,
+    "sha256": "d0dc1ba7aa865025964fa9e1c49c31ff7643e79a8a94e587fd38c10c3d5f78d1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/maa-lakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/maa-lakshmi.webp",
+    "bytes": 314482,
+    "sha256": "c817c91775acf25d400d7f0e0bae16984f8f5bdca05c149513a977e2d0a035f4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/maa-saraswati.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/maa-saraswati.webp",
+    "bytes": 291446,
+    "sha256": "58689209df410f932e92b5952db91fefecf78280f2d6ba7d3110906c03056b6d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/maha-periyava.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/maha-periyava.webp",
+    "bytes": 262466,
+    "sha256": "648ab0a8f7bb5ac2b4c792e5fb77f6b7632ad6ff208336483c53bd62a1233aa4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/mary.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/mary.webp",
+    "bytes": 362864,
+    "sha256": "4d2392cfd5c094d8420de4fdd7361bebadf185f866bce57b4e91698c56ef08cc"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/meenakshi.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/meenakshi.webp",
+    "bytes": 352266,
+    "sha256": "2f4ddb8814263ca44c869e96c0539d405bd60a9a98d1fb5ef2d771ab5939393e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/mookambika.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/mookambika.webp",
+    "bytes": 325222,
+    "sha256": "feb75f106e437b41a150ebe1a0e9b25cbbc61c929ead5c2f7cd455c4420c987b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/murugan-with-consorts-02.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/murugan-with-consorts-02.webp",
+    "bytes": 314002,
+    "sha256": "ae4936c6479c29a9cc2a1ab51f01c48e5c5c16073e3b140f71ecbb4d609915b5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/murugan-with-consorts.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/murugan-with-consorts.webp",
+    "bytes": 325268,
+    "sha256": "1d9765262507423b40f4fd1fb458e1dedf8b571a69e2680217655b84491d4dd1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/murugan.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/murugan.webp",
+    "bytes": 327698,
+    "sha256": "ce01ebd2c1bf3ddcbdda2a4dc576c428e494bf73f839eb30fd310d6be161ce84"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/narthana-ganesha.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/narthana-ganesha.webp",
+    "bytes": 237794,
+    "sha256": "aa560d4a4eca98b6955cc3a791c86945e27d9fff8f7aea1b989230486b6eacdf"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/nataraja.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/nataraja.webp",
+    "bytes": 366812,
+    "sha256": "9d8ab4f1d5d15ba5e8a47b47b453419623780b2a9d9163afa466d8b6623bf930"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/padmavathi-face.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/padmavathi-face.webp",
+    "bytes": 274938,
+    "sha256": "40b36efdcb78d71c9a7fc2d164b2bd6ebd1948880ff695094adac672e25c7a40"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/sainath.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/sainath.webp",
+    "bytes": 311556,
+    "sha256": "00bcce2063b519967668d12ee8da4cd80e93d1ccf15cc95fb49107707190c366"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/saradaambal.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/saradaambal.webp",
+    "bytes": 356336,
+    "sha256": "f6208e2a2ab1924b580507bb0705d353d4312e1a9f4bccc94c1653717e40338c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/sitting-ganesha.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/sitting-ganesha.webp",
+    "bytes": 268302,
+    "sha256": "1283a2c30592a19f001e713a6a3ab616aa345675d208ec26e21788bdbca5b585"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/siva-parivar.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/siva-parivar.webp",
+    "bytes": 279178,
+    "sha256": "47ad1837bd36b1aa322c53ce7ea39c54acefd71e0322aa10b363a6c555f6c06a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/siva-parvathi.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/siva-parvathi.webp",
+    "bytes": 263272,
+    "sha256": "421ecf80d2508e5486bf9cc1d616c724e0345c6315d0eb129393b8dedfed0b7b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/siva.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/siva.webp",
+    "bytes": 337532,
+    "sha256": "c5237ae88666d317de5fa857b86ee60a82f4e2c27c8f5b89482281db540eb42f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/srinath ji.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/srinath ji.webp",
+    "bytes": 340882,
+    "sha256": "62c03a59d2355fc2cf2686c17150f3254a58ebb4c8557fb2580cd333a0e11fef"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/thumb-gods-on-gold-metalart-series.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/thumb-gods-on-gold-metalart-series.webp",
+    "bytes": 25494,
+    "sha256": "95a2ee0a43e9cc81db0d43eb0a070f83be18cb31d85438c8069dceebbfa230c9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-gold-metal/varahi.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-gold-metal/varahi.webp",
+    "bytes": 309472,
+    "sha256": "d8520a2394b0dd5f38a816cc75afd8d0c94457b28edabecb8ea7b211610a8efb"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/aandaal.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/aandaal.webp",
+    "bytes": 208094,
+    "sha256": "8f0994fa99cb3dd373e31533a41b4a8b72101d506642af243031ff87b0c85d69"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/balaji-on-lotuss.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/balaji-on-lotuss.webp",
+    "bytes": 205230,
+    "sha256": "ba3664894c50f67b3215b0e9e8e7b4cba7729ca4c9394a126c479507d4e061a6"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/balaji.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/balaji.webp",
+    "bytes": 249648,
+    "sha256": "365636b17ed2daf8fcf729ebb9f527cddfe8f04c55340443def0171256705c28"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/ganesha-on-lotuss.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/ganesha-on-lotuss.webp",
+    "bytes": 265864,
+    "sha256": "3485988b5f25436271466071b0feb2b9815718c2ec599892dfa69b616e6afe65"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/ganesha.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/ganesha.webp",
+    "bytes": 241378,
+    "sha256": "bfaaee878f6ce81b9b79d6c33706373234fa9ba50e4f02698789130cc1762fc7"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/gods-on-wood-banner-mobile2.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/gods-on-wood-banner-mobile2.webp",
+    "bytes": 50518,
+    "sha256": "db8bfff7efe85dd7c1d607f16cfce55e0ed316388d6326a837a820da6f94193f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/gods-on-wood-banner.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/gods-on-wood-banner.webp",
+    "bytes": 63666,
+    "sha256": "ecfafe3ff783581fa3d584481ba6254d26ea15d6125a043da04bcfcd2cf01fee"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/hanuman.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/hanuman.webp",
+    "bytes": 218960,
+    "sha256": "618e9104f253b358f0e031f9ec35eef76697ef5373f10ee9308351bc30230365"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/kamakshi.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/kamakshi.webp",
+    "bytes": 134554,
+    "sha256": "c8b616bd9ef1a653d0750af5afdfbec776e21fcac6905423073e1bfdb6657184"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/krishna.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/krishna.webp",
+    "bytes": 208802,
+    "sha256": "1e64f8ad5c71b5b1f8622e19647e15107d44c3a8e4007de2d8065648852ad2bd"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/lakshmi-on-lotuss.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/lakshmi-on-lotuss.webp",
+    "bytes": 202498,
+    "sha256": "251a88e00f370897c36337a0b67d8101905ef0acae1589a5c68f82d76d3348b9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/lakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/lakshmi.webp",
+    "bytes": 238518,
+    "sha256": "6f352d814ce5847aed66abacc44131f2cc1c3a9702cf7a0d601d1a1754fb69b0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/ragavendra-on-lotuss.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/ragavendra-on-lotuss.webp",
+    "bytes": 231942,
+    "sha256": "dcf81b0cf7d7c5be2a64e842fb49827610d6b4ad3cf5d659d62dcf8ee2954a5a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/saibaba.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/saibaba.webp",
+    "bytes": 161244,
+    "sha256": "2729075cb2e556171d0ad198d6e98e2de5d0b382d0bff1f76612e00722cc727e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/saraswati-on-lotuss.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/saraswati-on-lotuss.webp",
+    "bytes": 204032,
+    "sha256": "397c654e3efad99ac81eb5550323e925b373a10edc3a5b9f7962a3aa50fbd213"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/saraswati.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/saraswati.webp",
+    "bytes": 259956,
+    "sha256": "e07d606716277f27c06e1e93a8402103e810d2013cb5940e05f6256ffb8857eb"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/siva-parvati.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/siva-parvati.webp",
+    "bytes": 151730,
+    "sha256": "d4004b2d92c87aa5a52f733cdade602ceb1ea05d780c6db6703011bfb950d4d1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/subramanya-on-lotuss.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/subramanya-on-lotuss.webp",
+    "bytes": 219852,
+    "sha256": "532025ff6f42d7854972490321d6274417ff8308856c26b957c23f1f0ea1643a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/subramanya.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/subramanya.webp",
+    "bytes": 213908,
+    "sha256": "2ddffccc57bb9c2e7d27de060a265d47055d4cfddf5d3b53781aadb66fbded83"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/gods-on-solid-wood/thumb-gods-on-solid-wood.webp",
+    "path": "assets/images/products/pooja-room-series/gods-on-solid-wood/thumb-gods-on-solid-wood.webp",
+    "bytes": 15842,
+    "sha256": "73d58d3324a112209746a3b7a1e32b5087720723aba16db29c94b3bbe310849e"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/balaji.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/balaji.webp",
+    "bytes": 249974,
+    "sha256": "fa301cdbc88782e1143f7b59e697d441582681d8dddfa10957264a64d71c0efc"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/budha.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/budha.webp",
+    "bytes": 333500,
+    "sha256": "b6854c99a83e42b87045d36517152b90289368e9aac04992fc76e3fd73e5ba72"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/chakra.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/chakra.webp",
+    "bytes": 286340,
+    "sha256": "4ec6fb2b01a2a189d180cb01c45b9dd05d46957656bf8450fe6c56c33dfa13b1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/ganesha face.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/ganesha face.webp",
+    "bytes": 372076,
+    "sha256": "f436b9c7cc4922bf40114fd4acbb8f2a1c9091096a6edb0a019633803df3c1e1"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/ganesha.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/ganesha.webp",
+    "bytes": 298570,
+    "sha256": "532ba68ffc12303f154c05a7d5d0a8ac3af8ecd434afbc062bb514a9ceaaef20"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/hanuman.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/hanuman.webp",
+    "bytes": 178728,
+    "sha256": "eee3dd145903b9612c6066ee0465871ce091eaadd7c083c495e70e4fe7987cfc"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/krishna.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/krishna.webp",
+    "bytes": 201134,
+    "sha256": "5778269646903aaeb3406a1c14b427c6757d6603535d9c13c5c964204bc1e155"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/lakshmi.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/lakshmi.webp",
+    "bytes": 200148,
+    "sha256": "5664f8f0b5a329bf534e2e64040bbfa8bb441d6b3362deab9e83d7aed93eae2f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/maa durga.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/maa durga.webp",
+    "bytes": 300012,
+    "sha256": "41aeea216e9ceabc1250b2f7e4865acec74c944f41dbfec44c03a971c01590b0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/miniature-gods-on-series-mobile1.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/miniature-gods-on-series-mobile1.webp",
+    "bytes": 63582,
+    "sha256": "f99154519604b5c72ebbccf7a356c0901ce3783609c99a4f494aa2dc5f059719"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/miniature-gods-series.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/miniature-gods-series.webp",
+    "bytes": 75142,
+    "sha256": "5087f4c117d248cad70eb08b970ba2e9031365a27decf31046129bf0dd9ffa20"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/namam.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/namam.webp",
+    "bytes": 274346,
+    "sha256": "6828fae70bc5c06d997a67ecd5c4a4729d7112fbce48599eac8dcdf51043eac3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/nataraja.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/nataraja.webp",
+    "bytes": 299580,
+    "sha256": "4148f1b0dc54344e141c07f3e056757d67ba3deb83dc9559fde6dc428b56eeed"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/ragavendra.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/ragavendra.webp",
+    "bytes": 270302,
+    "sha256": "339561348ac623412d4684ccc5bf5fefc741187a4f4c08781409749bebce1d00"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/saibaba1.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/saibaba1.webp",
+    "bytes": 214994,
+    "sha256": "58546bd5cb4290d55619a1c6e0afb2ec9239770bcad984bbfa0b0ebf0685d87c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/saraswati.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/saraswati.webp",
+    "bytes": 319710,
+    "sha256": "0f70658351621cbc09860105bec60754b35ecc4973364a89baf255ae91115aa9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/shank.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/shank.webp",
+    "bytes": 283428,
+    "sha256": "d05aba2188cac6e213cac966d20d87b4d514f6c4fb411e34b06c3acf8ff82b16"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/subramanya.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/subramanya.webp",
+    "bytes": 218432,
+    "sha256": "f2c1c54575da63e62ff48208ecb93fab61ebbf55a22d0e114873fae21fbb7494"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/miniature-gods/thumb-miniature-gods-series.webp",
+    "path": "assets/images/products/pooja-room-series/miniature-gods/thumb-miniature-gods-series.webp",
+    "bytes": 17984,
+    "sha256": "f30ad8b0e6ff2342fc4a1a786f3cb86b3a4da5ca0994f3228fd4370f7f0b955d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/pooja-room-series-banner-mobile1.webp",
+    "path": "assets/images/products/pooja-room-series/pooja-room-series-banner-mobile1.webp",
+    "bytes": 54934,
+    "sha256": "fb211f757802b9cc56ad3e20dc9392d5bb24d28f89034946ea8a776b320601dc"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/pooja-room-series-banner.webp",
+    "path": "assets/images/products/pooja-room-series/pooja-room-series-banner.webp",
+    "bytes": 69088,
+    "sha256": "bdd1b78986f8ffe06e6ab0d02b24f10899d2edfb70b88ecb4fead3c3e3c7de27"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/01-ganesha-face.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/01-ganesha-face.webp",
+    "bytes": 316142,
+    "sha256": "3bfa63b3f4f3c0e0f5970925362b720e1dccb000b351e3ae6ee44ec3b41cdf9f"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/02-ganesha-with-bell.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/02-ganesha-with-bell.webp",
+    "bytes": 205016,
+    "sha256": "c5bdc5f1684c8faf9683c7b048cf8540e5489159e637f781ad212850a34773ab"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/03-kandrishti-ganesha.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/03-kandrishti-ganesha.webp",
+    "bytes": 288282,
+    "sha256": "60bb76f489a39686a08a18834f84dff3fcc649a46f00356254e2f5fbb5eff1f0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/04-wall-hanging-ganesha.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/04-wall-hanging-ganesha.webp",
+    "bytes": 203930,
+    "sha256": "d584164d9ae1f6e09e387aa049262522b03e73aebb70bbacd53c748a794f3f78"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/05-maa-durga-big.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/05-maa-durga-big.webp",
+    "bytes": 254916,
+    "sha256": "7c2aaa101748d38275181a86473b13c90e514c099b42bcdcc17ae878c6009bad"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/06-balaji-medium.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/06-balaji-medium.webp",
+    "bytes": 257698,
+    "sha256": "22b4a86f3a8b6994b5f55d5cb843e875eb00ffb73ab39ea0c21f0906b72858a5"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/07-balaji-face.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/07-balaji-face.webp",
+    "bytes": 220054,
+    "sha256": "df4cb20d6986571a6e68612dc16937320c44b27d433df19a897183cdbce801db"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/08-balaji-big.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/08-balaji-big.webp",
+    "bytes": 218652,
+    "sha256": "d86c02b708f381e548d1f775f7a4af6a818dbdcfd845f65c1bc3d44977975000"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/09-dasavatar.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/09-dasavatar.webp",
+    "bytes": 157970,
+    "sha256": "d5bfedd739e3c690eff3d0db537558c34a01bb552754791f0aa7f2eb29f20853"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/10-lamp-with-parrots.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/10-lamp-with-parrots.webp",
+    "bytes": 188580,
+    "sha256": "a4de3b2e57a68cf460153f89a2c2bf8b7a06d7040189a6dee5230854371e6b7c"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/14-prabhavali-with-vel.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/14-prabhavali-with-vel.webp",
+    "bytes": 285634,
+    "sha256": "da1d84085c83aa0d096c5ce30017c41362140914d05c541564723743eedaf631"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/15-prabhavali-with-shank.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/15-prabhavali-with-shank.webp",
+    "bytes": 266514,
+    "sha256": "f9aa4ed4c8f2013fb1b8af11ec9a640326cd691b01c52c3c1bfd0dcb0baddf27"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/16-prabhavali-with-chakra.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/16-prabhavali-with-chakra.webp",
+    "bytes": 207874,
+    "sha256": "4e0e35a38d9660fead087bb5e9b8a5149efea86b86c35176704bbafc950951e4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/thumb-various-gods-series.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/thumb-various-gods-series.webp",
+    "bytes": 15150,
+    "sha256": "cbf21cfb0dca3ae828a6a3b9509ed0533248af771a03ea8794bb8c4aedb8ef18"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/various-gods-series-banner-mobile1.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/various-gods-series-banner-mobile1.webp",
+    "bytes": 60058,
+    "sha256": "62815ead8a5563a5efcd92fb0d0454edd222f82f488fbe0170fb6fe530b670bc"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/pooja-room-series/various-gods-series/various-gods-series-banner.webp",
+    "path": "assets/images/products/pooja-room-series/various-gods-series/various-gods-series-banner.webp",
+    "bytes": 71288,
+    "sha256": "9b7348f4a5e4f905c593b07f4520075e3a9657bbbe39c1941f74e224b088bf25"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/01.webp",
+    "path": "assets/images/products/serving-trays/product-images/01.webp",
+    "bytes": 155778,
+    "sha256": "def4727b80972f7e05281da41626065bd34d970ceb256ba81f58bc1087fe04ec"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/02.webp",
+    "path": "assets/images/products/serving-trays/product-images/02.webp",
+    "bytes": 137398,
+    "sha256": "bb5d7d1294197684963d788cae6a10e9f1d55400c0fbaa5bb46811e12aaae8b3"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/03.webp",
+    "path": "assets/images/products/serving-trays/product-images/03.webp",
+    "bytes": 153052,
+    "sha256": "cb49b04afee47c2e27c371e5f8e3f1b85f19f5f2a373f0b81256ad39719561f4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/04.webp",
+    "path": "assets/images/products/serving-trays/product-images/04.webp",
+    "bytes": 153152,
+    "sha256": "7cf0ca7d601838aa613bbcfff2918454eb97d03dc39ed8446280ebfcc727add9"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/05.webp",
+    "path": "assets/images/products/serving-trays/product-images/05.webp",
+    "bytes": 150308,
+    "sha256": "a3c1955b2d59e423356d5995febaf756e40dcbc27b5bfd63d3250a2d824a9517"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/06.webp",
+    "path": "assets/images/products/serving-trays/product-images/06.webp",
+    "bytes": 133784,
+    "sha256": "3827f705f6937e867f5db0c72f31a63c54b79ad3042a24335138c478fa34e423"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/07.webp",
+    "path": "assets/images/products/serving-trays/product-images/07.webp",
+    "bytes": 142778,
+    "sha256": "71846ce136c2676118bcbabd965addee63523beb1b3772a542e2dc02e3232b4d"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/08.webp",
+    "path": "assets/images/products/serving-trays/product-images/08.webp",
+    "bytes": 141114,
+    "sha256": "d5ab4891d2f1df1a7ff5bc5618be5426e172cf7635c04850d4e323c1f5517023"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/09.webp",
+    "path": "assets/images/products/serving-trays/product-images/09.webp",
+    "bytes": 140612,
+    "sha256": "a6d39fa19afef7da3e59fa1bdc4594e2070053177d45e759fe6e245c835645ab"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/10.webp",
+    "path": "assets/images/products/serving-trays/product-images/10.webp",
+    "bytes": 115792,
+    "sha256": "3d1ba934f2e7516250d9a906279fcc9d2dc36217582a1d9e56f0fe76617e4670"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/11.webp",
+    "path": "assets/images/products/serving-trays/product-images/11.webp",
+    "bytes": 110694,
+    "sha256": "a0b3c25533100456cec5f8ccf285814d7179405129f9b3c276ef67e87e15c0a4"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/12.webp",
+    "path": "assets/images/products/serving-trays/product-images/12.webp",
+    "bytes": 119280,
+    "sha256": "a7c5d972748ed7bc0b8a895400072aeba74e9a9420b13ebeb3757224271e4381"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/13.webp",
+    "path": "assets/images/products/serving-trays/product-images/13.webp",
+    "bytes": 111026,
+    "sha256": "3caa7e8fc825255b25d2e6ef7b4385f325276553761fd7b4bbc412fdfac3d4b8"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/product-images/14.webp",
+    "path": "assets/images/products/serving-trays/product-images/14.webp",
+    "bytes": 115708,
+    "sha256": "56607fa17db931b249167c3a6fc19b22771f6bce2abcabcc726404cf0232075b"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/serving-trays-banner-mobile1.webp",
+    "path": "assets/images/products/serving-trays/serving-trays-banner-mobile1.webp",
+    "bytes": 51926,
+    "sha256": "0d5b3da21d462e6ef2a467a45933cd52a1bd45bff93fc8c59fc613e7d22c41c0"
+  },
+  {
+    "source": "https://www.vriksha.co.in/products/serving-trays/serving-trays-banner1.webp",
+    "path": "assets/images/products/serving-trays/serving-trays-banner1.webp",
+    "bytes": 70754,
+    "sha256": "02094f5a8fb514499752acc54d8ff4d4c2e618e68d64c4845b468c48d2265f3a"
+  },
+  {
+    "source": "https://www.vriksha.co.in/vriksha-logo-final.webp",
+    "path": "assets/images/vriksha-logo-final.webp",
+    "bytes": 19582,
+    "sha256": "a5d7257d256c936d2e8bbf5e6e5e35a32339fe5c4a7e8c72602cc49ef3261f01"
+  }
+]

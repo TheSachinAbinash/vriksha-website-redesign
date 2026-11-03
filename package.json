@@ -1,0 +1,27 @@
+{
+  "name": "vriksha-website-redesign",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-contained Vriksha catalogue frontend and design research",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node prototype/serve.cjs",
+    "dev": "node prototype/serve.cjs",
+    "assets:migrate": "node scripts/migrate-assets.cjs",
+    "fonts:sync": "node scripts/sync-fonts.cjs",
+    "verify": "node scripts/verify-assets.cjs",
+    "build": "node scripts/build.cjs",
+    "test": "playwright test --project=chromium",
+    "test:ui": "playwright test --ui",
+    "test:all-browsers": "playwright test --project=chromium --project=firefox --project=webkit",
+    "browsers:install": "playwright install chromium",
+    "postinstall": "node scripts/sync-fonts.cjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/lora": "5.3.0",
+    "@fontsource-variable/nunito-sans": "5.3.0",
+    "@playwright/test": "1.64.1"
+  }
+}

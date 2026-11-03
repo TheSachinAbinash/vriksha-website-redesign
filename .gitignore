@@ -21,3 +21,10 @@ Thumbs.db
 coverage/
 test-results/
 playwright-report/
+
+# Local tooling, browser downloads and build output
+.tools/
+.cache/
+dist/
+artifacts/
+*.part

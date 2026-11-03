@@ -2,11 +2,11 @@
 
 The approved Collection First layout, Heritage Editorial palette, with Lora display headings and Nunito Sans reading text, extended across the catalogue, product details, cart, favourites, story, custom gifting and contact pages.
 
-This is a browser-local design prototype for review. It has no backend or database and has not been deployed. Product imagery and fonts currently load from the original site and Google Fonts; data for all 330 recovered records is bundled locally. The original site is unchanged.
+This is a browser-local design prototype for review. It has no backend or database and has not been deployed. All 401 recovered images and four font subsets are now bundled locally, together with data for all 330 records. Runtime rendering makes no requests to the original site or Google Fonts. The original site is unchanged.
 
 ## Preview
 
-Run `node prototype/serve.cjs` from this workspace and visit `http://localhost:4173`. The preview server accepts only GET and HEAD and exposes only this directory. A compatible Node executable is bundled with this Codex installation. The HTML can also be opened directly; storage behaviour can vary with file URLs.
+With Node.js 22+ and npm installed, run `npm ci`, then `npm start`, and visit `http://127.0.0.1:4173`. The preview server accepts only GET and HEAD and exposes only this directory. See the root README for build, asset verification and browser-test commands.
 
 ## Completed review flows
 
@@ -30,7 +30,7 @@ Primary references: [W3C target size guidance](https://www.w3.org/WAI/WCAG22/Und
 
 ## Validation and limits
 
-`research/check-prototype.cjs` exercises the meaningful interactions and representative pages at 320, 390, 768 and 1440 CSS pixels in installed Edge/Chromium. Results and screenshots are in `research/concepts/complete/`. This is not a formal accessibility certification; screen-reader and Safari/Firefox checks remain before production release.
+The maintained suite is `tests/catalogue.spec.cjs`, run with `npm test` using the pinned Chromium browser. It covers all 330 local product images and fonts, live search, favourites, cart/enquiry behaviour, filters, browser Back, image zoom and page layouts at 320/390/768/1440px. External asset requests are blocked during tests. Historical reports and captures remain in `research/concepts/`. This is not a formal accessibility certification; screen-reader and Safari/Firefox checks remain before production release.
 
 Prices, dimensions, care instructions, lead times, availability, shipping and returns policies have not been invented. Price-on-request and confirm-with-studio wording remain until supplied. Existing photos often contain baked-in text; original clean photographs should replace them in the production catalogue.
 
@@ -69,3 +69,9 @@ The expanded product viewer supports 100–400% zoom relative to its initial fit
 `research/check-viewer.cjs` covers focus geometry, zoom controls, wheel and pan, actual touch pinch events, reset/reopen and viewer sizing at 320/390/768/1440px. Captures and results are stored in `research/concepts/image-viewer/`.
 
 Latest viewer validation: 11 checks passed, including real browser touch-pinch input. The modal’s focus loop includes the image surface as well as zoom and close controls.
+
+## Self-contained assets and portable setup
+
+All 401 original image references were migrated successfully, preserving original bytes and recording SHA-256 checksums. Lora and Nunito Sans are self-hosted through pinned Fontsource packages with their font licences. `npm run verify` checks every asset and all catalogue image references; `npm run build` produces `dist/`.
+
+The maintained Playwright suite starts its own test server. Historical research scripts use the project dependency rather than an absolute development-machine path. GitHub Actions verifies the assets, builds the frontend and runs Chromium tests on a clean Linux runner. See the root README for installation and commands.

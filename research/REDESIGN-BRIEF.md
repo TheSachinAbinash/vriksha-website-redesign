@@ -172,3 +172,9 @@ Recommended combination: Heritage Editorial's identity with Collection First's b
 5. Begin the frontend build only after the user accepts the direction. Keep all 330 records and existing content accounted for.
 
 Outstanding content inputs are not blockers for early visual exploration: verified prices or price-on-request policy, product dimensions/materials/care, availability wording, customisation options, source photos, logo files, studio hours, and any delivery/returns wording. Use explicit placeholders where needed; do not invent business facts.
+
+## Asset migration and portable project setup
+
+The 401-image public inventory has been recovered into `prototype/assets/images` with source URLs, byte lengths and SHA-256 checksums. All 330 product photographs, the logo and studio photos are available locally. Four Latin/Latin Extended WOFF2 subsets for Lora and Nunito Sans and their OFL licences are self-hosted. The browser no longer depends on the original website or Google Fonts for rendering.
+
+The project now has pinned npm dependencies and a lockfile, standard start/verify/build/test commands, a portable Playwright suite with an automatically launched server, and a GitHub Actions quality workflow. The maintained tests block external asset requests to verify the migration. Static build output is `dist/`; hosting, public route migration, responsive image variants and business metadata remain subsequent release work.

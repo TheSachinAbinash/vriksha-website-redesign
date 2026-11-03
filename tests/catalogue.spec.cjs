@@ -1,0 +1,54 @@
+const {test,expect}=require('@playwright/test');
+test.beforeEach(async({page,baseURL})=>{
+ const origin=new URL(baseURL).origin;
+ page.__external=[];page.__errors=[];
+ page.on('pageerror',error=>page.__errors.push(error.message));
+ await page.route('**/*',route=>{const url=new URL(route.request().url());if(['http:','https:'].includes(url.protocol)&&url.origin!==origin){page.__external.push(url.href);return route.abort()}return route.continue()});
+});
+test.afterEach(async({page})=>{expect(page.__external,'Frontend must load without external asset requests').toEqual([]);expect(page.__errors).toEqual([])});
+const go=async(page,route)=>{await page.goto('/#/'+route);await page.locator('#main h1').waitFor();await page.evaluate(()=>document.fonts.ready)};
+
+test('all product images and local fonts are available without the old site',async({page,request})=>{
+ await go(page,'home');
+ const products=await page.evaluate(()=>VRIKSHA_DATA.products);
+ expect(products).toHaveLength(330);
+ const files=[...new Set(products.map(p=>'assets/images'+p.img))];let next=0;
+ await Promise.all(Array.from({length:8},async()=>{while(next<files.length){const url=files[next++],response=await request.get('/'+url);expect(response.ok(),url).toBeTruthy();expect(response.headers()['content-type']).toMatch(/^image\//);expect((await response.body()).length).toBeGreaterThan(0)}}));
+ expect(await page.evaluate(()=>document.fonts.check('400 16px "Lora"')&&document.fonts.check('400 16px "Nunito Sans"'))).toBeTruthy();
+ await expect(page.locator('.landing-hero img')).toHaveJSProperty('complete',true);
+ expect(await page.locator('.landing-hero img').evaluate(i=>i.naturalWidth)).toBeGreaterThan(0);
+});
+
+test('live search keeps focus, limits suggestions and preserves collection filters',async({page})=>{
+ await page.setViewportSize({width:390,height:1000});await go(page,'home');
+ const input=page.locator('#mobile-query');await input.focus();await page.evaluate(()=>window.searchNode=document.querySelector('#mobile-query'));
+ for(const letter of 'ganesha'){await input.pressSequentially(letter);await expect(page.locator('.results-heading h1')).toContainText(await input.inputValue());expect(await input.evaluate(i=>i===window.searchNode&&i===document.activeElement)).toBeTruthy();expect(await page.locator('#mobile-query-suggestions [role="option"]').count()).toBeLessThanOrEqual(5)}
+ await input.fill('gan');await expect(page.locator('#mobile-query-suggestions [role="option"]')).toHaveCount(5);
+ const first=await page.locator('#mobile-query-suggestions [role="option"] span').first().textContent();await input.press('ArrowDown');await input.press('Enter');await expect(input).toHaveValue(first);await expect(input).toHaveAttribute('aria-expanded','false');
+ await input.fill('no-piece-qzx');await expect(page.getByRole('heading',{name:'No pieces found'})).toBeVisible();await input.fill('');await expect(page.locator('#result-count')).toHaveText('330 pieces');
+ await go(page,'browse?collection=brass-idols-on-silk&sort=az');await input.fill('ganesha');await expect(page).toHaveURL(/collection=brass-idols-on-silk/);await expect(page.locator('#sort-order')).toHaveValue('az');await input.fill('');await expect(page.locator('#result-count')).toHaveText('16 pieces');
+});
+
+test('guest favourites toggle visibly, survive reload and have no pop-up',async({page})=>{
+ await go(page,'browse');const button=page.locator('.product-card .save').first();await button.click();await expect(button).toHaveAttribute('aria-pressed','true');await expect(button.locator('svg')).toHaveCSS('fill','rgb(163, 63, 78)');await expect(page.locator('#toast')).toBeHidden();await page.reload();await expect(button).toHaveAttribute('aria-pressed','true');await go(page,'saved');await expect(page.locator('.product-card')).toHaveCount(1);await page.locator('.save').click();await expect(page.getByRole('heading',{name:'Keep your favourites close'})).toBeVisible();
+});
+
+test('cart quantities, notes, persistence and WhatsApp draft stay consistent',async({page})=>{
+ await go(page,'browse');await page.locator('.product-price button').first().click();await go(page,'cart');await expect(page.locator('.cart-item')).toHaveCount(1);await page.locator('[data-step="1"]').click();await page.locator('#cart-notes').fill('For a housewarming');await page.reload();await expect(page.locator('.cart-item input')).toHaveValue('2');await expect(page.locator('#cart-notes')).toHaveValue('For a housewarming');await page.locator('[data-action="enquire-cart"]').click();await expect(page.locator('#enquiry-text')).toHaveValue(/Qty 2/);await expect(page.locator('#enquiry-text')).toHaveValue(/For a housewarming/);await expect(page.locator('#whatsapp-link')).toHaveAttribute('href',/^https:\/\/wa\.me\/919940419286\?text=/);await page.keyboard.press('Escape');await page.locator('[data-action="remove"]').click();await expect(page.getByRole('heading',{name:'Your cart is waiting'})).toBeVisible();await page.getByRole('button',{name:'Undo',exact:true}).click();await expect(page.locator('.cart-item')).toHaveCount(1);
+});
+
+test('filters, keyboard focus and browser Back preserve browsing context',async({page})=>{
+ await page.setViewportSize({width:390,height:1000});await go(page,'browse');await page.getByRole('button',{name:'Filters',exact:true}).click();await page.locator('#filter-collection').selectOption('pooja-room-series');await page.locator('#filter-sub').selectOption('ashtalakshmi-series');await page.getByRole('button',{name:'Show pieces'}).click();await expect(page.locator('.product-card')).toHaveCount(8);await go(page,'browse');await page.getByRole('button',{name:'Load more pieces'}).click();await expect(page.locator('.product-card')).toHaveCount(48);const item=page.locator('.image-link').nth(28);await item.scrollIntoViewIfNeeded();const scroll=await page.evaluate(()=>scrollY);await item.click();await expect(page.locator('.detail')).toBeVisible();await page.goBack();await expect(page.locator('.product-card')).toHaveCount(48);await expect.poll(()=>page.evaluate(()=>scrollY)).toBeGreaterThan(scroll-80);
+});
+
+test('image viewer supports fit, zoom, wheel, pan and focus containment',async({page})=>{
+ await go(page,'browse');await page.locator('.image-link').first().click();await page.locator('[data-action="zoom"]').click();await page.locator('#zoom-image').evaluate(i=>i.decode());await expect(page.locator('#zoom-level')).toHaveText('100%');await page.getByRole('button',{name:'Zoom in',exact:true}).click();await expect(page.locator('#zoom-level')).toHaveText('125%');await page.getByRole('button',{name:'Fit image'}).click();await page.locator('#zoom-viewport').hover();await page.mouse.wheel(0,-350);await expect.poll(async()=>parseInt(await page.locator('#zoom-level').textContent())).toBeGreaterThan(100);const box=await page.locator('#zoom-viewport').boundingBox();const before=await page.locator('#zoom-image').evaluate(i=>i.style.transform);await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();await page.mouse.move(box.x+box.width/2+50,box.y+box.height/2+50,{steps:5});await page.mouse.up();expect(await page.locator('#zoom-image').evaluate(i=>i.style.transform)).not.toBe(before);await page.locator('#zoom-viewport').focus();await page.keyboard.press('Tab');await expect(page.getByRole('button',{name:'Close image'})).toBeFocused();await page.keyboard.press('Escape');await expect(page.locator('#image-dialog')).not.toBeVisible();
+});
+
+test('gifting generates a complete enquiry without contacting an external service',async({page})=>{
+ await go(page,'gifting');await page.locator('#gift-quantity').fill('25');await page.locator('#gift-brief').fill('Personalised wedding keepsakes');await page.getByRole('button',{name:'Discuss with our studio'}).click();await expect(page.locator('#enquiry-text')).toHaveValue(/Approximate quantity: 25/);await expect(page.locator('#enquiry-text')).toHaveValue(/Personalised wedding keepsakes/);
+});
+
+for(const width of [320,390,768,1440])test(`all pages reflow at ${width}px with local assets`,async({page})=>{
+ await page.setViewportSize({width,height:1000});for(const route of ['home','browse','story','gifting','contact','saved','cart']){await go(page,route);expect(await page.evaluate(()=>document.documentElement.scrollWidth),route).toBeLessThanOrEqual(width);const visibleImages=page.locator('img:visible');await expect.poll(async()=>visibleImages.evaluateAll(images=>images.filter(i=>i.complete&&!i.naturalWidth).length)).toBe(0)}
+});

@@ -2,7 +2,7 @@
  'use strict';
  const {products,collections,subs,story}=window.VRIKSHA_DATA;
  const byId=new Map(products.map(p=>[p.id,p]));
- const base='https://www.vriksha.co.in';
+ const base='assets/images';
  const $=(s,r=document)=>r.querySelector(s);
  const $$=(s,r=document)=>[...r.querySelectorAll(s)];
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
