@@ -1,0 +1,214 @@
+[
+  {
+    "name": "home-desktop",
+    "url": "/",
+    "title": "Vriksha - Cultural Gift Shop",
+    "bodyWidth": 1440,
+    "viewport": 1440,
+    "headings": [
+      "Our story",
+      "Connect"
+    ],
+    "brokenImages": [],
+    "productCount": 0
+  },
+  {
+    "name": "home-mobile",
+    "url": "/",
+    "title": "Vriksha - Cultural Gift Shop",
+    "bodyWidth": 390,
+    "viewport": 390,
+    "headings": [
+      "Our story",
+      "Connect"
+    ],
+    "brokenImages": [],
+    "productCount": 0
+  },
+  {
+    "name": "collection-mobile",
+    "url": "/products/brass-idols-on-silk",
+    "title": "Vriksha - Cultural Gift Shop",
+    "bodyWidth": 390,
+    "viewport": 390,
+    "headings": [],
+    "brokenImages": [],
+    "productCount": 16,
+    "firstProductTop": 842.796875
+  },
+  {
+    "name": "product-viewer",
+    "text": "×\nGanesha Face\n— Click/tap to zoom, wheel to zoom, drag to pan",
+    "buttons": [
+      "×"
+    ]
+  },
+  {
+    "name": "products-mobile",
+    "url": "/products",
+    "title": "Vriksha - Cultural Gift Shop",
+    "bodyWidth": 390,
+    "viewport": 390,
+    "headings": [
+      "Our products"
+    ],
+    "brokenImages": [],
+    "productCount": 0
+  },
+  {
+    "name": "contact-mobile",
+    "url": "/contact",
+    "title": "Vriksha - Cultural Gift Shop",
+    "bodyWidth": 390,
+    "viewport": 390,
+    "headings": [
+      "Connect"
+    ],
+    "brokenImages": [],
+    "productCount": 0
+  },
+  {
+    "url": "/products/brass-idols-on-gold-metal-art",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 19,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/brass-on-solid-wood",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 17,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/gold-metal-art",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 27,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/indian-art-on-prabhavali/gods-on-prabhavali",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 52,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 28,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/indian-art-on-prabhavali/indianart-on-prabhavali",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 27,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/indian-art-on-prabhavali",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 0,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/mementos",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 23,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/pooja-room-series/arupadai-veedu",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 6,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/pooja-room-series/ashtalakshmi-series",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 8,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/pooja-room-series/dasavatar",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 10,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/pooja-room-series/gods-on-gold-metal",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 37,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/pooja-room-series/gods-on-solid-wood",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 17,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/pooja-room-series/miniature-gods",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 16,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/pooja-room-series/various-gods-series",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 13,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/pooja-room-series",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 0,
+    "brokenImages": []
+  },
+  {
+    "url": "/search?q=ganesha",
+    "status": 404,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 0,
+    "brokenImages": []
+  },
+  {
+    "url": "/products/serving-trays",
+    "status": 200,
+    "bodyWidth": 390,
+    "viewport": 390,
+    "productCount": 14,
+    "brokenImages": []
+  }
+]

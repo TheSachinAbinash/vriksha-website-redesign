@@ -1,0 +1,78 @@
+[
+  {
+    "route": "story",
+    "width": 320,
+    "viewport": 320,
+    "content": 320,
+    "heroImageHeight": 198.609375
+  },
+  {
+    "route": "gifting",
+    "width": 320,
+    "viewport": 320,
+    "content": 320
+  },
+  {
+    "route": "contact",
+    "width": 320,
+    "viewport": 320,
+    "content": 320
+  },
+  {
+    "route": "story",
+    "width": 390,
+    "viewport": 390,
+    "content": 390,
+    "heroImageHeight": 246.890625
+  },
+  {
+    "route": "gifting",
+    "width": 390,
+    "viewport": 390,
+    "content": 390
+  },
+  {
+    "route": "contact",
+    "width": 390,
+    "viewport": 390,
+    "content": 390
+  },
+  {
+    "route": "story",
+    "width": 768,
+    "viewport": 768,
+    "content": 768,
+    "heroImageHeight": 270.40625
+  },
+  {
+    "route": "gifting",
+    "width": 768,
+    "viewport": 768,
+    "content": 768
+  },
+  {
+    "route": "contact",
+    "width": 768,
+    "viewport": 768,
+    "content": 768
+  },
+  {
+    "route": "story",
+    "width": 1440,
+    "viewport": 1440,
+    "content": 1440,
+    "heroImageHeight": 417.078125
+  },
+  {
+    "route": "gifting",
+    "width": 1440,
+    "viewport": 1440,
+    "content": 1440
+  },
+  {
+    "route": "contact",
+    "width": 1440,
+    "viewport": 1440,
+    "content": 1440
+  }
+]

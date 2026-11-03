@@ -1,0 +1,38 @@
+{
+  "checks": [
+    "Homepage has a separate editorial hero, eight collection links and four curated pieces.",
+    "Heart fills rose immediately, persists after reload and returns to an outline when deselected.",
+    "Product-detail saved state matches the card and toggles off.",
+    "home: no horizontal overflow at 320px",
+    "browse: no horizontal overflow at 320px",
+    "story: no horizontal overflow at 320px",
+    "gifting: no horizontal overflow at 320px",
+    "contact: no horizontal overflow at 320px",
+    "cart: no horizontal overflow at 320px",
+    "home: no horizontal overflow at 390px",
+    "browse: no horizontal overflow at 390px",
+    "story: no horizontal overflow at 390px",
+    "gifting: no horizontal overflow at 390px",
+    "contact: no horizontal overflow at 390px",
+    "cart: no horizontal overflow at 390px",
+    "home: no horizontal overflow at 768px",
+    "browse: no horizontal overflow at 768px",
+    "story: no horizontal overflow at 768px",
+    "gifting: no horizontal overflow at 768px",
+    "contact: no horizontal overflow at 768px",
+    "cart: no horizontal overflow at 768px",
+    "home: no horizontal overflow at 1440px",
+    "browse: no horizontal overflow at 1440px",
+    "story: no horizontal overflow at 1440px",
+    "gifting: no horizontal overflow at 1440px",
+    "contact: no horizontal overflow at 1440px",
+    "cart: no horizontal overflow at 1440px",
+    "Saved page shows selected hearts; deselecting removes the piece."
+  ],
+  "selectedHeart": {
+    "color": "rgb(163, 63, 78)",
+    "fill": "rgb(163, 63, 78)",
+    "bg": "rgb(252, 231, 233)"
+  },
+  "errors": []
+}

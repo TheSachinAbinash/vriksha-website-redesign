@@ -1,0 +1,3868 @@
+[
+  {
+    "route": "/products/brass-idols-on-gold-metal-art",
+    "sourceFile": "live-snapshot/brass-idols-on-gold-metal-art.html",
+    "productCount": 19,
+    "productIds": [
+      "brass-idols-on-gold-metal-art__direct__1",
+      "brass-idols-on-gold-metal-art__direct__2",
+      "brass-idols-on-gold-metal-art__direct__3",
+      "brass-idols-on-gold-metal-art__direct__4",
+      "brass-idols-on-gold-metal-art__direct__5",
+      "brass-idols-on-gold-metal-art__direct__6",
+      "brass-idols-on-gold-metal-art__direct__7",
+      "brass-idols-on-gold-metal-art__direct__8",
+      "brass-idols-on-gold-metal-art__direct__9",
+      "brass-idols-on-gold-metal-art__direct__10",
+      "brass-idols-on-gold-metal-art__direct__11",
+      "brass-idols-on-gold-metal-art__direct__12",
+      "brass-idols-on-gold-metal-art__direct__13",
+      "brass-idols-on-gold-metal-art__direct__14",
+      "brass-idols-on-gold-metal-art__direct__15",
+      "brass-idols-on-gold-metal-art__direct__16",
+      "brass-idols-on-gold-metal-art__direct__17",
+      "brass-idols-on-gold-metal-art__direct__18",
+      "brass-idols-on-gold-metal-art__direct__19"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/2-brass-idols-on-gold-metal-mobile1.webp"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/brass-idols-on-silk-banner1.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/aiyappa-on-gold-16x16-01.webp",
+        "alt": "Aiyappa on Gold (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/apsaras-on-gold-16x16.webp",
+        "alt": "Apsaras on Gold (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/ashtalakshmi.webp",
+        "alt": "Ashtalakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/balaji-on-gold-16x16-01.webp",
+        "alt": "Balaji on Gold (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/budha-on-gold-16x16-01.webp",
+        "alt": "Buddha on Gold (16x16 – 01)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/budha-on-gold-16x16.webp",
+        "alt": "Buddha on Gold (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/dasavatar-20x20.webp",
+        "alt": "Dasavatar (20x20)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/dasavatar-prabhavali.webp",
+        "alt": "Dasavatar Prabhavali",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/dasavatar.webp",
+        "alt": "Dasavatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/durga-on-gold-16x16.webp",
+        "alt": "Durga on Gold (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/krishna-on-gold-16x16-01.webp",
+        "alt": "Krishna on Gold (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/lakshmi-on-gold-16x16-01.webp",
+        "alt": "Lakshmi on Gold (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/lalita-on-gold-16x16-01.webp",
+        "alt": "Lalita on Gold (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/mahavishnu-on-gold.webp",
+        "alt": "Mahavishnu on Gold",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/musical-ganesha-on-gold-01.webp",
+        "alt": "Musical Ganesha on Gold",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/musical-ganesha-on-gold-16x16-01.webp",
+        "alt": "Musical Ganesha on Gold (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/saraswati-on-gold.webp",
+        "alt": "Saraswati on Gold",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/siva-on-gold-16x16-01.webp",
+        "alt": "Siva on Gold (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-gold-metal-art/product-images/siva-parvati-on-gold.webp",
+        "alt": "Siva Parvati on Gold",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/page-d56a695855858996.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/brass-idols-on-silk",
+    "sourceFile": "live-snapshot/brass-idols-on-silk.html",
+    "productCount": 16,
+    "productIds": [
+      "brass-idols-on-silk__direct__1",
+      "brass-idols-on-silk__direct__2",
+      "brass-idols-on-silk__direct__3",
+      "brass-idols-on-silk__direct__4",
+      "brass-idols-on-silk__direct__5",
+      "brass-idols-on-silk__direct__6",
+      "brass-idols-on-silk__direct__7",
+      "brass-idols-on-silk__direct__8",
+      "brass-idols-on-silk__direct__9",
+      "brass-idols-on-silk__direct__10",
+      "brass-idols-on-silk__direct__11",
+      "brass-idols-on-silk__direct__12",
+      "brass-idols-on-silk__direct__13",
+      "brass-idols-on-silk__direct__14",
+      "brass-idols-on-silk__direct__15",
+      "brass-idols-on-silk__direct__16"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/brass-idols-on-silk-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/brass-idols-on-silk-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/01-ganesha-face.webp",
+        "alt": "Ganesha Face",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/02-ganesha-with-bell.webp",
+        "alt": "Ganesha With Bell",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/03-kandrishti-ganesha.webp",
+        "alt": "Kandrishti Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/04-wall-hanging-ganesha.webp",
+        "alt": "Wall Hanging Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/05-maa-durga-big.webp",
+        "alt": "Maa Durga",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/06-balaji-medium.webp",
+        "alt": "Balaji (Medium)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/07-balaji-face.webp",
+        "alt": "Balaji Face",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/08-balaji-big.webp",
+        "alt": "Balaji (Big)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/09-dasavatar.webp",
+        "alt": "Dasavatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/10-lamp-with-parrots.webp",
+        "alt": "Lamp With Parrots",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/11-prabhavali.webp",
+        "alt": "Prabhavali",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/12-prabhavali-with-ganesha.webp",
+        "alt": "Prabhavali With Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/13-prabhavali-with-krishna.webp",
+        "alt": "Prabhavali With Krishna",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/14-prabhavali-with-vel.webp",
+        "alt": "Prabhavali With Vel",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/15-prabhavali-with-shank.webp",
+        "alt": "Prabhavali With Shank",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-silk/product-images/16-prabhavali-with-chakra.webp",
+        "alt": "Prabhavali With Chakra",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/page-d56a695855858996.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/brass-on-solid-wood",
+    "sourceFile": "live-snapshot/brass-on-solid-wood.html",
+    "productCount": 17,
+    "productIds": [
+      "brass-on-solid-wood__direct__1",
+      "brass-on-solid-wood__direct__3",
+      "brass-on-solid-wood__direct__5",
+      "brass-on-solid-wood__direct__6",
+      "brass-on-solid-wood__direct__7",
+      "brass-on-solid-wood__direct__8",
+      "brass-on-solid-wood__direct__10",
+      "brass-on-solid-wood__direct__12",
+      "brass-on-solid-wood__direct__14",
+      "brass-on-solid-wood__direct__15",
+      "brass-on-solid-wood__direct__17",
+      "brass-on-solid-wood__direct__2",
+      "brass-on-solid-wood__direct__4",
+      "brass-on-solid-wood__direct__9",
+      "brass-on-solid-wood__direct__11",
+      "brass-on-solid-wood__direct__13",
+      "brass-on-solid-wood__direct__16"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/3-brass-on-solid-wood-mobile1.webp"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/brass-on-solid-wood.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/aandaal.webp",
+        "alt": "Aandaal",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/balaji.webp",
+        "alt": "Balaji",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/ganesha.webp",
+        "alt": "Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/hanuman.webp",
+        "alt": "Hanuman",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/kamakshi.webp",
+        "alt": "Kamakshi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/krishna.webp",
+        "alt": "Krishna",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/lakshmi.webp",
+        "alt": "Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/saibaba.webp",
+        "alt": "Saibaba",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/saraswati.webp",
+        "alt": "Saraswati",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/siva-parvati.webp",
+        "alt": "Siva Parvati",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/subramanya.webp",
+        "alt": "Subramanya",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/balaji-on-lotuss.webp",
+        "alt": "Balaji on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/ganesha-on-lotuss.webp",
+        "alt": "Ganesha on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/lakshmi-on-lotuss.webp",
+        "alt": "Lakshmi on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/ragavendra-on-lotuss.webp",
+        "alt": "Ragavendra on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/saraswati-on-lotuss.webp",
+        "alt": "Saraswati on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/brass-idols-on-solid-wood/product-images/subramanya-on-lotuss.webp",
+        "alt": "Subramanya on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/page-d56a695855858996.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/contact",
+    "sourceFile": "live-snapshot/contact.html",
+    "productCount": 0,
+    "productIds": [],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort/",
+      "https://www.instagram.com/vrikshapresentationport/",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/homepage/logo.webp",
+        "alt": "",
+        "aria-hidden": "true",
+        "class": "ContactSection_bgLogo__U9a6x"
+      },
+      {
+        "alt": "Vriksha studio office",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 768px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "180",
+        "height": "145",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "ContactSection_logo__pinHV",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcontact-vriksha-logo.webp&w=256&q=75 1x, /_next/image?url=%2Fhomepage%2Fcontact-vriksha-logo.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fhomepage%2Fcontact-vriksha-logo.webp&w=384&q=75"
+      },
+      {
+        "alt": "Vriksha studio office",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 768px) 100vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "Connect",
+      "Indian Home Decor Studio",
+      "Vasumathi Ramesh: 9940419286",
+      "Ramesh Kannan: 9444403249",
+      "1B, Prince Arcade",
+      "22A, Cathedral Road",
+      "Chennai 600086",
+      "vrikshaa@gmail.com",
+      "www.vriksha.co.in",
+      "Get in Touch",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/3a9e7ef7fca9e1db.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/5487-ee1bbe1751cb47d8.js",
+      "/_next/static/chunks/app/contact/page-3750ef3e33641613.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/gold-metal-art",
+    "sourceFile": "live-snapshot/gold-metal-art.html",
+    "productCount": 27,
+    "productIds": [
+      "gold-metal-art__direct__1",
+      "gold-metal-art__direct__3",
+      "gold-metal-art__direct__4",
+      "gold-metal-art__direct__5",
+      "gold-metal-art__direct__6",
+      "gold-metal-art__direct__7",
+      "gold-metal-art__direct__8",
+      "gold-metal-art__direct__9",
+      "gold-metal-art__direct__10",
+      "gold-metal-art__direct__11",
+      "gold-metal-art__direct__12",
+      "gold-metal-art__direct__13",
+      "gold-metal-art__direct__14",
+      "gold-metal-art__direct__15",
+      "gold-metal-art__direct__16",
+      "gold-metal-art__direct__17",
+      "gold-metal-art__direct__18",
+      "gold-metal-art__direct__19",
+      "gold-metal-art__direct__20",
+      "gold-metal-art__direct__21",
+      "gold-metal-art__direct__22",
+      "gold-metal-art__direct__23",
+      "gold-metal-art__direct__24",
+      "gold-metal-art__direct__25",
+      "gold-metal-art__direct__26",
+      "gold-metal-art__direct__27",
+      "gold-metal-art__direct__28"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/gold-metal-art/4-gold-metalart-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/gold-metal-art/gold-metalart-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/apsara-jaipur-palace.webp",
+        "alt": "Apsara – Jaipur Palace",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/apsaras-on-gold-18x24.webp",
+        "alt": "Apsaras on Gold (18x24)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/budha-with-tree-of-life.webp",
+        "alt": "Buddha with Tree of Life",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/budha.webp",
+        "alt": "Buddha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/ganesha-on-gold.webp",
+        "alt": "Ganesha on Gold",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/ganesha-on-lillies-6x6.webp",
+        "alt": "Ganesha on Lillies (6x6)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/ganesha-12x12.webp",
+        "alt": "Ganesha (12x12)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/kamakshi-on-gold-metal-6x6.webp",
+        "alt": "Kamakshi on Gold Metal (6x6)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/krishna-jaipur-palace.webp",
+        "alt": "Krishna – Jaipur Palace",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/krishna-tree-of-life.webp",
+        "alt": "Krishna – Tree of Life",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/lakshmi-gold-metal.webp",
+        "alt": "Lakshmi on Gold Metal",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/lakshmi-on-gold-metal-6x6.webp",
+        "alt": "Lakshmi on Gold Metal (6x6)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/lillies-2x2.webp",
+        "alt": "Lillies (2x2)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/lillies-on-gold-12x12.webp",
+        "alt": "Lillies on Gold (12x12)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/peacock.webp",
+        "alt": "Peacock",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/photoframe-01.webp",
+        "alt": "Photo Frame – 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/photoframe-02.webp",
+        "alt": "Photo Frame – 02",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/pichwai-gold-metal.webp",
+        "alt": "Pichwai on Gold Metal",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/quote.webp",
+        "alt": "Quote Frame",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/saraswati-on-gold-metal-6x6.webp",
+        "alt": "Saraswati on Gold Metal (6x6)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/saraswati.webp",
+        "alt": "Saraswati",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/siva-on-gold-metal-6x6.webp",
+        "alt": "Siva on Gold Metal (6x6)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/sree-yantra.webp",
+        "alt": "Sree Yantra",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/tree-of-life-with-cows-16x16.webp",
+        "alt": "Tree of Life with Cows (16x16)",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/tree-of-life-with-cows.webp",
+        "alt": "Tree of Life with Cows",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/yasodha-krishna-1.webp",
+        "alt": "Yasodha Krishna – 1",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/gold-metal-art/product-images/yasodha-krishna.webp",
+        "alt": "Yasodha Krishna",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/page-d56a695855858996.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/",
+    "sourceFile": "live-snapshot/home.html",
+    "productCount": 0,
+    "productIds": [],
+    "links": [
+      "/",
+      "/products/brass-idols-on-silk",
+      "/products/brass-idols-on-gold-metal-art",
+      "/products/brass-on-solid-wood",
+      "/products/pooja-room-series",
+      "/products/gold-metal-art",
+      "/products/indian-art-on-prabhavali",
+      "/products/serving-trays",
+      "/products/mementos",
+      "https://www.facebook.com/VrikshaAPresentationPort/",
+      "https://www.instagram.com/vrikshapresentationport/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "120",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "OurStorySection_logo__PQNSj",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fhomepage%2Flogo2.webp&w=128&q=75 1x, /_next/image?url=%2Fhomepage%2Flogo2.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fhomepage%2Flogo2.webp&w=256&q=75"
+      },
+      {
+        "alt": "Vriksha studio office",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 768px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Foffice1.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Foffice1.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Vriksha studio office",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 768px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Foffice1.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Foffice1.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Foffice1.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Brass Idols on Silk",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 600px) 100vw, 33vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=256&q=75 256w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-silk-vertical.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Brass Idols on Gold Metal Art",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 600px) 100vw, 33vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=256&q=75 256w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-idols-on-gold-metal-vertical.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Brass on Solid Wood",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 600px) 100vw, 33vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=256&q=75 256w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcategories%2Fbrass-on-solid-wood-vertical.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Pooja Room Series",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 600px) 100vw, 33vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=256&q=75 256w, /_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcategories%2Fpooja-room-series-vertical.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Gold Metal Art",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 600px) 100vw, 33vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=256&q=75 256w, /_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcategories%2Fgold-metalart-vertical.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Indian Art on Prabhavali",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 600px) 100vw, 33vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=256&q=75 256w, /_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcategories%2Findian-art-on-prabhavali-vertical.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Serving Trays",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 600px) 100vw, 33vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=256&q=75 256w, /_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcategories%2Fserving-trays-vertical.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Mementos",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 600px) 100vw, 33vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=256&q=75 256w, /_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcategories%2Fmementos-vertical.webp&w=3840&q=75"
+      },
+      {
+        "alt": "",
+        "loading": "lazy",
+        "width": "300",
+        "height": "300",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "ContactSection_bgLogo__jeBcp",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fhomepage%2Flogo.webp&w=384&q=75 1x, /_next/image?url=%2Fhomepage%2Flogo.webp&w=640&q=75 2x",
+        "src": "/_next/image?url=%2Fhomepage%2Flogo.webp&w=640&q=75"
+      },
+      {
+        "alt": "Vriksha studio office",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 768px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=384&q=75 384w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "180",
+        "height": "145",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "ContactSection_logo__BrnhO",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcontact-vriksha-logo.webp&w=256&q=75 1x, /_next/image?url=%2Fhomepage%2Fcontact-vriksha-logo.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fhomepage%2Fcontact-vriksha-logo.webp&w=384&q=75"
+      },
+      {
+        "alt": "Vriksha studio office",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 768px) 100vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Fcontact-image.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "Our story",
+      "Vriksha is a boutique creative studio born from the shared passion of husband-and-wife duo Vasumathi and Ramesh Kannan. What began as a small dream has grown into a space where art, storytelling, and craftsmanship come together.",
+      "At the heart of Vriksha is Vasumathi, the artist whose hands and imagination shape every beautiful piece. Her work blends sensitivity, detail, and a deep love for artistry. Complementing her is Ramesh, the creative mind and copywriter who brings ideas to life with thoughtful concepts and expressive words.",
+      "Together, they create a wide range of bespoke home décor products, each crafted with intention and care. Vriksha also specialises in customised mementos, personalised cards, and keepsakes for weddings, special occasions, and celebrations of every kind — pieces designed to be cherished for years.",
+      "At Vriksha, every creation has a story, a soul, and a touch of the personal. It’s not just a studio — it’s a celebration of creativity, collaboration, and meaningful craftsmanship.",
+      "Our products",
+      "Brass Idols on Silk",
+      "Brass Idols on Gold Metal Art",
+      "Brass on Solid Wood",
+      "Pooja Room Series",
+      "Gold Metal Art",
+      "Indian Art on Prabhavali",
+      "Serving Trays",
+      "Mementos",
+      "Connect",
+      "Indian Home Decor Studio",
+      "Vasumathi Ramesh: 9940419286",
+      "Ramesh Kannan: 9444403249",
+      "1B, Prince Arcade",
+      "22A, Cathedral Road",
+      "Chennai 600086",
+      "vrikshaa@gmail.com",
+      "www.vriksha.co.in",
+      "https://www.facebook.com/",
+      "VrikshaAPresentationPort/",
+      "https://www.instagram.com/",
+      "vrikshapresentationport/",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/ce5128ac6708c013.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/page-65c5fe8481c3e430.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/indian-art-on-prabhavali/gods-on-prabhavali",
+    "sourceFile": "live-snapshot/indian-art-on-prabhavali--gods-on-prabhavali.html",
+    "productCount": 52,
+    "productIds": [
+      "indian-art-on-prabhavali__gods-on-prabhavali__1",
+      "indian-art-on-prabhavali__gods-on-prabhavali__2",
+      "indian-art-on-prabhavali__gods-on-prabhavali__3",
+      "indian-art-on-prabhavali__gods-on-prabhavali__4",
+      "indian-art-on-prabhavali__gods-on-prabhavali__5",
+      "indian-art-on-prabhavali__gods-on-prabhavali__6",
+      "indian-art-on-prabhavali__gods-on-prabhavali__7",
+      "indian-art-on-prabhavali__gods-on-prabhavali__8",
+      "indian-art-on-prabhavali__gods-on-prabhavali__9",
+      "indian-art-on-prabhavali__gods-on-prabhavali__10",
+      "indian-art-on-prabhavali__gods-on-prabhavali__11",
+      "indian-art-on-prabhavali__gods-on-prabhavali__12",
+      "indian-art-on-prabhavali__gods-on-prabhavali__13",
+      "indian-art-on-prabhavali__gods-on-prabhavali__14",
+      "indian-art-on-prabhavali__gods-on-prabhavali__15",
+      "indian-art-on-prabhavali__gods-on-prabhavali__16",
+      "indian-art-on-prabhavali__gods-on-prabhavali__17",
+      "indian-art-on-prabhavali__gods-on-prabhavali__18",
+      "indian-art-on-prabhavali__gods-on-prabhavali__19",
+      "indian-art-on-prabhavali__gods-on-prabhavali__20",
+      "indian-art-on-prabhavali__gods-on-prabhavali__21",
+      "indian-art-on-prabhavali__gods-on-prabhavali__22",
+      "indian-art-on-prabhavali__gods-on-prabhavali__23",
+      "indian-art-on-prabhavali__gods-on-prabhavali__24",
+      "indian-art-on-prabhavali__gods-on-prabhavali__25",
+      "indian-art-on-prabhavali__gods-on-prabhavali__26",
+      "indian-art-on-prabhavali__gods-on-prabhavali__27",
+      "indian-art-on-prabhavali__gods-on-prabhavali__28",
+      "indian-art-on-prabhavali__gods-on-prabhavali__29",
+      "indian-art-on-prabhavali__gods-on-prabhavali__30",
+      "indian-art-on-prabhavali__gods-on-prabhavali__31",
+      "indian-art-on-prabhavali__gods-on-prabhavali__32",
+      "indian-art-on-prabhavali__gods-on-prabhavali__33",
+      "indian-art-on-prabhavali__gods-on-prabhavali__34",
+      "indian-art-on-prabhavali__gods-on-prabhavali__35",
+      "indian-art-on-prabhavali__gods-on-prabhavali__36",
+      "indian-art-on-prabhavali__gods-on-prabhavali__37",
+      "indian-art-on-prabhavali__gods-on-prabhavali__38",
+      "indian-art-on-prabhavali__gods-on-prabhavali__39",
+      "indian-art-on-prabhavali__gods-on-prabhavali__40",
+      "indian-art-on-prabhavali__gods-on-prabhavali__41",
+      "indian-art-on-prabhavali__gods-on-prabhavali__42",
+      "indian-art-on-prabhavali__gods-on-prabhavali__43",
+      "indian-art-on-prabhavali__gods-on-prabhavali__44",
+      "indian-art-on-prabhavali__gods-on-prabhavali__45",
+      "indian-art-on-prabhavali__gods-on-prabhavali__46",
+      "indian-art-on-prabhavali__gods-on-prabhavali__47",
+      "indian-art-on-prabhavali__gods-on-prabhavali__48",
+      "indian-art-on-prabhavali__gods-on-prabhavali__49",
+      "indian-art-on-prabhavali__gods-on-prabhavali__50",
+      "indian-art-on-prabhavali__gods-on-prabhavali__51",
+      "indian-art-on-prabhavali__gods-on-prabhavali__52"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/indian-god-on-prabhavali-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/indian-god-on-prabhavali-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/aiyappan.webp",
+        "alt": "Aiyappan",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/alamelu-thayar.webp",
+        "alt": "Alamelu Thayar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/annapoorani.webp",
+        "alt": "Annapoorani",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/balathiripura-sundaar.webp",
+        "alt": "Balathiripura Sundari",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/dakshniamurthy.webp",
+        "alt": "Dakshinamurthy",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/gajalakshmi-01.webp",
+        "alt": "Gajalakshmi 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/gajalakshmi-02.webp",
+        "alt": "Gajalakshmi 02",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/gajalakshmi.webp",
+        "alt": "Gajalakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/ganapathy-01.webp",
+        "alt": "Ganapathy 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/ganapathy.webp",
+        "alt": "Ganapathy",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/ganesha.webp",
+        "alt": "Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/govarthana.webp",
+        "alt": "Govardhana",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/grahalakshmi-01.webp",
+        "alt": "Grahala Lakshmi 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/grahalakshmi.webp",
+        "alt": "Grahala Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/hanuman-01.webp",
+        "alt": "Hanuman 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/hanuman-02.webp",
+        "alt": "Hanuman 02",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/hanuman-03.webp",
+        "alt": "Hanuman 03",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/kamakshi.webp",
+        "alt": "Kamakshi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/krishna-01.webp",
+        "alt": "Krishna 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/krishna-02.webp",
+        "alt": "Krishna 02",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/krishna-03.webp",
+        "alt": "Krishna 03",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/kubera-lakshmi.webp",
+        "alt": "Kubera Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/lakshmi-narasimha.webp",
+        "alt": "Lakshmi Narasimha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/lakshmi-saras-ganesh.webp",
+        "alt": "Lakshmi Saras Ganesh",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/lakshmi.webp",
+        "alt": "Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/lalitha-01.webp",
+        "alt": "Lalitha 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/lalitha.webp",
+        "alt": "Lalitha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/mahaperiyava.webp",
+        "alt": "Mahaperiyava",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/meenakshi.webp",
+        "alt": "Meenakshi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/mookambika.webp",
+        "alt": "Mookambika",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-01.webp",
+        "alt": "Murugan 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-02.webp",
+        "alt": "Murugan 02",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-03.webp",
+        "alt": "Murugan 03",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-04.webp",
+        "alt": "Murugan 04",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-05.webp",
+        "alt": "Murugan 05",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/murugan-06.webp",
+        "alt": "Murugan 06",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/nataraja.webp",
+        "alt": "Nataraja",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/radhakrishna.webp",
+        "alt": "Radha Krishna",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/ram-lalla.webp",
+        "alt": "Ram Lalla",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/ramdarbar-01.webp",
+        "alt": "Ram Darbar 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/ramdarbar.webp",
+        "alt": "Ram Darbar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/rammdarbar-02.webp",
+        "alt": "Ram Darbar 02",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/sainath.webp",
+        "alt": "Sainath",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/saraswathi-02.webp",
+        "alt": "Saraswathi 02",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/saraswathi-03.webp",
+        "alt": "Saraswathi 03",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/saraswathi.webp",
+        "alt": "Saraswathi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/shiva-on-rishabam.webp",
+        "alt": "Shiva on Rishabam",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/shyamala.webp",
+        "alt": "Shyamala",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/sivaparivar-01.webp",
+        "alt": "Siva Parivar 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/sivaparivar.webp",
+        "alt": "Siva Parivar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/tirupati-balaji.webp",
+        "alt": "Tirupati Balaji",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/venkateswara.webp",
+        "alt": "Venkateswara",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/%5Bsubcategory%5D/page-ad2c33f056a1dbd6.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali",
+    "sourceFile": "live-snapshot/indian-art-on-prabhavali--indian-god-with-gold-on-prabhavali.html",
+    "productCount": 28,
+    "productIds": [
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__1",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__2",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__3",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__4",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__5",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__6",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__7",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__8",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__9",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__10",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__11",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__12",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__13",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__14",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__15",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__16",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__17",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__18",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__19",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__20",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__21",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__22",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__23",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__24",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__25",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__26",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__27",
+      "indian-art-on-prabhavali__indian-god-with-gold-on-prabhavali__28"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali//indian-god-with-gold-on-prabhavali/indian-god-on-gold-prabhavali-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali//indian-god-with-gold-on-prabhavali/indian-god-on-gold-prabhavali-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/aandaal.webp",
+        "alt": "Aandaal",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/aiyappa.webp",
+        "alt": "Aiyappa",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/alamelu.webp",
+        "alt": "Alamelu",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/annalakshmi.webp",
+        "alt": "Annalakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/balaji.webp",
+        "alt": "Balaji",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/balambal.webp",
+        "alt": "Balambal",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/ganesha.webp",
+        "alt": "Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/gowri-ganesha.webp",
+        "alt": "Gowri Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/hanuman.webp",
+        "alt": "Hanuman",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/kamadenu.webp",
+        "alt": "Kamadenu",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/krishna.webp",
+        "alt": "Krishna",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/lalita.webp",
+        "alt": "Lalita",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/maa-durga.webp",
+        "alt": "Maa Durga",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/mahalakshmi.webp",
+        "alt": "Mahalakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/mahaperiava.webp",
+        "alt": "Mahaperiava",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/mookambika.webp",
+        "alt": "Mookambika",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/murruawith-consorts.webp",
+        "alt": "Muruga with Consorts",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/murugan.webp",
+        "alt": "Murugan",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/sainath.webp",
+        "alt": "Sainath",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/sarada.webp",
+        "alt": "Sarada",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/saraswati.webp",
+        "alt": "Saraswati",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/satyanarayana.webp",
+        "alt": "Satyanarayana",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/shyamala.webp",
+        "alt": "Shyamala",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/siva.webp",
+        "alt": "Siva",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/sivaparivar.webp",
+        "alt": "Sivaparivar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/srinath.webp",
+        "alt": "Srinath",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/varahi.webp",
+        "alt": "Varahi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali/venkat-lakshmi.webp",
+        "alt": "Venkat Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/%5Bsubcategory%5D/page-ad2c33f056a1dbd6.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/indian-art-on-prabhavali/indianart-on-prabhavali",
+    "sourceFile": "live-snapshot/indian-art-on-prabhavali--indianart-on-prabhavali.html",
+    "productCount": 27,
+    "productIds": [
+      "indian-art-on-prabhavali__indianart-on-prabhavali__1",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__2",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__3",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__4",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__5",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__6",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__7",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__8",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__9",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__10",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__11",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__12",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__13",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__14",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__15",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__16",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__17",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__18",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__19",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__20",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__21",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__22",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__23",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__24",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__25",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__26",
+      "indian-art-on-prabhavali__indianart-on-prabhavali__27"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/gods-on-prabhavali/indian-god-on-prabhavali-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/indian-art-on-prabhavali-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/01.webp",
+        "alt": "Indian Art 1",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/02.webp",
+        "alt": "Indian Art 2",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/03.webp",
+        "alt": "Indian Art 3",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/04.webp",
+        "alt": "Indian Art 4",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/05.webp",
+        "alt": "Indian Art 5",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/06.webp",
+        "alt": "Indian Art 6",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/07.webp",
+        "alt": "Indian Art 7",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/08.webp",
+        "alt": "Indian Art 8",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/09.webp",
+        "alt": "Indian Art 9",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/10.webp",
+        "alt": "Indian Art 10",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/11.webp",
+        "alt": "Indian Art 11",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/12.webp",
+        "alt": "Indian Art 12",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/13.webp",
+        "alt": "Indian Art 13",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/14.webp",
+        "alt": "Indian Art 14",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/15.webp",
+        "alt": "Indian Art 15",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/16.webp",
+        "alt": "Indian Art 16",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/17.webp",
+        "alt": "Indian Art 17",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/18.webp",
+        "alt": "Indian Art 18",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/20.webp",
+        "alt": "Indian Art 20",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/21.webp",
+        "alt": "Indian Art 21",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/22.webp",
+        "alt": "Indian Art 22",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/23.webp",
+        "alt": "Indian Art 23",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/24.webp",
+        "alt": "Indian Art 24",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/25.webp",
+        "alt": "Indian Art 25",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/26.webp",
+        "alt": "Indian Art 26",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/27.webp",
+        "alt": "Indian Art 27",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/indianart-on-prabhavali/28.webp",
+        "alt": "Indian Art 28",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/%5Bsubcategory%5D/page-ad2c33f056a1dbd6.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/indian-art-on-prabhavali",
+    "sourceFile": "live-snapshot/indian-art-on-prabhavali.html",
+    "productCount": 0,
+    "productIds": [],
+    "links": [
+      "/",
+      "/products/indian-art-on-prabhavali/gods-on-prabhavali",
+      "/products/indian-art-on-prabhavali/indianart-on-prabhavali",
+      "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/5-indian-art-on-prabhavali-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/indian-art-on-prabhavali/prabhavali-series-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "alt": "Gods on Prabhavali",
+        "loading": "lazy",
+        "width": "600",
+        "height": "400",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fproducts%2Findian-art-on-prabhavali%2Fgods-on-prabhavali%2Fthumb-indian-gods-on-prabhavali-and-silk-series.webp&w=640&q=75 1x, /_next/image?url=%2Fproducts%2Findian-art-on-prabhavali%2Fgods-on-prabhavali%2Fthumb-indian-gods-on-prabhavali-and-silk-series.webp&w=1200&q=75 2x",
+        "src": "/_next/image?url=%2Fproducts%2Findian-art-on-prabhavali%2Fgods-on-prabhavali%2Fthumb-indian-gods-on-prabhavali-and-silk-series.webp&w=1200&q=75"
+      },
+      {
+        "alt": "Indian Art on Prabhavali",
+        "loading": "lazy",
+        "width": "600",
+        "height": "400",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fproducts%2Findian-art-on-prabhavali%2Findianart-on-prabhavali%2Fthumb-indian-art-on-prabhavali-and-silk.webp&w=640&q=75 1x, /_next/image?url=%2Fproducts%2Findian-art-on-prabhavali%2Findianart-on-prabhavali%2Fthumb-indian-art-on-prabhavali-and-silk.webp&w=1200&q=75 2x",
+        "src": "/_next/image?url=%2Fproducts%2Findian-art-on-prabhavali%2Findianart-on-prabhavali%2Fthumb-indian-art-on-prabhavali-and-silk.webp&w=1200&q=75"
+      },
+      {
+        "alt": "Indian gods with gold on prabhavali",
+        "loading": "lazy",
+        "width": "600",
+        "height": "400",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fproducts%2Findian-art-on-prabhavali%2Findian-god-with-gold-on-prabhavali%2Fthumb-indian-gods-on-prabhavali-and-gold.webp&w=640&q=75 1x, /_next/image?url=%2Fproducts%2Findian-art-on-prabhavali%2Findian-god-with-gold-on-prabhavali%2Fthumb-indian-gods-on-prabhavali-and-gold.webp&w=1200&q=75 2x",
+        "src": "/_next/image?url=%2Fproducts%2Findian-art-on-prabhavali%2Findian-god-with-gold-on-prabhavali%2Fthumb-indian-gods-on-prabhavali-and-gold.webp&w=1200&q=75"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/page-d56a695855858996.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/mementos",
+    "sourceFile": "live-snapshot/mementos.html",
+    "productCount": 23,
+    "productIds": [
+      "mementos__direct__1",
+      "mementos__direct__2",
+      "mementos__direct__3",
+      "mementos__direct__4",
+      "mementos__direct__5",
+      "mementos__direct__6",
+      "mementos__direct__7",
+      "mementos__direct__8",
+      "mementos__direct__9",
+      "mementos__direct__10",
+      "mementos__direct__11",
+      "mementos__direct__12",
+      "mementos__direct__13",
+      "mementos__direct__14",
+      "mementos__direct__15",
+      "mementos__direct__16",
+      "mementos__direct__17",
+      "mementos__direct__18",
+      "mementos__direct__19",
+      "mementos__direct__20",
+      "mementos__direct__21",
+      "mementos__direct__22",
+      "mementos__direct__23"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/mementos/mementos-mobile1.webp"
+      },
+      {
+        "src": "/products/mementos/mementos.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/mementos/product-images/01.webp",
+        "alt": "Memento 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/02.webp",
+        "alt": "Memento 02",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/03.webp",
+        "alt": "Memento 03",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/04.webp",
+        "alt": "Memento 04",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/05.webp",
+        "alt": "Memento 05",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/06.webp",
+        "alt": "Memento 06",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/07.webp",
+        "alt": "Memento 07",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/08.webp",
+        "alt": "Memento 08",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/09.webp",
+        "alt": "Memento 09",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/10.webp",
+        "alt": "Memento 10",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/11.webp",
+        "alt": "Memento 11",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/12.webp",
+        "alt": "Memento 12",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/13.webp",
+        "alt": "Memento 13",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/14.webp",
+        "alt": "Memento 14",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/15.webp",
+        "alt": "Memento 15",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/16.webp",
+        "alt": "Memento 16",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/17.webp",
+        "alt": "Memento 17",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/18.webp",
+        "alt": "Memento 18",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/19.webp",
+        "alt": "Memento 19",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/20.webp",
+        "alt": "Memento 20",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/21.webp",
+        "alt": "Memento 21",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/22.webp",
+        "alt": "Memento 22",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/mementos/product-images/23.webp",
+        "alt": "Memento 23",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/page-d56a695855858996.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/pooja-room-series/arupadai-veedu",
+    "sourceFile": "live-snapshot/pooja-room-series--arupadai-veedu.html",
+    "productCount": 6,
+    "productIds": [
+      "pooja-room-series__arupadai-veedu__1",
+      "pooja-room-series__arupadai-veedu__2",
+      "pooja-room-series__arupadai-veedu__3",
+      "pooja-room-series__arupadai-veedu__4",
+      "pooja-room-series__arupadai-veedu__5",
+      "pooja-room-series__arupadai-veedu__6"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/pooja-room-series/arupadai-veedu/arupadai-veedu-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/pooja-room-series/arupadai-veedu/arupadai-veedu-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/pooja-room-series/arupadai-veedu/pazhamudhir.webp",
+        "alt": "Pazhamudhir Cholai",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/arupadai-veedu/pazhani.webp",
+        "alt": "Pazhani Murugan",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/arupadai-veedu/swamy malai.webp",
+        "alt": "Swamimalai Murugan",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/arupadai-veedu/thiruchendhur.webp",
+        "alt": "Thiruchendur Murugan",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/arupadai-veedu/thiruparamkundram.webp",
+        "alt": "Thiruparamkundram Murugan",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/arupadai-veedu/thiruthanigai.webp",
+        "alt": "Thiruthanigai Murugan",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/%5Bsubcategory%5D/page-ad2c33f056a1dbd6.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/pooja-room-series/ashtalakshmi-series",
+    "sourceFile": "live-snapshot/pooja-room-series--ashtalakshmi-series.html",
+    "productCount": 8,
+    "productIds": [
+      "pooja-room-series__ashtalakshmi-series__1",
+      "pooja-room-series__ashtalakshmi-series__2",
+      "pooja-room-series__ashtalakshmi-series__3",
+      "pooja-room-series__ashtalakshmi-series__4",
+      "pooja-room-series__ashtalakshmi-series__5",
+      "pooja-room-series__ashtalakshmi-series__6",
+      "pooja-room-series__ashtalakshmi-series__7",
+      "pooja-room-series__ashtalakshmi-series__8"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/pooja-room-series/ashtalakshmi-series/ashtalakshmi-series-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/pooja-room-series/ashtalakshmi-series/ashtalakshmi-series-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/pooja-room-series/ashtalakshmi-series/aadhilakshmi.webp",
+        "alt": "Aadhi Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/ashtalakshmi-series/dhana-lakshmi.webp",
+        "alt": "Dhana Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/ashtalakshmi-series/dhanyalakshmi.webp",
+        "alt": "Dhanya Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/ashtalakshmi-series/gajalakshmi.webp",
+        "alt": "Gaja Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/ashtalakshmi-series/santhanalakshmi.webp",
+        "alt": "Santhana Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/ashtalakshmi-series/veeralakshmi.webp",
+        "alt": "Veera Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/ashtalakshmi-series/vidyalakshmi.webp",
+        "alt": "Vidya Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/ashtalakshmi-series/vijayalakshmi.webp",
+        "alt": "Vijaya Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/%5Bsubcategory%5D/page-ad2c33f056a1dbd6.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/pooja-room-series/dasavatar",
+    "sourceFile": "live-snapshot/pooja-room-series--dasavatar.html",
+    "productCount": 10,
+    "productIds": [
+      "pooja-room-series__dasavatar__1",
+      "pooja-room-series__dasavatar__2",
+      "pooja-room-series__dasavatar__3",
+      "pooja-room-series__dasavatar__4",
+      "pooja-room-series__dasavatar__5",
+      "pooja-room-series__dasavatar__6",
+      "pooja-room-series__dasavatar__7",
+      "pooja-room-series__dasavatar__8",
+      "pooja-room-series__dasavatar__9",
+      "pooja-room-series__dasavatar__10"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/dasavatar-series-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/dasavatar-series-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/matsya.webp",
+        "alt": "Matsya Avatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/koorma.webp",
+        "alt": "Koorma Avatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/varaha.webp",
+        "alt": "Varaha Avatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/narasimha.webp",
+        "alt": "Narasimha Avatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/vamana.webp",
+        "alt": "Vamana Avatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/parasurama.webp",
+        "alt": "Parasurama Avatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/rama.webp",
+        "alt": "Rama Avatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/krishna.webp",
+        "alt": "Krishna Avatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/balaram.webp",
+        "alt": "Balarama Avatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/dasavatar/kalki.webp",
+        "alt": "Kalki Avatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/%5Bsubcategory%5D/page-ad2c33f056a1dbd6.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/pooja-room-series/gods-on-gold-metal",
+    "sourceFile": "live-snapshot/pooja-room-series--gods-on-gold-metal.html",
+    "productCount": 37,
+    "productIds": [
+      "pooja-room-series__gods-on-gold-metal__1",
+      "pooja-room-series__gods-on-gold-metal__2",
+      "pooja-room-series__gods-on-gold-metal__3",
+      "pooja-room-series__gods-on-gold-metal__4",
+      "pooja-room-series__gods-on-gold-metal__5",
+      "pooja-room-series__gods-on-gold-metal__6",
+      "pooja-room-series__gods-on-gold-metal__7",
+      "pooja-room-series__gods-on-gold-metal__8",
+      "pooja-room-series__gods-on-gold-metal__9",
+      "pooja-room-series__gods-on-gold-metal__10",
+      "pooja-room-series__gods-on-gold-metal__11",
+      "pooja-room-series__gods-on-gold-metal__12",
+      "pooja-room-series__gods-on-gold-metal__13",
+      "pooja-room-series__gods-on-gold-metal__14",
+      "pooja-room-series__gods-on-gold-metal__15",
+      "pooja-room-series__gods-on-gold-metal__16",
+      "pooja-room-series__gods-on-gold-metal__17",
+      "pooja-room-series__gods-on-gold-metal__18",
+      "pooja-room-series__gods-on-gold-metal__19",
+      "pooja-room-series__gods-on-gold-metal__20",
+      "pooja-room-series__gods-on-gold-metal__21",
+      "pooja-room-series__gods-on-gold-metal__22",
+      "pooja-room-series__gods-on-gold-metal__23",
+      "pooja-room-series__gods-on-gold-metal__24",
+      "pooja-room-series__gods-on-gold-metal__25",
+      "pooja-room-series__gods-on-gold-metal__26",
+      "pooja-room-series__gods-on-gold-metal__27",
+      "pooja-room-series__gods-on-gold-metal__28",
+      "pooja-room-series__gods-on-gold-metal__29",
+      "pooja-room-series__gods-on-gold-metal__30",
+      "pooja-room-series__gods-on-gold-metal__31",
+      "pooja-room-series__gods-on-gold-metal__32",
+      "pooja-room-series__gods-on-gold-metal__33",
+      "pooja-room-series__gods-on-gold-metal__34",
+      "pooja-room-series__gods-on-gold-metal__35",
+      "pooja-room-series__gods-on-gold-metal__36",
+      "pooja-room-series__gods-on-gold-metal__37"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/gods-on-gold-metal-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/gods-on-gold-metal-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/aandaal.webp",
+        "alt": "Aandaal",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/aiyappan.webp",
+        "alt": "Aiyappan",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/alamelu-face.webp",
+        "alt": "Alamelu Face",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/annapoorani.webp",
+        "alt": "Annapoorani",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/arthanareeswara.webp",
+        "alt": "Arthanareeswara",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/balaji-face.webp",
+        "alt": "Balaji Face",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/balaji-with-lakshmi.webp",
+        "alt": "Balaji with Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/danvantri.webp",
+        "alt": "Danvantri",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/ganesha.webp",
+        "alt": "Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/gowri-ganesha.webp",
+        "alt": "Gowri Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/guruvayurappan.webp",
+        "alt": "Guruvayurappan",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/hanuman.webp",
+        "alt": "Hanuman",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/Jesus.webp",
+        "alt": "Jesus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/krishna.webp",
+        "alt": "Krishna",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/lalitha-01.webp",
+        "alt": "Lalitha 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/lalitha.webp",
+        "alt": "Lalitha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/maa-durga.webp",
+        "alt": "Maa Durga",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/maa-lakshmi.webp",
+        "alt": "Maa Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/maa-saraswati.webp",
+        "alt": "Maa Saraswati",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/maha-periyava.webp",
+        "alt": "Maha Periyava",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/mary.webp",
+        "alt": "Mary",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/meenakshi.webp",
+        "alt": "Meenakshi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/mookambika.webp",
+        "alt": "Mookambika",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/murugan-with-consorts-02.webp",
+        "alt": "Murugan with Consorts 02",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/murugan-with-consorts.webp",
+        "alt": "Murugan with Consorts",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/murugan.webp",
+        "alt": "Murugan",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/narthana-ganesha.webp",
+        "alt": "Narthana Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/nataraja.webp",
+        "alt": "Nataraja",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/padmavathi-face.webp",
+        "alt": "Padmavathi Face",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/sainath.webp",
+        "alt": "Sainath",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/saradaambal.webp",
+        "alt": "Saradaambal",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/sitting-ganesha.webp",
+        "alt": "Sitting Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/siva-parivar.webp",
+        "alt": "Siva Parivar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/siva-parvathi.webp",
+        "alt": "Siva Parvathi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/siva.webp",
+        "alt": "Siva",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/srinath ji.webp",
+        "alt": "Srinath Ji",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-gold-metal/varahi.webp",
+        "alt": "Varahi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/%5Bsubcategory%5D/page-ad2c33f056a1dbd6.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/pooja-room-series/gods-on-solid-wood",
+    "sourceFile": "live-snapshot/pooja-room-series--gods-on-solid-wood.html",
+    "productCount": 17,
+    "productIds": [
+      "pooja-room-series__gods-on-solid-wood__1",
+      "pooja-room-series__gods-on-solid-wood__2",
+      "pooja-room-series__gods-on-solid-wood__3",
+      "pooja-room-series__gods-on-solid-wood__4",
+      "pooja-room-series__gods-on-solid-wood__5",
+      "pooja-room-series__gods-on-solid-wood__6",
+      "pooja-room-series__gods-on-solid-wood__7",
+      "pooja-room-series__gods-on-solid-wood__8",
+      "pooja-room-series__gods-on-solid-wood__9",
+      "pooja-room-series__gods-on-solid-wood__10",
+      "pooja-room-series__gods-on-solid-wood__11",
+      "pooja-room-series__gods-on-solid-wood__12",
+      "pooja-room-series__gods-on-solid-wood__13",
+      "pooja-room-series__gods-on-solid-wood__14",
+      "pooja-room-series__gods-on-solid-wood__15",
+      "pooja-room-series__gods-on-solid-wood__16",
+      "pooja-room-series__gods-on-solid-wood__17"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/gods-on-wood-banner-mobile2.webp"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/gods-on-wood-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/aandaal.webp",
+        "alt": "Aandaal",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/balaji-on-lotuss.webp",
+        "alt": "Balaji on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/balaji.webp",
+        "alt": "Balaji",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/ganesha-on-lotuss.webp",
+        "alt": "Ganesha on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/ganesha.webp",
+        "alt": "Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/hanuman.webp",
+        "alt": "Hanuman",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/kamakshi.webp",
+        "alt": "Kamakshi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/krishna.webp",
+        "alt": "Krishna",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/lakshmi-on-lotuss.webp",
+        "alt": "Lakshmi on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/lakshmi.webp",
+        "alt": "Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/ragavendra-on-lotuss.webp",
+        "alt": "Raghavendra on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/saibaba.webp",
+        "alt": "Saibaba",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/saraswati-on-lotuss.webp",
+        "alt": "Saraswati on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/saraswati.webp",
+        "alt": "Saraswati",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/siva-parvati.webp",
+        "alt": "Siva Parvati",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/subramanya-on-lotuss.webp",
+        "alt": "Subramanya on Lotus",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/gods-on-solid-wood/subramanya.webp",
+        "alt": "Subramanya",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/%5Bsubcategory%5D/page-ad2c33f056a1dbd6.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/pooja-room-series/miniature-gods",
+    "sourceFile": "live-snapshot/pooja-room-series--miniature-gods.html",
+    "productCount": 16,
+    "productIds": [
+      "pooja-room-series__miniature-gods__1",
+      "pooja-room-series__miniature-gods__2",
+      "pooja-room-series__miniature-gods__3",
+      "pooja-room-series__miniature-gods__4",
+      "pooja-room-series__miniature-gods__5",
+      "pooja-room-series__miniature-gods__6",
+      "pooja-room-series__miniature-gods__7",
+      "pooja-room-series__miniature-gods__8",
+      "pooja-room-series__miniature-gods__9",
+      "pooja-room-series__miniature-gods__10",
+      "pooja-room-series__miniature-gods__11",
+      "pooja-room-series__miniature-gods__12",
+      "pooja-room-series__miniature-gods__13",
+      "pooja-room-series__miniature-gods__14",
+      "pooja-room-series__miniature-gods__15",
+      "pooja-room-series__miniature-gods__16"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/miniature-gods-on-series-mobile1.webp"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/miniature-gods-series.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/balaji.webp",
+        "alt": "Balaji",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/budha.webp",
+        "alt": "Budha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/chakra.webp",
+        "alt": "Chakra",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/ganesha face.webp",
+        "alt": "Ganesha Face",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/ganesha.webp",
+        "alt": "Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/hanuman.webp",
+        "alt": "Hanuman",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/krishna.webp",
+        "alt": "Krishna",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/lakshmi.webp",
+        "alt": "Lakshmi",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/maa durga.webp",
+        "alt": "Maa Durga",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/namam.webp",
+        "alt": "Namam",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/nataraja.webp",
+        "alt": "Nataraja",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/ragavendra.webp",
+        "alt": "Raghavendra",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/saibaba1.webp",
+        "alt": "Saibaba",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/saraswati.webp",
+        "alt": "Saraswati",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/shank.webp",
+        "alt": "Shank",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/miniature-gods/subramanya.webp",
+        "alt": "Subramanya",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/%5Bsubcategory%5D/page-ad2c33f056a1dbd6.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/pooja-room-series/various-gods-series",
+    "sourceFile": "live-snapshot/pooja-room-series--various-gods-series.html",
+    "productCount": 13,
+    "productIds": [
+      "pooja-room-series__various-gods-series__1",
+      "pooja-room-series__various-gods-series__2",
+      "pooja-room-series__various-gods-series__3",
+      "pooja-room-series__various-gods-series__4",
+      "pooja-room-series__various-gods-series__5",
+      "pooja-room-series__various-gods-series__6",
+      "pooja-room-series__various-gods-series__7",
+      "pooja-room-series__various-gods-series__8",
+      "pooja-room-series__various-gods-series__9",
+      "pooja-room-series__various-gods-series__10",
+      "pooja-room-series__various-gods-series__11",
+      "pooja-room-series__various-gods-series__12",
+      "pooja-room-series__various-gods-series__13"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/various-gods-series-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/various-gods-series-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/01-ganesha-face.webp",
+        "alt": "Ganesha Face",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/02-ganesha-with-bell.webp",
+        "alt": "Ganesha with Bell",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/03-kandrishti-ganesha.webp",
+        "alt": "Kandrishti Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/04-wall-hanging-ganesha.webp",
+        "alt": "Wall Hanging Ganesha",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/05-maa-durga-big.webp",
+        "alt": "Maa Durga Big",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/06-balaji-medium.webp",
+        "alt": "Balaji Medium",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/07-balaji-face.webp",
+        "alt": "Balaji Face",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/08-balaji-big.webp",
+        "alt": "Balaji Big",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/09-dasavatar.webp",
+        "alt": "Dasavatar",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/10-lamp-with-parrots.webp",
+        "alt": "Lamp with Parrots",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/14-prabhavali-with-vel.webp",
+        "alt": "Prabhavali with Vel",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/15-prabhavali-with-shank.webp",
+        "alt": "Prabhavali with Shank",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/pooja-room-series/various-gods-series/16-prabhavali-with-chakra.webp",
+        "alt": "Prabhavali with Chakra",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/%5Bsubcategory%5D/page-ad2c33f056a1dbd6.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/pooja-room-series",
+    "sourceFile": "live-snapshot/pooja-room-series.html",
+    "productCount": 0,
+    "productIds": [],
+    "links": [
+      "/",
+      "/products/pooja-room-series/arupadai-veedu",
+      "/products/pooja-room-series/ashtalakshmi-series",
+      "/products/pooja-room-series/dasavatar",
+      "/products/pooja-room-series/gods-on-gold-metal",
+      "/products/pooja-room-series/gods-on-solid-wood",
+      "/products/pooja-room-series/miniature-gods",
+      "/products/pooja-room-series/various-gods-series",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/pooja-room-series/pooja-room-series-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/pooja-room-series/pooja-room-series-banner.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "alt": "Arupadai Veedu",
+        "loading": "lazy",
+        "width": "600",
+        "height": "400",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Farupadai-veedu%2Fthumb.webp&w=640&q=75 1x, /_next/image?url=%2Fproducts%2Fpooja-room-series%2Farupadai-veedu%2Fthumb.webp&w=1200&q=75 2x",
+        "src": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Farupadai-veedu%2Fthumb.webp&w=1200&q=75"
+      },
+      {
+        "alt": "Ashtalakshmi Series",
+        "loading": "lazy",
+        "width": "600",
+        "height": "400",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fashtalakshmi-series%2Fthumb-ashtalakshami.webp&w=640&q=75 1x, /_next/image?url=%2Fproducts%2Fpooja-room-series%2Fashtalakshmi-series%2Fthumb-ashtalakshami.webp&w=1200&q=75 2x",
+        "src": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fashtalakshmi-series%2Fthumb-ashtalakshami.webp&w=1200&q=75"
+      },
+      {
+        "alt": "Dasavatar Series",
+        "loading": "lazy",
+        "width": "600",
+        "height": "400",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fdasavatar%2Fthumb-dasavatar.webp&w=640&q=75 1x, /_next/image?url=%2Fproducts%2Fpooja-room-series%2Fdasavatar%2Fthumb-dasavatar.webp&w=1200&q=75 2x",
+        "src": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fdasavatar%2Fthumb-dasavatar.webp&w=1200&q=75"
+      },
+      {
+        "alt": "Gods on Gold Metal",
+        "loading": "lazy",
+        "width": "600",
+        "height": "400",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fgods-on-gold-metal%2Fthumb-gods-on-gold-metalart-series.webp&w=640&q=75 1x, /_next/image?url=%2Fproducts%2Fpooja-room-series%2Fgods-on-gold-metal%2Fthumb-gods-on-gold-metalart-series.webp&w=1200&q=75 2x",
+        "src": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fgods-on-gold-metal%2Fthumb-gods-on-gold-metalart-series.webp&w=1200&q=75"
+      },
+      {
+        "alt": "Gods on Solid Wood",
+        "loading": "lazy",
+        "width": "600",
+        "height": "400",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fgods-on-solid-wood%2Fthumb-gods-on-solid-wood.webp&w=640&q=75 1x, /_next/image?url=%2Fproducts%2Fpooja-room-series%2Fgods-on-solid-wood%2Fthumb-gods-on-solid-wood.webp&w=1200&q=75 2x",
+        "src": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fgods-on-solid-wood%2Fthumb-gods-on-solid-wood.webp&w=1200&q=75"
+      },
+      {
+        "alt": "Miniature Gods",
+        "loading": "lazy",
+        "width": "600",
+        "height": "400",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fminiature-gods%2Fthumb-miniature-gods-series.webp&w=640&q=75 1x, /_next/image?url=%2Fproducts%2Fpooja-room-series%2Fminiature-gods%2Fthumb-miniature-gods-series.webp&w=1200&q=75 2x",
+        "src": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fminiature-gods%2Fthumb-miniature-gods-series.webp&w=1200&q=75"
+      },
+      {
+        "alt": "Various Gods Series",
+        "loading": "lazy",
+        "width": "600",
+        "height": "400",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fvarious-gods-series%2Fthumb-various-gods-series.webp&w=640&q=75 1x, /_next/image?url=%2Fproducts%2Fpooja-room-series%2Fvarious-gods-series%2Fthumb-various-gods-series.webp&w=1200&q=75 2x",
+        "src": "/_next/image?url=%2Fproducts%2Fpooja-room-series%2Fvarious-gods-series%2Fthumb-various-gods-series.webp&w=1200&q=75"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/page-d56a695855858996.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products",
+    "sourceFile": "live-snapshot/products.html",
+    "productCount": 0,
+    "productIds": [],
+    "links": [
+      "/",
+      "/products/brass-idols-on-silk",
+      "/products/brass-idols-on-gold-metal-art",
+      "/products/brass-on-solid-wood",
+      "/products/gold-metal-art",
+      "/products/mementos",
+      "/products/pooja-room-series",
+      "/products/pooja-room-series/arupadai-veedu",
+      "/products/pooja-room-series/ashtalakshmi-series",
+      "/products/pooja-room-series/dasavatar",
+      "/products/pooja-room-series/gods-on-gold-metal",
+      "/products/pooja-room-series/gods-on-solid-wood",
+      "/products/pooja-room-series/miniature-gods",
+      "/products/pooja-room-series/various-gods-series",
+      "/products/indian-art-on-prabhavali",
+      "/products/indian-art-on-prabhavali/gods-on-prabhavali",
+      "/products/indian-art-on-prabhavali/indianart-on-prabhavali",
+      "/products/indian-art-on-prabhavali/indian-god-with-gold-on-prabhavali",
+      "/products/serving-trays",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "alt": "Our products",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 768px) 100vw, 100vw",
+        "srcset": "/_next/image?url=%2Fhomepage%2Four-products.webp&w=640&q=75 640w, /_next/image?url=%2Fhomepage%2Four-products.webp&w=750&q=75 750w, /_next/image?url=%2Fhomepage%2Four-products.webp&w=828&q=75 828w, /_next/image?url=%2Fhomepage%2Four-products.webp&w=1080&q=75 1080w, /_next/image?url=%2Fhomepage%2Four-products.webp&w=1200&q=75 1200w, /_next/image?url=%2Fhomepage%2Four-products.webp&w=1920&q=75 1920w, /_next/image?url=%2Fhomepage%2Four-products.webp&w=2048&q=75 2048w, /_next/image?url=%2Fhomepage%2Four-products.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fhomepage%2Four-products.webp&w=3840&q=75"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "Our products",
+      "Brass Idols on Silk",
+      "Brass Idols on Gold Metal Art",
+      "Brass on Solid Wood",
+      "Gold Metal Art",
+      "Mementos",
+      "Pooja Room Series",
+      "Arupadai Veedu",
+      "Ashtalakshmi Series",
+      "Dasavatar Series",
+      "Gods on Gold Metal",
+      "Gods on Solid Wood",
+      "Miniature Gods",
+      "Various Gods Series",
+      "Indian Art on Prabhavali",
+      "Gods on Prabhavali",
+      "Indian Art on Prabhavali",
+      "Indian gods with gold on prabhavali",
+      "Serving Trays",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/1b61121d7f05fa9f.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/page-ad1f6e85e738cd47.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/search?q=ganesha",
+    "sourceFile": "live-snapshot/search-ganesha.html",
+    "productCount": 0,
+    "productIds": [],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "404: This page could not be found.",
+      "Vriksha - Cultural Gift Shop",
+      "404",
+      "This page could not be found.",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  },
+  {
+    "route": "/products/serving-trays",
+    "sourceFile": "live-snapshot/serving-trays.html",
+    "productCount": 14,
+    "productIds": [
+      "serving-trays__direct__1",
+      "serving-trays__direct__2",
+      "serving-trays__direct__3",
+      "serving-trays__direct__4",
+      "serving-trays__direct__5",
+      "serving-trays__direct__6",
+      "serving-trays__direct__7",
+      "serving-trays__direct__8",
+      "serving-trays__direct__9",
+      "serving-trays__direct__10",
+      "serving-trays__direct__11",
+      "serving-trays__direct__12",
+      "serving-trays__direct__13",
+      "serving-trays__direct__14"
+    ],
+    "links": [
+      "/",
+      "https://www.facebook.com/VrikshaAPresentationPort",
+      "https://www.instagram.com/vrikshapresentationport",
+      "https://share.google/kbWV3gm5zbcfwQT9h",
+      "https://www.listendesigner.com",
+      "https://wa.me/919940419286?text=Hi%2C%20I%20am%20interested%20in%20your%20products."
+    ],
+    "images": [
+      {
+        "alt": "Vriksha Logo",
+        "width": "130",
+        "height": "104",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fvriksha-logo-final.webp&w=256&q=75 1x, /_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Fvriksha-logo-final.webp&w=384&q=75"
+      },
+      {
+        "src": "/products/serving-trays/serving-trays-banner-mobile1.webp"
+      },
+      {
+        "src": "/products/serving-trays/serving-trays-banner1.webp",
+        "class": "HeroCover_heroImage__TQy5m ",
+        "alt": "Category Banner"
+      },
+      {
+        "src": "/products/serving-trays/product-images/01.webp",
+        "alt": "Serving Tray 01",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/02.webp",
+        "alt": "Serving Tray 02",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/03.webp",
+        "alt": "Serving Tray 03",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/04.webp",
+        "alt": "Serving Tray 04",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/05.webp",
+        "alt": "Serving Tray 05",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/06.webp",
+        "alt": "Serving Tray 06",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/07.webp",
+        "alt": "Serving Tray 07",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/08.webp",
+        "alt": "Serving Tray 08",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/09.webp",
+        "alt": "Serving Tray 09",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/10.webp",
+        "alt": "Serving Tray 10",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/11.webp",
+        "alt": "Serving Tray 11",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/12.webp",
+        "alt": "Serving Tray 12",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/13.webp",
+        "alt": "Serving Tray 13",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "src": "/products/serving-trays/product-images/14.webp",
+        "alt": "Serving Tray 14",
+        "class": "ProductGrid_productImg__wAQ1g"
+      },
+      {
+        "alt": "Vriksha Logo",
+        "loading": "lazy",
+        "width": "150",
+        "height": "120",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "Footer_footerLogo__hcNKQ",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Flogo-dark.webp&w=256&q=75 1x, /_next/image?url=%2Flogo-dark.webp&w=384&q=75 2x",
+        "src": "/_next/image?url=%2Flogo-dark.webp&w=384&q=75"
+      }
+    ],
+    "text": [
+      "Vriksha - Cultural Gift Shop",
+      "© 2025 Vriksha. All rights reserved.",
+      "Developed by",
+      "ListenDesigner"
+    ],
+    "styles": [
+      "/_next/static/css/06bf73cb24433c97.css",
+      "/_next/static/css/bba7f3762a4c5ff6.css"
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-5c680abb9db89955.js",
+      "/_next/static/chunks/main-app-5eb0d9c55a395822.js",
+      "/_next/static/chunks/8e1d74a4-3ac9b27bcc6a34ba.js",
+      "/_next/static/chunks/1356-209f642d1993562b.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/app/layout-70573db99f1765c8.js",
+      "/_next/static/chunks/app/products/%5Bslug%5D/page-d56a695855858996.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-9a41f0c7c204fcff.js"
+    ]
+  }
+]

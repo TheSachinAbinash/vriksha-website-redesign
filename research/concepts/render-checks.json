@@ -1,0 +1,62 @@
+[
+  {
+    "name": "heritage",
+    "device": "desktop",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "brokenImages": []
+  },
+  {
+    "name": "heritage",
+    "device": "mobile",
+    "width": 390,
+    "scrollWidth": 390,
+    "brokenImages": []
+  },
+  {
+    "name": "gallery",
+    "device": "desktop",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "brokenImages": []
+  },
+  {
+    "name": "gallery",
+    "device": "mobile",
+    "width": 390,
+    "scrollWidth": 390,
+    "brokenImages": []
+  },
+  {
+    "name": "catalog",
+    "device": "desktop",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "brokenImages": []
+  },
+  {
+    "name": "catalog",
+    "device": "mobile",
+    "width": 390,
+    "scrollWidth": 390,
+    "brokenImages": []
+  },
+  {
+    "name": "heritage",
+    "device": "narrow",
+    "width": 320,
+    "scrollWidth": 320
+  },
+  {
+    "name": "gallery",
+    "device": "narrow",
+    "width": 320,
+    "scrollWidth": 320
+  },
+  {
+    "name": "catalog",
+    "device": "narrow",
+    "width": 320,
+    "scrollWidth": 320
+  }
+]

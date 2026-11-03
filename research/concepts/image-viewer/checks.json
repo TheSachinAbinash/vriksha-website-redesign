@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "Search has a single outer focus outline and contained controls",
+    "Viewer starts fitted; zoom buttons change scale",
+    "Wheel zoom and drag pan work",
+    "Fit, double-click and keyboard controls work",
+    "Focus wraps from image surface to the close control",
+    "Zoom clamps at 100–400%; reopening resets the view",
+    "Touch pinch zooms in and out",
+    "Viewer fits at 320px",
+    "Viewer fits at 390px",
+    "Viewer fits at 768px",
+    "Viewer fits at 1440px"
+  ],
+  "errors": []
+}

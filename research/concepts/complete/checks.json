@@ -1,0 +1,233 @@
+{
+  "checks": [
+    {
+      "name": "Complete catalogue; only initial batch rendered",
+      "pass": true
+    },
+    {
+      "name": "Load more preserves existing items",
+      "pass": true
+    },
+    {
+      "name": "Product → browser Back restores loaded list and scroll",
+      "pass": true
+    },
+    {
+      "name": "Filter dialog contains focus; Escape returns focus",
+      "pass": true
+    },
+    {
+      "name": "Collection and series filters apply accurately",
+      "pass": true
+    },
+    {
+      "name": "Search and alphabetical sorting",
+      "pass": true
+    },
+    {
+      "name": "Search empty state and clear action",
+      "pass": true
+    },
+    {
+      "name": "Guest favourites persist",
+      "pass": true
+    },
+    {
+      "name": "Add to cart persists across reload",
+      "pass": true
+    },
+    {
+      "name": "Quantities, notes and review message agree",
+      "pass": true
+    },
+    {
+      "name": "Remove, empty cart and undo",
+      "pass": true
+    },
+    {
+      "name": "Product zoom and direct enquiry",
+      "pass": true
+    },
+    {
+      "name": "Gifting brief produces a reviewable WhatsApp draft",
+      "pass": true
+    },
+    {
+      "name": "Skip link moves focus without changing route",
+      "pass": true
+    },
+    {
+      "name": "home layout at 320px",
+      "pass": true,
+      "width": 320,
+      "content": 320,
+      "broken": []
+    },
+    {
+      "name": "story layout at 320px",
+      "pass": true,
+      "width": 320,
+      "content": 320,
+      "broken": []
+    },
+    {
+      "name": "gifting layout at 320px",
+      "pass": true,
+      "width": 320,
+      "content": 320,
+      "broken": []
+    },
+    {
+      "name": "contact layout at 320px",
+      "pass": true,
+      "width": 320,
+      "content": 320,
+      "broken": []
+    },
+    {
+      "name": "saved layout at 320px",
+      "pass": true,
+      "width": 320,
+      "content": 320,
+      "broken": []
+    },
+    {
+      "name": "cart layout at 320px",
+      "pass": true,
+      "width": 320,
+      "content": 320,
+      "broken": []
+    },
+    {
+      "name": "home layout at 390px",
+      "pass": true,
+      "width": 390,
+      "content": 390,
+      "broken": []
+    },
+    {
+      "name": "story layout at 390px",
+      "pass": true,
+      "width": 390,
+      "content": 390,
+      "broken": []
+    },
+    {
+      "name": "gifting layout at 390px",
+      "pass": true,
+      "width": 390,
+      "content": 390,
+      "broken": []
+    },
+    {
+      "name": "contact layout at 390px",
+      "pass": true,
+      "width": 390,
+      "content": 390,
+      "broken": []
+    },
+    {
+      "name": "saved layout at 390px",
+      "pass": true,
+      "width": 390,
+      "content": 390,
+      "broken": []
+    },
+    {
+      "name": "cart layout at 390px",
+      "pass": true,
+      "width": 390,
+      "content": 390,
+      "broken": []
+    },
+    {
+      "name": "home layout at 768px",
+      "pass": true,
+      "width": 768,
+      "content": 768,
+      "broken": []
+    },
+    {
+      "name": "story layout at 768px",
+      "pass": true,
+      "width": 768,
+      "content": 768,
+      "broken": []
+    },
+    {
+      "name": "gifting layout at 768px",
+      "pass": true,
+      "width": 768,
+      "content": 768,
+      "broken": []
+    },
+    {
+      "name": "contact layout at 768px",
+      "pass": true,
+      "width": 768,
+      "content": 768,
+      "broken": []
+    },
+    {
+      "name": "saved layout at 768px",
+      "pass": true,
+      "width": 768,
+      "content": 768,
+      "broken": []
+    },
+    {
+      "name": "cart layout at 768px",
+      "pass": true,
+      "width": 768,
+      "content": 768,
+      "broken": []
+    },
+    {
+      "name": "home layout at 1440px",
+      "pass": true,
+      "width": 1440,
+      "content": 1440,
+      "broken": []
+    },
+    {
+      "name": "story layout at 1440px",
+      "pass": true,
+      "width": 1440,
+      "content": 1440,
+      "broken": []
+    },
+    {
+      "name": "gifting layout at 1440px",
+      "pass": true,
+      "width": 1440,
+      "content": 1440,
+      "broken": []
+    },
+    {
+      "name": "contact layout at 1440px",
+      "pass": true,
+      "width": 1440,
+      "content": 1440,
+      "broken": []
+    },
+    {
+      "name": "saved layout at 1440px",
+      "pass": true,
+      "width": 1440,
+      "content": 1440,
+      "broken": []
+    },
+    {
+      "name": "cart layout at 1440px",
+      "pass": true,
+      "width": 1440,
+      "content": 1440,
+      "broken": []
+    },
+    {
+      "name": "Large cart fallback retains full selection",
+      "pass": true
+    }
+  ],
+  "pageErrors": []
+}
