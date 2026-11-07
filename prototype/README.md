@@ -34,7 +34,7 @@ The maintained suite is `tests/catalogue.spec.cjs`, run with `npm test` using th
 
 Prices, dimensions, care instructions, lead times, availability, shipping and returns policies have not been invented. Price-on-request and confirm-with-studio wording remain until supplied. Existing photos often contain baked-in text; original clean photographs should replace them in the production catalogue.
 
-The prototype’s WhatsApp drafts use real collection URLs and recovered product references, because local preview product links are not publicly reachable. A deployed frontend should use its own public product URLs. The live site's existing WhatsApp recipient (+91 99404 19286) is retained as the reference recipient and should be confirmed for release.
+WhatsApp drafts include direct product URLs and recovered product references. Set `SITE_ORIGIN` at build time to use the public domain. In local preview, drafts use the current server address. The existing WhatsApp recipient (+91 99404 19286) should be confirmed for release.
 
 The current enquiry flow replaces the previous contact form submission with a WhatsApp brief and direct email, consistent with the user's manual-order requirement. No analytics, account creation, payments or backend integrations have been added.
 

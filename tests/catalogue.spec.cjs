@@ -6,7 +6,49 @@ test.beforeEach(async({page,baseURL})=>{
  await page.route('**/*',route=>{const url=new URL(route.request().url());if(['http:','https:'].includes(url.protocol)&&url.origin!==origin){page.__external.push(url.href);return route.abort()}return route.continue()});
 });
 test.afterEach(async({page})=>{expect(page.__external,'Frontend must load without external asset requests').toEqual([]);expect(page.__errors).toEqual([])});
-const go=async(page,route)=>{await page.goto('/#/'+route);await page.locator('#main h1').waitFor();await page.evaluate(()=>document.fonts.ready)};
+const paths={home:'/',browse:'/products/'};
+const go=async(page,route)=>{await page.goto(paths[route]||'/'+route+'/');await page.locator('#main h1').waitFor();await page.evaluate(()=>document.fonts.ready)};
+
+test('direct product links work on reload, with page metadata and a matching WhatsApp link',async({page})=>{
+ const path='/pieces/brass-idols-on-gold-metal-art/1/';
+ const response=await page.goto(path);
+ expect(response.status()).toBe(200);
+ expect(await response.text()).toContain('<title>Aiyappa on Gold (16x16) | Brass Idols on Gold Metal Art — Vriksha</title>');
+ await page.reload();
+ await expect(page.getByRole('heading',{level:1})).toHaveText('Aiyappa on Gold (16x16)');
+ await expect(page.locator('.detail img')).toHaveJSProperty('complete',true);
+ expect(await page.locator('.detail img').evaluate(image=>image.naturalWidth)).toBeGreaterThan(0);
+ await page.locator('[data-action="enquire-product"]').click();
+ const itemURL=await page.evaluate(()=>new URL(location.pathname,document.querySelector('[data-site-origin]').content||location.origin).href);
+ expect(await page.locator('#enquiry-text').inputValue()).toContain(itemURL);
+ const whatsapp=new URL(await page.locator('#whatsapp-link').getAttribute('href'));
+ expect(whatsapp.searchParams.get('text')).toContain(itemURL);
+});
+
+test('all audited catalogue URLs resolve and legacy bookmarks retain their filters',async({page,request})=>{
+ const inventory=require('../research/page-inventory.json');
+ const paths=inventory.map(entry=>entry.route).filter(path=>path==='/products'||path.startsWith('/products/'));
+ expect(paths).toHaveLength(19);
+ const results=await Promise.all(paths.map(path=>request.get(path)));
+ results.forEach((response,index)=>{
+  expect(response.status(),paths[index]).toBe(200);
+  expect(new URL(response.url()).pathname).toBe(paths[index]+'/');
+ });
+ await page.goto('/#/browse?collection=pooja-room-series&sub=ashtalakshmi-series&q=lakshmi&sort=az');
+ await expect(page).toHaveURL(/\/products\/pooja-room-series\/ashtalakshmi-series\/\?q=lakshmi&sort=az$/);
+ await expect(page.locator('#sort-order')).toHaveValue('az');
+ await expect(page.locator('#desktop-query')).toHaveValue('lakshmi');
+ await page.goto('/#/product/pooja-room-series__ashtalakshmi-series__1');
+ await expect(page).toHaveURL(/\/pieces\/pooja-room-series\/ashtalakshmi-series\/1\/$/);
+ await expect(page.locator('.detail')).toBeVisible();
+ await page.goto('/search?q=ganesha');
+ await expect(page).toHaveURL(/\/products\/\?q=ganesha$/);
+ await expect(page.locator('#desktop-query')).toHaveValue('ganesha');
+ const missing=await page.goto('/pieces/unknown/1/');
+ expect(missing.status()).toBe(404);
+ await expect(page.getByRole('link',{name:'Explore collections',exact:true})).toBeVisible();
+ await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content','noindex, follow');
+});
 
 test('all product images and local fonts are available without the old site',async({page,request})=>{
  await go(page,'home');
@@ -26,7 +68,7 @@ test('live search keeps focus, limits suggestions and preserves collection filte
  await input.fill('gan');await expect(page.locator('#mobile-query-suggestions [role="option"]')).toHaveCount(5);
  const first=await page.locator('#mobile-query-suggestions [role="option"] span').first().textContent();await input.press('ArrowDown');await input.press('Enter');await expect(input).toHaveValue(first);await expect(input).toHaveAttribute('aria-expanded','false');
  await input.fill('no-piece-qzx');await expect(page.getByRole('heading',{name:'No pieces found'})).toBeVisible();await input.fill('');await expect(page.locator('#result-count')).toHaveText('330 pieces');
- await go(page,'browse?collection=brass-idols-on-silk&sort=az');await input.fill('ganesha');await expect(page).toHaveURL(/collection=brass-idols-on-silk/);await expect(page.locator('#sort-order')).toHaveValue('az');await input.fill('');await expect(page.locator('#result-count')).toHaveText('16 pieces');
+ await page.goto('/products/brass-idols-on-silk/?sort=az');await input.fill('ganesha');await expect(page).toHaveURL(/\/products\/brass-idols-on-silk\/\?q=ganesha&sort=az$/);await expect(page.locator('#sort-order')).toHaveValue('az');await input.fill('');await expect(page.locator('#result-count')).toHaveText('16 pieces');
 });
 
 test('guest favourites toggle visibly, survive reload and have no pop-up',async({page})=>{
@@ -34,11 +76,11 @@ test('guest favourites toggle visibly, survive reload and have no pop-up',async(
 });
 
 test('cart quantities, notes, persistence and WhatsApp draft stay consistent',async({page})=>{
- await go(page,'browse');await page.locator('.product-price button').first().click();await go(page,'cart');await expect(page.locator('.cart-item')).toHaveCount(1);await page.locator('[data-step="1"]').click();await page.locator('#cart-notes').fill('For a housewarming');await page.reload();await expect(page.locator('.cart-item input')).toHaveValue('2');await expect(page.locator('#cart-notes')).toHaveValue('For a housewarming');await page.locator('[data-action="enquire-cart"]').click();await expect(page.locator('#enquiry-text')).toHaveValue(/Qty 2/);await expect(page.locator('#enquiry-text')).toHaveValue(/For a housewarming/);await expect(page.locator('#whatsapp-link')).toHaveAttribute('href',/^https:\/\/wa\.me\/919940419286\?text=/);await page.keyboard.press('Escape');await page.locator('[data-action="remove"]').click();await expect(page.getByRole('heading',{name:'Your cart is waiting'})).toBeVisible();await page.getByRole('button',{name:'Undo',exact:true}).click();await expect(page.locator('.cart-item')).toHaveCount(1);
+ await go(page,'browse');await page.locator('.product-price button').first().click();await go(page,'cart');await expect(page.locator('.cart-item')).toHaveCount(1);await page.locator('[data-step="1"]').click();await page.locator('#cart-notes').fill('For a housewarming');await page.reload();await expect(page.locator('.cart-item input')).toHaveValue('2');await expect(page.locator('#cart-notes')).toHaveValue('For a housewarming');await page.locator('[data-action="enquire-cart"]').click();await expect(page.locator('#enquiry-text')).toHaveValue(/Qty 2/);await expect(page.locator('#enquiry-text')).toHaveValue(/For a housewarming/);const itemURL=await page.locator('.cart-item a').first().evaluate(a=>new URL(a.getAttribute('href'),document.querySelector('[data-site-origin]').content||location.origin).href);expect(await page.locator('#enquiry-text').inputValue()).toContain(itemURL);await expect(page.locator('#whatsapp-link')).toHaveAttribute('href',/^https:\/\/wa\.me\/919940419286\?text=/);await page.keyboard.press('Escape');await page.locator('[data-action="remove"]').click();await expect(page.getByRole('heading',{name:'Your cart is waiting'})).toBeVisible();await page.getByRole('button',{name:'Undo',exact:true}).click();await expect(page.locator('.cart-item')).toHaveCount(1);
 });
 
 test('filters, keyboard focus and browser Back preserve browsing context',async({page})=>{
- await page.setViewportSize({width:390,height:1000});await go(page,'browse');await page.getByRole('button',{name:'Filters',exact:true}).click();await page.locator('#filter-collection').selectOption('pooja-room-series');await page.locator('#filter-sub').selectOption('ashtalakshmi-series');await page.getByRole('button',{name:'Show pieces'}).click();await expect(page.locator('.product-card')).toHaveCount(8);await go(page,'browse');await page.getByRole('button',{name:'Load more pieces'}).click();await expect(page.locator('.product-card')).toHaveCount(48);const item=page.locator('.image-link').nth(28);await item.scrollIntoViewIfNeeded();const scroll=await page.evaluate(()=>scrollY);await item.click();await expect(page.locator('.detail')).toBeVisible();await page.goBack();await expect(page.locator('.product-card')).toHaveCount(48);await expect.poll(()=>page.evaluate(()=>scrollY)).toBeGreaterThan(scroll-80);
+ await page.setViewportSize({width:390,height:1000});await go(page,'browse');await page.getByRole('button',{name:'Filters',exact:true}).click();await page.locator('#filter-collection').selectOption('pooja-room-series');await page.locator('#filter-sub').selectOption('ashtalakshmi-series');await page.getByRole('button',{name:'Show pieces'}).click();await expect(page.locator('.product-card')).toHaveCount(8);await expect(page).toHaveURL(/\/products\/pooja-room-series\/ashtalakshmi-series\/$/);await page.reload();await expect(page.locator('.product-card')).toHaveCount(8);await go(page,'browse');await page.getByRole('button',{name:'Load more pieces'}).click();await expect(page.locator('.product-card')).toHaveCount(48);const item=page.locator('.image-link').nth(28);await item.scrollIntoViewIfNeeded();const scroll=await page.evaluate(()=>scrollY);await item.click();await expect(page.locator('.detail')).toBeVisible();await page.goBack();await expect(page.locator('.product-card')).toHaveCount(48);await expect.poll(()=>page.evaluate(()=>scrollY)).toBeGreaterThan(scroll-80);
 });
 
 test('image viewer supports fit, zoom, wheel, pan and focus containment',async({page})=>{

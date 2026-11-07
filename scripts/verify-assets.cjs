@@ -1,4 +1,5 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),vm=require('node:vm');
+const {createVrikshaRoutes}=require('../prototype/routes.js');
 const root=path.resolve(__dirname,'..'),site=path.join(root,'prototype');
 const read=relative=>fs.readFileSync(path.join(site,relative),'utf8');
 const digest=buffer=>crypto.createHash('sha256').update(buffer).digest('hex');
@@ -11,5 +12,5 @@ for(const required of ['assets/images/vriksha-logo-final.webp','assets/images/ho
 const html=read('index.html'),css=read('styles.css');
 if(/<(?:script|img)[^>]+src=["']https?:|<link[^>]+href=["']https?:/i.test(html))throw new Error('HTML still loads a remote asset');
 if(/(?:url\(\s*["']?|@import\s*["'])https?:/i.test(css))throw new Error('CSS still loads a remote asset');
-if(!/const base='assets\/images'/.test(read('app.js')))throw new Error('Application image root is not local');
+if(createVrikshaRoutes(data).imageRoot!=='/assets/images')throw new Error('Application image root is not local');
 console.log(`Verified ${images.length} images, ${fonts.length} font subsets and all 330 catalogue records.`);
