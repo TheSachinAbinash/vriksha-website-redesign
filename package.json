@@ -10,6 +10,7 @@
     "start": "node prototype/serve.cjs",
     "dev": "node prototype/serve.cjs",
     "assets:migrate": "node scripts/migrate-assets.cjs",
+    "assets:responsive": "node scripts/generate-responsive.cjs",
     "fonts:sync": "node scripts/sync-fonts.cjs",
     "verify": "node scripts/verify-assets.cjs",
     "build": "node scripts/build.cjs",
@@ -17,11 +18,12 @@
     "test:ui": "playwright test --ui",
     "test:all-browsers": "playwright test --project=chromium --project=firefox --project=webkit",
     "browsers:install": "playwright install chromium",
-    "postinstall": "node scripts/sync-fonts.cjs"
+    "postinstall": "node scripts/sync-fonts.cjs && node scripts/generate-responsive.cjs"
   },
   "devDependencies": {
     "@fontsource-variable/lora": "5.3.0",
     "@fontsource-variable/nunito-sans": "5.3.0",
-    "@playwright/test": "1.64.1"
+    "@playwright/test": "1.64.1",
+    "sharp": "0.35.5"
   }
 }

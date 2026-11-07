@@ -22,7 +22,7 @@ npm run browsers:install
 npm test
 ```
 
-- `verify` checks image/font SHA-256 hashes and all 330 catalogue image paths.
+- `verify` checks original image and font SHA-256 hashes and confirms that every catalogue piece has responsive variants.
 - `build` verifies the inputs and writes the static frontend into `dist/`, with an HTML entry point for each collection, series and product.
 - `browsers:install` installs the Chromium version pinned by Playwright.
 - `test` starts a local server automatically and runs the Chromium suite with external asset requests blocked. Test traces and screenshots appear only on failure in `test-results/`.
@@ -55,7 +55,9 @@ The repository contains **401 original images** (including all 330 product photo
 
 Normal setup uses the committed assets. `npm run assets:migrate` is an optional network-based recovery command; it checks existing hashes, downloads missing/changed originals with retries and records failures. `npm run fonts:sync` recreates the committed font files from the locked packages; `npm ci` also runs this step.
 
-The full recovery inventory is stored for preservation. Visitors load only the images used on their current page, with catalogue images lazy-loaded in batches.
+The full recovery inventory is stored for preservation. `npm ci` also generates 240, 360, 560 and 760 px WebPs for each piece with the pinned Sharp package. Run `npm run assets:responsive` after replacing a source photo. The variants are generated locally and included in `dist/`. Browsers choose a size for the screen and load lower rows as visitors scroll. Opening the zoom viewer loads the original.
+
+Run `node scripts/measure-mobile.cjs` with the project's Chromium installed to measure cold home, catalogue and product entries using a 390 × 844 viewport, 2× density, 1.6 Mbps download, 150 ms latency and 4× CPU slowdown. It prints medians over three runs per route by default.
 
 ## Project layout
 

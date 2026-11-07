@@ -6,7 +6,7 @@ test.beforeEach(async({page,baseURL})=>{
  await page.route('**/*',route=>{const url=new URL(route.request().url());if(['http:','https:'].includes(url.protocol)&&url.origin!==origin){page.__external.push(url.href);return route.abort()}return route.continue()});
 });
 test.afterEach(async({page})=>{expect(page.__external,'Frontend must load without external asset requests').toEqual([]);expect(page.__errors).toEqual([])});
-const paths={home:'/',browse:'/products/'};
+const paths={home:'/',browse:'/products/',product:'/pieces/pooja-room-series/ashtalakshmi-series/1/'};
 const go=async(page,route)=>{await page.goto(paths[route]||'/'+route+'/');await page.locator('#main h1').waitFor();await page.evaluate(()=>document.fonts.ready)};
 
 test('direct product links work on reload, with page metadata and a matching WhatsApp link',async({page})=>{
@@ -18,7 +18,7 @@ test('direct product links work on reload, with page metadata and a matching Wha
  await expect(page.getByRole('heading',{level:1})).toHaveText('Aiyappa on Gold (16x16)');
  await expect(page.locator('.detail img')).toHaveJSProperty('complete',true);
  expect(await page.locator('.detail img').evaluate(image=>image.naturalWidth)).toBeGreaterThan(0);
- await page.locator('[data-action="enquire-product"]').click();
+ await page.getByRole('button',{name:'Contact Sales ↗',exact:true}).click();
  const itemURL=await page.evaluate(()=>new URL(location.pathname,document.querySelector('[data-site-origin]').content||location.origin).href);
  expect(await page.locator('#enquiry-text').inputValue()).toContain(itemURL);
  const whatsapp=new URL(await page.locator('#whatsapp-link').getAttribute('href'));
@@ -48,6 +48,72 @@ test('all audited catalogue URLs resolve and legacy bookmarks retain their filte
  expect(missing.status()).toBe(404);
  await expect(page.getByRole('link',{name:'Explore collections',exact:true})).toBeVisible();
  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content','noindex, follow');
+});
+
+test.describe('mobile browsing',()=>{
+ test.use({viewport:{width:390,height:844},deviceScaleFactor:2});
+
+ test('collections are one tap away and sort and filters stay within reach',async({page})=>{
+  await go(page,'browse');
+  const shortcuts=page.getByRole('navigation',{name:'Browse collections',exact:true});
+  await expect(shortcuts.getByRole('link')).toHaveCount(9);
+  const firstPhoto=page.locator('.image-link img').first();
+  await expect(firstPhoto).toBeInViewport();
+  await expect.poll(()=>firstPhoto.evaluate(image=>image.currentSrc)).toMatch(/\/assets\/responsive\/(240|360|560)\//);
+
+  const sort=page.getByLabel('Sort',{exact:true});
+  await sort.selectOption('az');
+  await shortcuts.getByRole('link',{name:'Pooja Room Series',exact:true}).click();
+  await expect(sort).toHaveValue('az');
+  await page.evaluate(()=>scrollTo(0,900));
+  const toolbar=page.locator('.browse-layout .toolbar');
+  await expect.poll(async()=>{
+   const header=await page.locator('.site-header').boundingBox();
+   return Math.abs((await toolbar.boundingBox()).y-header.y-header.height);
+  }).toBeLessThan(3);
+
+  await page.getByRole('button',{name:'Filters · 1',exact:true}).click();
+  await page.locator('#filter-sub').selectOption('ashtalakshmi-series');
+  await page.getByRole('button',{name:'Show pieces',exact:true}).click();
+  await expect(page.getByRole('button',{name:'Filters · 2',exact:true})).toBeVisible();
+  const applied=page.getByRole('navigation',{name:'Applied filters'});
+  await applied.getByRole('link',{name:'Remove Ashtalakshmi Series filter'}).click();
+  await expect(page.locator('#result-count')).toHaveText('107 pieces');
+  await expect(sort).toHaveValue('az');
+ });
+
+ test('social entry shows the piece name first and only zoom requests the original',async({page})=>{
+  const originalPath='**/assets/images/products/brass-idols-on-gold-metal-art/product-images/aiyappa-on-gold-16x16-01.webp';
+  let originalRequested=false,allowOriginal;
+  const originalGate=new Promise(resolve=>{allowOriginal=resolve});
+  await page.route(originalPath,async route=>{originalRequested=true;await originalGate;await route.continue()});
+  try {
+   const response=await page.goto('/pieces/brass-idols-on-gold-metal-art/1/?utm_source=instagram');
+   expect(await response.text()).toMatch(/<link rel="preload" as="image" imagesrcset="\/assets\/responsive/);
+   const photo=page.locator('.detail-photo img');
+   const title=page.locator('.detail-heading h1');
+   await expect(title).toHaveText('Aiyappa on Gold (16x16)');
+   expect((await title.boundingBox()).y).toBeLessThan((await photo.boundingBox()).y);
+   await photo.evaluate(image=>image.decode());
+   expect(originalRequested).toBe(false);
+   const preview=await photo.evaluate(image=>image.currentSrc);
+   expect(preview).toContain('/assets/responsive/');
+
+   await page.getByRole('button',{name:'Enlarge image of Aiyappa on Gold (16x16)'}).click();
+   const viewer=page.locator('#zoom-image');
+   await expect(viewer).toHaveAttribute('src',preview);
+   await expect.poll(()=>originalRequested).toBe(true);
+   await page.getByRole('button',{name:'Zoom in',exact:true}).click();
+   allowOriginal();
+   await expect(viewer).toHaveAttribute('src',/\/assets\/images\/products\//);
+   await expect(page.locator('#zoom-level')).toHaveText('125%');
+   await page.keyboard.press('Escape');
+   await page.getByRole('navigation',{name:'Quick navigation'}).getByRole('button',{name:'Contact Sales'}).click();
+   await expect(page.locator('#enquiry-text')).toHaveValue(/Aiyappa on Gold[\s\S]*\/pieces\/brass-idols-on-gold-metal-art\/1\//);
+  } finally {
+   allowOriginal();
+  }
+ });
 });
 
 test('all product images and local fonts are available without the old site',async({page,request})=>{
@@ -92,5 +158,5 @@ test('gifting generates a complete enquiry without contacting an external servic
 });
 
 for(const width of [320,390,768,1440])test(`all pages reflow at ${width}px with local assets`,async({page})=>{
- await page.setViewportSize({width,height:1000});for(const route of ['home','browse','story','gifting','contact','saved','cart']){await go(page,route);expect(await page.evaluate(()=>document.documentElement.scrollWidth),route).toBeLessThanOrEqual(width);const visibleImages=page.locator('img:visible');await expect.poll(async()=>visibleImages.evaluateAll(images=>images.filter(i=>i.complete&&!i.naturalWidth).length)).toBe(0)}
+ await page.setViewportSize({width,height:1000});for(const route of ['home','browse','product','story','gifting','contact','saved','cart']){await go(page,route);expect(await page.evaluate(()=>document.documentElement.scrollWidth),route).toBeLessThanOrEqual(width);const visibleImages=page.locator('img:visible');await expect.poll(async()=>visibleImages.evaluateAll(images=>images.filter(i=>i.complete&&!i.naturalWidth).length)).toBe(0)}
 });

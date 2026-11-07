@@ -1,12 +1,18 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const vm = require('node:vm');
 const {createVrikshaRoutes,vrikshaHeadTags} = require('../prototype/routes.js');
+const {homeFeatureId,productImage} = require('../prototype/media.js');
+const catalogue = require('./read-catalogue.cjs');
 
 const source = path.join(__dirname,'../prototype');
-const context = {window:{}};
-vm.runInNewContext(fs.readFileSync(path.join(source,'data.js'),'utf8'),context);
-const routes = createVrikshaRoutes(context.window.VRIKSHA_DATA);
+const routes = createVrikshaRoutes(catalogue);
+const homeFeature = catalogue.products.find(product=>product.id===homeFeatureId);
+const browserProducts = catalogue.products.map(({id,title,img,zoomImg,categorySlug,subcategorySlug})=>({
+ id,title,img,categorySlug,
+ ...(zoomImg ? {zoomImg} : {}),
+ ...(subcategorySlug ? {subcategorySlug} : {})
+}));
+const catalogueScript = 'window.VRIKSHA_DATA = '+JSON.stringify({...catalogue,products:browserProducts})+';\n';
 const template = fs.readFileSync(path.join(source,'index.html'),'utf8');
 const escape = value => value.replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const siteOrigin = getSiteOrigin();
@@ -28,8 +34,12 @@ function renderPage(route) {
   const attributes = Object.entries(attrs).map(([name,value])=>`${name}="${escape(value)}"`).join(' ');
   return `<${tag} data-page-meta ${attributes}>`;
  });
+ const featured = route.product || (route.view==='home' ? homeFeature : null);
+ const image = featured ? productImage(featured,route.product?'detail':'hero') : null;
+ const preload = image ? `<link rel="preload" as="image" imagesrcset="${escape(image.srcset)}" imagesizes="${escape(image.sizes)}" fetchpriority="high">` : '';
  return template.replace('content="" data-site-origin',()=>`content="${escape(siteOrigin)}" data-site-origin`)
   .replace(/<title>.*?<\/title>/,()=>`<title>${escape(metadata.title)}</title>`)
+  .replace('<!-- featured image preload -->',()=>preload)
   .replace(/<!-- page metadata -->[\s\S]*?<!-- end page metadata -->/,()=>tags.join('\n  '));
 }
 
@@ -42,4 +52,4 @@ function robots() {
  return 'User-agent: *\nDisallow:\n'+(siteOrigin ? `Sitemap: ${siteOrigin}/sitemap.xml\n` : '');
 }
 
-module.exports = {routes,renderPage,siteOrigin,sitemap,robots};
+module.exports = {routes,renderPage,siteOrigin,sitemap,robots,catalogueScript};

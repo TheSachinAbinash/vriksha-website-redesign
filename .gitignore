@@ -26,5 +26,6 @@ playwright-report/
 .tools/
 .cache/
 dist/
+prototype/assets/responsive/
 artifacts/
 *.part
