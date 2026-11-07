@@ -43,9 +43,9 @@
   pageSize=saved?.pageSize||24;
   render({restore:!!saved});
  }
- function picture(p,{slot='feature',eager=false,priority=false}={}){
+ function picture(p,{slot='feature',eager=false,priority=false,alt=p.title}={}){
   const {src,srcset,sizes}=productImage(p,slot);
-  return `<div class="art-image"><img src="${src}" srcset="${srcset}" sizes="${sizes}" width="1200" height="1380" alt="${esc(p.title)}" loading="${eager?'eager':'lazy'}" ${priority?'fetchpriority="high"':''} decoding="async"></div>`;
+  return `<div class="art-image"><img src="${src}" srcset="${srcset}" sizes="${sizes}" width="1200" height="1380" alt="${esc(alt)}" loading="${eager?'eager':'lazy'}" ${priority?'fetchpriority="high"':''} decoding="async"></div>`;
  }
  function cards(items,{slot='feature',firstRow=false}={}){return items.map((p,i)=>`<article class="product-card"><a class="image-link" href="${productURL(p)}" aria-label="View ${esc(p.title)}" data-focus-key="product-${esc(p.id)}">${picture(p,{slot,eager:firstRow&&i<2,priority:firstRow&&i===0})}</a><button class="icon-button save" data-action="save" data-id="${esc(p.id)}" aria-pressed="${state.saved.has(p.id)}" aria-label="${state.saved.has(p.id)?'Unsave':'Save'} ${esc(p.title)}">${icon('heart')}</button><div class="product-meta"><span class="category-label">${esc(nameOf(p.categorySlug))}</span><h3 class="product-title"><a href="${productURL(p)}">${esc(p.title)}</a></h3><div class="product-price"><span>Price on request</span><button class="icon-button" data-action="add" data-id="${esc(p.id)}" aria-label="Add ${esc(p.title)} to cart">${icon('plus')}</button></div></div></article>`).join('')}
  function empty(title,text,{symbol='grid',action='Explore collections',href='/products/',extra='',level=1}={}){return `<div class="empty">${icon(symbol)}<h${level} tabindex="-1">${esc(title)}</h${level}><p>${esc(text)}</p><a class="button" href="${href}">${esc(action)}</a>${extra}</div>`}
@@ -159,9 +159,34 @@
  function homeView(){
   const hero=byId.get(homeFeatureId);
   const silk=products.filter(p=>p.categorySlug==='brass-idols-on-silk');
-  const picks=[silk[0],silk[1],products.find(p=>p.title==='Buddha with Tree of Life'),products.find(p=>p.categorySlug==='brass-on-solid-wood'&&p.title==='Ganesha')];
-  const collectionsMarkup=collections.map(c=>{const p=products.find(p=>p.categorySlug===c.id);return `<a class="collection-discovery" href="${browseURL({collection:c.id})}"><span class="collection-portrait">${picture(p,{slot:'collection'})}</span><span>${esc(collectionShortNames[c.id])}</span></a>`}).join('');
-  return `<div class="home-page"><section class="landing-hero"><div class="landing-copy"><span class="eyebrow">INDIAN ART. A PERSONAL TOUCH.</span><h1 tabindex="-1">A little art.<br>A feeling of home.</h1><p>Discover brass, silk and meaningful keepsakes for the spaces and people you hold close.</p><div class="landing-actions"><a class="button" href="/products/">Explore the collections ${icon('arrow')}</a><a class="quiet-link" href="/story/">The story of Vriksha ↗</a></div><span class="hero-origin">From our Chennai studio, with a personal touch.</span></div><div class="landing-art"><a class="hero-artwork" href="${productURL(hero)}" aria-label="Explore Ganesha Face from Brass Idols on Silk">${picture(hero,{slot:'hero',eager:true,priority:true})}</a><div class="hero-piece-caption"><span>IN FOCUS</span><a href="${browseURL({collection:'brass-idols-on-silk'})}">The brass & silk collection ↗</a></div></div></section><section class="container collection-discovery-section" aria-labelledby="discovery-title"><div class="section-heading"><div><span class="eyebrow">FOLLOW YOUR CURIOSITY</span><h2 id="discovery-title">Find your kind of beautiful.</h2></div><a href="/products/">Browse all ${icon('arrow')}</a></div><nav class="collection-discovery-grid" aria-label="Explore collections">${collectionsMarkup}</nav></section><section class="container home-selection"><div class="section-heading"><div><span class="eyebrow">A FEW PIECES TO FALL FOR</span><h2>Small details. Lasting impressions.</h2></div><a href="/products/">See more ${icon('arrow')}</a></div><div class="grid">${cards(picks)}</div></section><section class="home-interlude"><span class="eyebrow">THOUGHTFUL OBJECTS, PERSONAL STORIES</span><p>For a corner of your home.<br>For someone close to your heart.</p><a class="quiet-link" href="/gifting/">Discover personalised gifting ${icon('arrow')}</a></section><section class="container home-stories"><a class="story-feature" href="${browseURL({collection:'pooja-room-series'})}"><div class="story-feature-image">${picture(products.find(p=>p.categorySlug==='pooja-room-series'&&p.subcategorySlug==='ashtalakshmi-series'),{slot:'story'})}</div><span class="eyebrow">FOR YOUR SACRED SPACES</span><h2>A place for a little peace.</h2><p>Explore the Pooja Room Series ${icon('arrow')}</p></a><a class="story-feature" href="${browseURL({collection:'serving-trays'})}"><div class="story-feature-image">${picture(products.find(p=>p.categorySlug==='serving-trays'),{slot:'story'})}</div><span class="eyebrow">FOR EVERYDAY MOMENTS</span><h2>Make the everyday special.</h2><p>Explore serving trays ${icon('arrow')}</p></a></section><section class="container home-studio"><img src="${base}/homepage/office1.webp" alt="Inside the Vriksha creative studio in Chennai" width="640" height="450" loading="lazy"><div><span class="eyebrow">MEET THE PEOPLE BEHIND THE PIECES</span><h2>A shared passion.<br>A very personal studio.</h2><p>Vasumathi’s artistry and Ramesh’s stories come together at Vriksha. Get to know the husband-and-wife duo behind the studio.</p><a class="quiet-link" href="/story/">Read our story ${icon('arrow')}</a></div></section></div>`
+  const picks=[silk[4],silk[9],products.find(p=>p.title==='Buddha with Tree of Life'),products.find(p=>p.categorySlug==='brass-on-solid-wood'&&p.title==='Ganesha')];
+  const collectionsMarkup=collections.map(c=>{
+   const cover=products.find(p=>p.categorySlug===c.id&&p.id!==hero.id);
+   return `<a class="collection-discovery" href="${browseURL({collection:c.id})}"><span class="collection-portrait">${picture(cover,{slot:'collection',alt:''})}</span><span>${esc(collectionShortNames[c.id])}</span></a>`;
+  }).join('');
+  return `<div class="home-page">
+   <section class="landing-hero" aria-labelledby="landing-title">
+    <div class="landing-copy">
+     <span class="eyebrow">FROM THE VRIKSHA STUDIO</span>
+     <h1 id="landing-title" tabindex="-1">Art that feels like home.</h1>
+     <p>Discover brass art, silk-framed pieces and thoughtful gifts from our Chennai studio.</p>
+     <a class="button landing-action" href="/products/">Browse collections ${icon('arrow')}</a>
+    </div>
+    <a class="hero-artwork" href="${productURL(hero)}">
+     ${picture(hero,{slot:'hero',eager:true,priority:true,alt:''})}
+     <span class="hero-piece-caption">
+      <span class="eyebrow">FEATURED PIECE</span>
+      <strong>${esc(hero.title)}</strong>
+      <span>${esc(nameOf(hero.categorySlug))}</span>
+      <span class="hero-piece-action">View piece ${icon('arrow')}</span>
+     </span>
+    </a>
+   </section>
+   <section class="container collection-discovery-section" aria-labelledby="discovery-title">
+    <div class="section-heading"><h2 id="discovery-title">Browse by collection</h2><a href="/products/">See all ${icon('arrow')}</a></div>
+    <nav class="collection-discovery-grid" aria-label="Explore collections">${collectionsMarkup}</nav>
+   </section>
+   <section class="container home-selection"><div class="section-heading"><div><span class="eyebrow">A FEW PIECES TO FALL FOR</span><h2>Small details. Lasting impressions.</h2></div><a href="/products/">See more ${icon('arrow')}</a></div><div class="grid">${cards(picks)}</div></section><section class="home-interlude"><span class="eyebrow">THOUGHTFUL OBJECTS, PERSONAL STORIES</span><p>For a corner of your home.<br>For someone close to your heart.</p><a class="quiet-link" href="/gifting/">Discover personalised gifting ${icon('arrow')}</a></section><section class="container home-stories"><a class="story-feature" href="${browseURL({collection:'pooja-room-series'})}"><div class="story-feature-image">${picture(products.find(p=>p.categorySlug==='pooja-room-series'&&p.subcategorySlug==='ashtalakshmi-series'),{slot:'story'})}</div><span class="eyebrow">FOR YOUR SACRED SPACES</span><h2>A place for a little peace.</h2><p>Explore the Pooja Room Series ${icon('arrow')}</p></a><a class="story-feature" href="${browseURL({collection:'serving-trays'})}"><div class="story-feature-image">${picture(products.find(p=>p.categorySlug==='serving-trays'),{slot:'story'})}</div><span class="eyebrow">FOR EVERYDAY MOMENTS</span><h2>Make the everyday special.</h2><p>Explore serving trays ${icon('arrow')}</p></a></section><section class="container home-studio"><img src="${base}/homepage/office1.webp" alt="Inside the Vriksha creative studio in Chennai" width="640" height="450" loading="lazy"><div><span class="eyebrow">MEET THE PEOPLE BEHIND THE PIECES</span><h2>A shared passion.<br>A very personal studio.</h2><p>Vasumathi’s artistry and Ramesh’s stories come together at Vriksha. Get to know the husband-and-wife duo behind the studio.</p><a class="quiet-link" href="/story/">Read our story ${icon('arrow')}</a></div></section></div>`
  }
  function productView(){
   const p=route.product;

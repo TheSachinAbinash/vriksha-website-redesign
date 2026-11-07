@@ -4,7 +4,7 @@ const productImageSizes = {
  card: '(max-width: 760px) calc(50vw - 23px), (max-width: 1100px) calc(33.33vw - 106px), (max-width: 1312px) calc(25vw - 94px), 234px',
  feature: '(max-width: 760px) calc(50vw - 23px), (max-width: 1100px) calc(33.33vw - 42px), 300px',
  detail: '(max-width: 760px) calc(100vw - 32px), (max-width: 1184px) calc(50vw - 62px), 530px',
- hero: '(max-width: 350px) 75px, (max-width: 760px) 105px, 369px',
+ hero: '(max-width: 438px) calc(46vw - 29px), (max-width: 760px) 172px, 255px',
  collection: '(max-width: 760px) 90px, 130px',
  story: '(max-width: 760px) 240px, 300px',
  cart: '110px'
