@@ -48,7 +48,8 @@ button[data-action="save"][aria-pressed="false"] svg{fill:none;stroke:currentCol
 .hero-controls{grid-row:2;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-top:1px solid #d8d2c2}
 .hero-step-controls{display:flex;align-items:center;gap:4px}
 .hero-prev svg{transform:rotate(180deg)}
-.hero-position{min-width:4ch;font-size:12px;font-variant-numeric:tabular-nums;text-align:center;color:var(--muted)}
+.hero-progress{display:block;width:clamp(56px,14vw,104px);height:2px;overflow:hidden;border-radius:999px;background:#bfbcae}
+.hero-progress-fill{display:block;width:100%;height:100%;background:var(--ink);transform:scaleX(0);transform-origin:left}
 .hero-rotation{min-height:44px;padding:0 8px;font-size:13px}
 .hero-artwork .art-image{position:relative;max-width:340px;width:100%;margin:auto;aspect-ratio:1.2;border-radius:10px;background:transparent}
 .hero-artwork .art-image img{position:absolute;inset:0}

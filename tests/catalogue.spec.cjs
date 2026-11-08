@@ -58,6 +58,8 @@ test.describe('mobile browsing',()=>{
   const carousel=page.getByRole('group',{name:'Featured Pieces',exact:true});
   const position=carousel.locator('.hero-position');
   await expect(carousel.getByRole('button',{name:'Play featured pieces'})).toBeVisible();
+  await expect(carousel.locator('.hero-progress')).toBeVisible();
+  await expect(carousel.locator('.hero-progress-fill')).toHaveCSS('transform','matrix(0, 0, 0, 1, 0, 0)');
   await expect(position).toHaveText('1 of 4');
   await carousel.getByRole('button',{name:'Previous featured piece'}).click();
   await expect(position).toHaveText('4 of 4');
@@ -155,18 +157,32 @@ test('desktop navigation and all eight collection headings use the same labels',
  }
 });
 
-test('featured pieces rotate automatically and pause for keyboard focus',async({page})=>{
+test('desktop hero advances with its progress line and pauses for hover and keyboard focus',async({page})=>{
  await page.emulateMedia({reducedMotion:'no-preference'});
- await page.clock.install();
  await go(page,'home');
  const carousel=page.getByRole('group',{name:'Featured Pieces',exact:true});
  const position=carousel.locator('.hero-position');
+ const fill=carousel.locator('.hero-progress-fill');
+ const elapsed=()=>fill.evaluate(element=>element.getAnimations()[0].currentTime);
+ const animationState=()=>fill.evaluate(element=>element.getAnimations()[0].playState);
  await expect(position).toHaveText('1 of 4');
- await page.clock.fastForward(6600);
- await expect(position).toHaveText('2 of 4');
+ await expect.poll(elapsed).toBeGreaterThan(250);
+ await carousel.hover();
+ await expect.poll(animationState).toBe('paused');
+ const pausedAt=await fill.evaluate(async element=>{
+  const animation=element.getAnimations()[0];
+  await animation.ready;
+  return animation.currentTime;
+ });
+ await expect(position).toHaveText('1 of 4');
+ expect(await elapsed()).toBe(pausedAt);
+ await page.mouse.move(20,20);
+ await expect.poll(elapsed).toBeGreaterThan(pausedAt);
+ await expect(position).toHaveText('2 of 4',{timeout:9000});
+ expect(await elapsed()).toBeLessThan(1000);
  await carousel.getByRole('button',{name:'Next featured piece'}).focus();
  await expect(carousel.getByRole('button',{name:'Play featured pieces'})).toBeVisible();
- await page.clock.fastForward(13000);
+ await expect.poll(animationState).toBe('paused');
  await expect(position).toHaveText('2 of 4');
 });
 

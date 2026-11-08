@@ -28,7 +28,7 @@ function getSiteOrigin() {
  return url.origin;
 }
 
-function renderPage(route) {
+function renderPage(route,assetVersions) {
  const metadata = routes.metadata(route,route.redirect ? '' : siteOrigin);
  const tags = vrikshaHeadTags(metadata).map(([tag,attrs])=>{
   const attributes = Object.entries(attrs).map(([name,value])=>`${name}="${escape(value)}"`).join(' ');
@@ -37,10 +37,15 @@ function renderPage(route) {
  const featured = route.product || (route.view==='home' ? homeFeature : null);
  const image = featured ? productImage(featured,route.product?'detail':'hero') : null;
  const preload = image ? `<link rel="preload" as="image" imagesrcset="${escape(image.srcset)}" imagesizes="${escape(image.sizes)}" fetchpriority="high">` : '';
- return template.replace('content="" data-site-origin',()=>`content="${escape(siteOrigin)}" data-site-origin`)
+ const html = template.replace('content="" data-site-origin',()=>`content="${escape(siteOrigin)}" data-site-origin`)
   .replace(/<title>.*?<\/title>/,()=>`<title>${escape(metadata.title)}</title>`)
   .replace('<!-- featured image preload -->',()=>preload)
   .replace(/<!-- page metadata -->[\s\S]*?<!-- end page metadata -->/,()=>tags.join('\n  '));
+ if (!assetVersions) return html;
+ return html.replace(/(src|href)="([^"]+)"/g,(attribute,name,url)=>{
+  const version = assetVersions.get(url);
+  return version ? `${name}="${url}?v=${version}"` : attribute;
+ });
 }
 
 function sitemap() {

@@ -169,7 +169,8 @@
     <button class="text-button hero-rotation" type="button" aria-controls="hero-track">Pause</button>
     <div class="hero-step-controls">
      <button class="icon-button hero-prev" type="button" aria-label="Previous featured piece" aria-controls="hero-track">${icon('arrow')}</button>
-     <span class="hero-position" aria-live="off" aria-atomic="true">1 of ${featuredPieces.length}</span>
+     <span class="hero-progress" aria-hidden="true"><span class="hero-progress-fill"></span></span>
+     <span class="hero-position sr-only" aria-live="off" aria-atomic="true">1 of ${featuredPieces.length}</span>
      <button class="icon-button hero-next" type="button" aria-label="Next featured piece" aria-controls="hero-track">${icon('arrow')}</button>
     </div>
    </div>
@@ -195,8 +196,14 @@
   const rotation=$('.hero-rotation',carousel);
   const position=$('.hero-position',carousel);
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
-  let active=0,target=null,timer;
-  let hovering=false,rotating=featuredRotation??!motion.matches;
+  const progress=$('.hero-progress-fill',carousel).animate(
+   [{transform:'scaleX(0)'},{transform:'scaleX(1)'}],
+   {duration:6500,fill:'both'}
+  );
+  progress.pause();
+  progress.currentTime=0;
+  let active=0,target=null;
+  let inView=false,hovering=false,rotating=!motion.matches&&(featuredRotation??true);
 
   function setActive(index){
    if(index===active)return;
@@ -205,6 +212,8 @@
    active=index;
    track.dataset.active=index;
    position.textContent=`${index+1} of ${slides.length}`;
+   progress.currentTime=0;
+   syncRotation();
   }
   function show(index,smooth){
    target=smooth?index:null;
@@ -216,20 +225,20 @@
    const wraps=next<0||next>=slides.length;
    show((next+slides.length)%slides.length,!wraps&&!motion.matches);
   }
-  function schedule(){
-   clearTimeout(timer);
-   if(!rotating||hovering)return;
-   timer=setTimeout(()=>{
-    const bounds=track.getBoundingClientRect();
-    if(!document.hidden&&!$('dialog[open]')&&bounds.bottom>0&&bounds.top<innerHeight-72)step(1);
-    schedule();
-   },6500);
+  function canRotate(){
+   return rotating&&!hovering&&inView&&!document.hidden&&target===null&&!$('dialog[open]');
   }
+  function syncRotation(){
+   if(canRotate()){
+    if(progress.playState!=='running')progress.play();
+   }else if(progress.playState==='running')progress.pause();
+  }
+  progress.onfinish=()=>{if(canRotate()&&progress.playState==='finished')step(1)};
   function updateRotation(){
    rotation.textContent=rotating?'Pause':'Play';
    rotation.setAttribute('aria-label',rotating?'Pause featured pieces':'Play featured pieces');
    position.setAttribute('aria-live',rotating?'off':'polite');
-   schedule();
+   syncRotation();
   }
   function toggleRotation(value){
    featuredRotation=rotating=value;
@@ -244,16 +253,27 @@
   track.addEventListener('pointerdown',stopForScroll,{passive:true});
   track.addEventListener('wheel',event=>{if(event.deltaX)stopForScroll()},{passive:true});
   carousel.addEventListener('focusin',event=>{if(event.target.matches(':focus-visible'))toggleRotation(false)});
-  carousel.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'){hovering=true;schedule()}});
-  carousel.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse'){hovering=false;schedule()}});
+  carousel.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'){hovering=true;syncRotation()}});
+  carousel.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse'){hovering=false;syncRotation()}});
   rotation.addEventListener('click',()=>toggleRotation(!rotating));
   $('.hero-prev',carousel).addEventListener('click',()=>{toggleRotation(false);step(-1)});
   $('.hero-next',carousel).addEventListener('click',()=>{toggleRotation(false);step(1)});
   function motionChanged(){if(motion.matches)toggleRotation(false)}
+  const visibility=new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;syncRotation()});
+  const dialogs=new MutationObserver(syncRotation);
+  visibility.observe(track);
+  $$('dialog').forEach(dialog=>dialogs.observe(dialog,{attributes:true,attributeFilter:['open']}));
+  document.addEventListener('visibilitychange',syncRotation);
   motion.addEventListener('change',motionChanged);
   show(initial,false);
   updateRotation();
-  return ()=>{clearTimeout(timer);motion.removeEventListener('change',motionChanged)};
+  return ()=>{
+   progress.cancel();
+   visibility.disconnect();
+   dialogs.disconnect();
+   document.removeEventListener('visibilitychange',syncRotation);
+   motion.removeEventListener('change',motionChanged);
+  };
  }
  function homeView(){
   const collectionsMarkup=collections.map(c=>{
