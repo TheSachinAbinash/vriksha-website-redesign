@@ -9,8 +9,14 @@
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const paths={search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',heart:'<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>',bag:'<path d="M5 7h14l1 14H4L5 7Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',arrow:'<path d="M4 12h16m-6-6 6 6-6 6"/>',filter:'<path d="M4 6h16M4 12h16M4 18h16M8 3v6m8 0v6M8 15v6"/>',grid:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>',chat:'<path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-2 2V11.5A8.5 8.5 0 0 1 10.5 3H13a8 8 0 0 1 8 8.5Z"/><path d="M7 10h9M7 14h6"/>',close:'<path d="m6 6 12 12M6 18 18 6"/>',plus:'<path d="M12 5v14M5 12h14"/>'};
  const icon=name=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name]||paths.arrow}</svg>`;
- const nameOf=id=>collections.find(c=>c.id===id)?.name||'All pieces';
- const collectionShortNames={'brass-idols-on-silk':'Brass & silk','brass-idols-on-gold-metal-art':'Brass & gold','brass-on-solid-wood':'Solid wood','pooja-room-series':'Pooja room','gold-metal-art':'Gold metal art','indian-art-on-prabhavali':'Prabhavali','serving-trays':'Serving trays','mementos':'Mementos'};
+ const nameOf=id=>collections.find(c=>c.id===id)?.name||'All Pieces';
+ const studioPicks=[
+  'brass-idols-on-silk__direct__5','brass-idols-on-silk__direct__10',
+  'gold-metal-art__direct__4','brass-on-solid-wood__direct__5',
+  'pooja-room-series__ashtalakshmi-series__1','serving-trays__direct__1',
+  'indian-art-on-prabhavali__gods-on-prabhavali__3','mementos__direct__1'
+ ].map(id=>byId.get(id));
+ const featuredPieces=[homeFeatureId,'gold-metal-art__direct__4','pooja-room-series__ashtalakshmi-series__1','serving-trays__direct__1'].map(id=>byId.get(id));
  const searchText=new Map(products.map(p=>[p.id,`${p.title} ${nameOf(p.categorySlug)} ${subs[p.subcategorySlug]||''}`.toLocaleLowerCase()]));
  const countPieces=()=>Object.values(state.cart).reduce((n,q)=>n+q,0);
  let storageOK=true;
@@ -19,6 +25,7 @@
  if(raw.cart&&typeof raw.cart==='object')Object.entries(raw.cart).forEach(([id,q])=>{if(byId.has(id)&&Number.isInteger(q)&&q>0&&q<=99)state.cart[id]=q});
  const persist=()=>{try{localStorage.setItem('vriksha-design-v1',JSON.stringify({...state,saved:[...state.saved]}))}catch{storageOK=false}};
  let pageSize=24,lastAddress='',toastTimer,removed=null;
+ let stopFeaturedCarousel,featuredRotation;
  const snapshots=new Map();
  let filterDraft={};
  let route={};
@@ -31,7 +38,7 @@
  }
  function notice(message,extra=''){clearTimeout(toastTimer);$('#toast').innerHTML=`<span>${esc(message)}</span>${extra}`;$('#toast').hidden=false;toastTimer=setTimeout(()=>{$('#toast').hidden=true},7000)}
  function updateCounts(){const count=countPieces();$$('[data-cart-count]').forEach(e=>{e.textContent=count;e.hidden=!count});$$('.cart-link').forEach(e=>e.setAttribute('aria-label',`Cart, ${count} ${count===1?'piece':'pieces'}`));$$('[data-bottom-count]').forEach(e=>e.textContent=count||'')}
- function remember(){if(lastAddress)snapshots.set(lastAddress,{scroll:scrollY,pageSize,focus:document.activeElement?.dataset.focusKey})}
+ function remember(){if(lastAddress)snapshots.set(lastAddress,{scroll:scrollY,pageSize,focus:document.activeElement?.dataset.focusKey,featured:Number($('.hero-track')?.dataset.active||0)})}
  function navigate(href){
   closeSuggestions();
   remember();
@@ -50,7 +57,7 @@
  function cards(items,{slot='feature',firstRow=false}={}){return items.map((p,i)=>`<article class="product-card"><a class="image-link" href="${productURL(p)}" aria-label="View ${esc(p.title)}" data-focus-key="product-${esc(p.id)}">${picture(p,{slot,eager:firstRow&&i<2,priority:firstRow&&i===0})}</a><button class="icon-button save" data-action="save" data-id="${esc(p.id)}" aria-pressed="${state.saved.has(p.id)}" aria-label="${state.saved.has(p.id)?'Unsave':'Save'} ${esc(p.title)}">${icon('heart')}</button><div class="product-meta"><span class="category-label">${esc(nameOf(p.categorySlug))}</span><h3 class="product-title"><a href="${productURL(p)}">${esc(p.title)}</a></h3><div class="product-price"><span>Price on request</span><button class="icon-button" data-action="add" data-id="${esc(p.id)}" aria-label="Add ${esc(p.title)} to cart">${icon('plus')}</button></div></div></article>`).join('')}
  function empty(title,text,{symbol='grid',action='Explore collections',href='/products/',extra='',level=1}={}){return `<div class="empty">${icon(symbol)}<h${level} tabindex="-1">${esc(title)}</h${level}><p>${esc(text)}</p><a class="button" href="${href}">${esc(action)}</a>${extra}</div>`}
  function matching(params){const tokens=(params.q||'').trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);let found=products.filter(p=>(!params.collection||p.categorySlug===params.collection)&&(!params.sub||p.subcategorySlug===params.sub)&&tokens.every(t=>searchText.get(p.id).includes(t)));if(params.sort==='az')found.sort((a,b)=>a.title.localeCompare(b.title));if(params.sort==='za')found.sort((a,b)=>b.title.localeCompare(a.title));return found}
- function sidebar(params){return `<aside class="sidebar"><h2>Collections</h2><nav aria-label="Filter by collection"><a href="${browseURL({q:params.q,sort:params.sort})}" ${!params.collection?'aria-current="true"':''}>All pieces <small>330</small></a>${collections.map(c=>`<a href="${browseURL({collection:c.id,q:params.q,sort:params.sort})}" ${params.collection===c.id?'aria-current="true"':''}>${esc(c.name)}<small>${c.count}</small></a>`).join('')}</nav>${params.collection?`<div class="filter-desktop"><label for="desktop-sub">Series</label><select id="desktop-sub">${subOptions(params.collection,params.sub)}</select></div>`:''}<div class="aside-note"><strong>Something more personal?</strong><p>Tell us about your occasion.</p><a href="/gifting/">Explore custom gifting ↗</a></div></aside>`}
+ function sidebar(params){return `<aside class="sidebar"><h2>Collections</h2><nav aria-label="Filter by collection"><a href="${browseURL({q:params.q,sort:params.sort})}" ${!params.collection?'aria-current="true"':''}>All Pieces <small>330</small></a>${collections.map(c=>`<a href="${browseURL({collection:c.id,q:params.q,sort:params.sort})}" ${params.collection===c.id?'aria-current="true"':''}>${esc(c.name)}<small>${c.count}</small></a>`).join('')}</nav>${params.collection?`<div class="filter-desktop"><label for="desktop-sub">Series</label><select id="desktop-sub">${subOptions(params.collection,params.sub)}</select></div>`:''}<div class="aside-note"><strong>Something more personal?</strong><p>Tell us about your occasion.</p><a href="/gifting/">Explore custom gifting ↗</a></div></aside>`}
  function browseChips(params){
   const {collection,sub,q,sort}=params;
   if(collection||sub||q){
@@ -62,14 +69,14 @@
    </nav>`;
   }
   return `<nav class="chips collection-rail" aria-label="Browse collections">
-   <a class="chip active" href="${browseURL({sort})}" aria-current="page">All pieces</a>
-   ${collections.map(c=>`<a class="chip" href="${browseURL({collection:c.id,sort})}" aria-label="${esc(c.name)}">${esc(collectionShortNames[c.id])}</a>`).join('')}
+   <a class="chip active" href="${browseURL({sort})}" aria-current="page">All Pieces</a>
+   ${collections.map(c=>`<a class="chip" href="${browseURL({collection:c.id,sort})}">${esc(c.name)}</a>`).join('')}
   </nav>`;
  }
  function browse(found=matching(route.params)){
   const params=route.params;
   const {q,collection,sub,sort}=params;
-  const heading=q?`Results for “${q}”`:collection?nameOf(collection):'Find a piece you’ll love';
+  const heading=q?`Results for “${q}”`:collection?nameOf(collection):'All Collections';
   const filterCount=Number(Boolean(collection))+Number(Boolean(sub));
   return `<div class="container"><div class="browse-layout">${sidebar(params)}
    <section aria-label="Products">
@@ -156,13 +163,102 @@
   document.addEventListener('pointerdown',event=>{if(event.target.closest('[data-suggestion]'))event.preventDefault()});
   document.addEventListener('click',event=>{const option=event.target.closest('[data-suggestion]');if(option){selectSuggestion(Number(option.dataset.suggestion));return}if(!event.target.closest('.search-form'))closeSuggestions()});
  }
+ function featuredCarousel(){
+  return `<div class="hero-carousel" role="group" aria-roledescription="carousel" aria-label="Featured Pieces">
+   <div class="hero-controls">
+    <button class="text-button hero-rotation" type="button" aria-controls="hero-track">Pause</button>
+    <div class="hero-step-controls">
+     <button class="icon-button hero-prev" type="button" aria-label="Previous featured piece" aria-controls="hero-track">${icon('arrow')}</button>
+     <span class="hero-position" aria-live="off" aria-atomic="true">1 of ${featuredPieces.length}</span>
+     <button class="icon-button hero-next" type="button" aria-label="Next featured piece" aria-controls="hero-track">${icon('arrow')}</button>
+    </div>
+   </div>
+   <div id="hero-track" class="hero-track" data-active="0">
+    ${featuredPieces.map((piece,index)=>`<div class="hero-slide" role="group" aria-roledescription="slide" aria-label="${index+1} of ${featuredPieces.length}" ${index?'inert':''}>
+     <a class="hero-artwork" href="${productURL(piece)}" data-focus-key="featured-${esc(piece.id)}">
+      ${picture(piece,{slot:'hero',eager:index===0,priority:index===0,alt:''})}
+      <span class="hero-piece-caption">
+       <span class="eyebrow">FEATURED PIECE</span>
+       <strong>${esc(piece.title)}</strong>
+       <span>${esc(nameOf(piece.categorySlug))}</span>
+       <span class="hero-piece-action">View Piece ${icon('arrow')}</span>
+      </span>
+     </a>
+    </div>`).join('')}
+   </div>
+  </div>`;
+ }
+ function setupFeaturedCarousel(initial){
+  const carousel=$('.hero-carousel');
+  const track=$('.hero-track',carousel);
+  const slides=$$('.hero-slide',track);
+  const rotation=$('.hero-rotation',carousel);
+  const position=$('.hero-position',carousel);
+  const motion=matchMedia('(prefers-reduced-motion: reduce)');
+  let active=0,target=null,timer;
+  let hovering=false,rotating=featuredRotation??!motion.matches;
+
+  function setActive(index){
+   if(index===active)return;
+   slides[active].inert=true;
+   slides[index].inert=false;
+   active=index;
+   track.dataset.active=index;
+   position.textContent=`${index+1} of ${slides.length}`;
+  }
+  function show(index,smooth){
+   target=smooth?index:null;
+   track.scrollTo({left:slides[index].offsetLeft,behavior:smooth?'smooth':'auto'});
+   if(!smooth)setActive(index);
+  }
+  function step(delta){
+   const next=(target??active)+delta;
+   const wraps=next<0||next>=slides.length;
+   show((next+slides.length)%slides.length,!wraps&&!motion.matches);
+  }
+  function schedule(){
+   clearTimeout(timer);
+   if(!rotating||hovering)return;
+   timer=setTimeout(()=>{
+    const bounds=track.getBoundingClientRect();
+    if(!document.hidden&&!$('dialog[open]')&&bounds.bottom>0&&bounds.top<innerHeight-72)step(1);
+    schedule();
+   },6500);
+  }
+  function updateRotation(){
+   rotation.textContent=rotating?'Pause':'Play';
+   rotation.setAttribute('aria-label',rotating?'Pause featured pieces':'Play featured pieces');
+   position.setAttribute('aria-live',rotating?'off':'polite');
+   schedule();
+  }
+  function toggleRotation(value){
+   featuredRotation=rotating=value;
+   updateRotation();
+  }
+  function stopForScroll(){target=null;toggleRotation(false)}
+  track.addEventListener('scroll',()=>{
+   if(target!==null&&Math.abs(track.scrollLeft-slides[target].offsetLeft)>1)return;
+   target=null;
+   setActive(Math.max(0,Math.min(slides.length-1,Math.round(track.scrollLeft/track.clientWidth))));
+  },{passive:true});
+  track.addEventListener('pointerdown',stopForScroll,{passive:true});
+  track.addEventListener('wheel',event=>{if(event.deltaX)stopForScroll()},{passive:true});
+  carousel.addEventListener('focusin',event=>{if(event.target.matches(':focus-visible'))toggleRotation(false)});
+  carousel.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'){hovering=true;schedule()}});
+  carousel.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse'){hovering=false;schedule()}});
+  rotation.addEventListener('click',()=>toggleRotation(!rotating));
+  $('.hero-prev',carousel).addEventListener('click',()=>{toggleRotation(false);step(-1)});
+  $('.hero-next',carousel).addEventListener('click',()=>{toggleRotation(false);step(1)});
+  function motionChanged(){if(motion.matches)toggleRotation(false)}
+  motion.addEventListener('change',motionChanged);
+  show(initial,false);
+  updateRotation();
+  return ()=>{clearTimeout(timer);motion.removeEventListener('change',motionChanged)};
+ }
  function homeView(){
-  const hero=byId.get(homeFeatureId);
-  const silk=products.filter(p=>p.categorySlug==='brass-idols-on-silk');
-  const picks=[silk[4],silk[9],products.find(p=>p.title==='Buddha with Tree of Life'),products.find(p=>p.categorySlug==='brass-on-solid-wood'&&p.title==='Ganesha')];
   const collectionsMarkup=collections.map(c=>{
-   const cover=products.find(p=>p.categorySlug===c.id&&p.id!==hero.id);
-   return `<a class="collection-discovery" href="${browseURL({collection:c.id})}"><span class="collection-portrait">${picture(cover,{slot:'collection',alt:''})}</span><span>${esc(collectionShortNames[c.id])}</span></a>`;
+   const cover=products.find(p=>p.categorySlug===c.id&&p.id!==homeFeatureId);
+   return `<a class="collection-discovery" href="${browseURL({collection:c.id})}"><span class="collection-portrait">${picture(cover,{slot:'collection',alt:''})}</span><span>${esc(c.name)}</span></a>`;
   }).join('');
   return `<div class="home-page">
    <section class="landing-hero" aria-labelledby="landing-title">
@@ -172,21 +268,20 @@
      <p>Discover brass art, silk-framed pieces and thoughtful gifts from our Chennai studio.</p>
      <a class="button landing-action" href="/products/">Browse collections ${icon('arrow')}</a>
     </div>
-    <a class="hero-artwork" href="${productURL(hero)}">
-     ${picture(hero,{slot:'hero',eager:true,priority:true,alt:''})}
-     <span class="hero-piece-caption">
-      <span class="eyebrow">FEATURED PIECE</span>
-      <strong>${esc(hero.title)}</strong>
-      <span>${esc(nameOf(hero.categorySlug))}</span>
-      <span class="hero-piece-action">View piece ${icon('arrow')}</span>
-     </span>
-    </a>
+    ${featuredCarousel()}
    </section>
    <section class="container collection-discovery-section" aria-labelledby="discovery-title">
-    <div class="section-heading"><h2 id="discovery-title">Browse by collection</h2><a href="/products/">See all ${icon('arrow')}</a></div>
+    <div class="section-heading"><h2 id="discovery-title">Browse by collection</h2><a href="/products/">See All ${icon('arrow')}</a></div>
     <nav class="collection-discovery-grid" aria-label="Explore collections">${collectionsMarkup}</nav>
    </section>
-   <section class="container home-selection"><div class="section-heading"><div><span class="eyebrow">A FEW PIECES TO FALL FOR</span><h2>Small details. Lasting impressions.</h2></div><a href="/products/">See more ${icon('arrow')}</a></div><div class="grid">${cards(picks)}</div></section><section class="home-interlude"><span class="eyebrow">THOUGHTFUL OBJECTS, PERSONAL STORIES</span><p>For a corner of your home.<br>For someone close to your heart.</p><a class="quiet-link" href="/gifting/">Discover personalised gifting ${icon('arrow')}</a></section><section class="container home-stories"><a class="story-feature" href="${browseURL({collection:'pooja-room-series'})}"><div class="story-feature-image">${picture(products.find(p=>p.categorySlug==='pooja-room-series'&&p.subcategorySlug==='ashtalakshmi-series'),{slot:'story'})}</div><span class="eyebrow">FOR YOUR SACRED SPACES</span><h2>A place for a little peace.</h2><p>Explore the Pooja Room Series ${icon('arrow')}</p></a><a class="story-feature" href="${browseURL({collection:'serving-trays'})}"><div class="story-feature-image">${picture(products.find(p=>p.categorySlug==='serving-trays'),{slot:'story'})}</div><span class="eyebrow">FOR EVERYDAY MOMENTS</span><h2>Make the everyday special.</h2><p>Explore serving trays ${icon('arrow')}</p></a></section><section class="container home-studio"><img src="${base}/homepage/office1.webp" alt="Inside the Vriksha creative studio in Chennai" width="640" height="450" loading="lazy"><div><span class="eyebrow">MEET THE PEOPLE BEHIND THE PIECES</span><h2>A shared passion.<br>A very personal studio.</h2><p>Vasumathi’s artistry and Ramesh’s stories come together at Vriksha. Get to know the husband-and-wife duo behind the studio.</p><a class="quiet-link" href="/story/">Read our story ${icon('arrow')}</a></div></section></div>`
+   <section class="container home-selection"><div class="section-heading"><div><span class="eyebrow">A FEW PIECES TO FALL FOR</span><h2>Small details. Lasting impressions.</h2></div><a href="/studio-picks/">See More ${icon('arrow')}</a></div><div class="grid">${cards(studioPicks.slice(0,4))}</div></section><section class="home-interlude"><span class="eyebrow">THOUGHTFUL OBJECTS, PERSONAL STORIES</span><p>For a corner of your home.<br>For someone close to your heart.</p><a class="quiet-link" href="/gifting/">Discover personalised gifting ${icon('arrow')}</a></section><section class="container home-stories"><a class="story-feature" href="${browseURL({collection:'pooja-room-series'})}"><div class="story-feature-image">${picture(products.find(p=>p.categorySlug==='pooja-room-series'&&p.subcategorySlug==='ashtalakshmi-series'),{slot:'story'})}</div><span class="eyebrow">FOR YOUR SACRED SPACES</span><h2>A place for a little peace.</h2><p>Explore the Pooja Room Series ${icon('arrow')}</p></a><a class="story-feature" href="${browseURL({collection:'serving-trays'})}"><div class="story-feature-image">${picture(products.find(p=>p.categorySlug==='serving-trays'),{slot:'story'})}</div><span class="eyebrow">FOR EVERYDAY MOMENTS</span><h2>Make the everyday special.</h2><p>Explore Serving Trays ${icon('arrow')}</p></a></section><section class="container home-studio"><img src="${base}/homepage/office1.webp" alt="Inside the Vriksha creative studio in Chennai" width="640" height="450" loading="lazy"><div><span class="eyebrow">MEET THE PEOPLE BEHIND THE PIECES</span><h2>A shared passion.<br>A very personal studio.</h2><p>Vasumathi’s artistry and Ramesh’s stories come together at Vriksha. Get to know the husband-and-wife duo behind the studio.</p><a class="quiet-link" href="/story/">Read our story ${icon('arrow')}</a></div></section></div>`
+ }
+ function studioPicksView(){
+  return `<div class="container">
+   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Studio Picks</span></nav>
+   <header class="section-heading studio-picks-heading"><div><h1 tabindex="-1">Studio Picks</h1><p class="muted">A small selection of brass art, serving trays and keepsakes from across the catalogue.</p></div></header>
+   <div class="grid">${cards(studioPicks,{firstRow:true})}</div>
+  </div>`;
  }
  function productView(){
   const p=route.product;
@@ -229,8 +324,10 @@
   }
  }
  function render({restore=false,keepFocus=false,found}={}){
+  stopFeaturedCarousel?.();
+  stopFeaturedCarousel=undefined;
   route=parseRoute();
-  const views={home:homeView,browse:()=>browse(found),product:productView,cart:cartView,saved:savedView,story:storyView,gifting:giftingView,contact:contactView,
+  const views={home:homeView,picks:studioPicksView,browse:()=>browse(found),product:productView,cart:cartView,saved:savedView,story:storyView,gifting:giftingView,contact:contactView,
    missing:()=>`<div class="container">${empty('Let’s get you back to the collection','The page you’re looking for is unavailable.')}</div>`};
   $('#main').innerHTML=views[route.view]();
   $('#main').removeAttribute('data-initial-route');
@@ -250,6 +347,7 @@
   updateCounts();
   lastAddress=address();
   const saved=restore?snapshots.get(lastAddress):null;
+  if(route.view==='home')stopFeaturedCarousel=setupFeaturedCarousel(saved?.featured||0);
   if(saved){
    requestAnimationFrame(()=>{
     window.scrollTo(0,saved.scroll);
@@ -261,7 +359,7 @@
   }
  }
  function add(id,q=1){state.cart[id]=Math.min(99,(state.cart[id]||0)+q);persist();updateCounts();notice('Added to your cart.','<a href="/cart/">View cart →</a>')}
- function subOptions(collection,selected=''){const available=[...new Set(products.filter(p=>!collection||p.categorySlug===collection).map(p=>p.subcategorySlug).filter(Boolean))];return '<option value="">All series</option>'+available.map(s=>`<option value="${s}" ${s===selected?'selected':''}>${esc(subs[s]||s)}</option>`).join('')}
+ function subOptions(collection,selected=''){const available=[...new Set(products.filter(p=>!collection||p.categorySlug===collection).map(p=>p.subcategorySlug).filter(Boolean))];return '<option value="">All Series</option>'+available.map(s=>`<option value="${s}" ${s===selected?'selected':''}>${esc(subs[s]||s)}</option>`).join('')}
  function showDialog(id){const d=$('#'+id);if(!d.open)d.showModal()}
  function draftPreview(message){$('#enquiry-text').value=message;$('#copy-status').textContent='';const url='https://wa.me/919940419286?text='+encodeURIComponent(message);const long=url.length>6000;$('#whatsapp-link').href=long?'https://wa.me/919940419286':url;$('#enquiry-help').textContent=long?'This selection is long. Copy the message, then paste it into WhatsApp.':'WhatsApp opens a draft for you to send.';$('#whatsapp-link').textContent=long?'Open WhatsApp ↗':'Continue to WhatsApp ↗';showDialog('enquiry-dialog')}
  function itemMessage(entries,notes=''){return 'Hello Vriksha, I would like to enquire about:\n\n'+entries.map(([id,q],i)=>{const p=byId.get(id);return `${i+1}. ${p.title} — Qty ${q}\nCollection: ${nameOf(p.categorySlug)}\nReference: ${p.id}\n${new URL(productURL(p),siteOrigin||location.origin)}`}).join('\n\n')+(notes?'\n\nNotes: '+notes:'')+'\n\nPlease confirm price, availability and delivery options.'}
@@ -274,7 +372,7 @@
    navigate(link.pathname+link.search);
    return;
   }
-  const b=event.target.closest('[data-action]');if(!b)return;const id=b.dataset.id;switch(b.dataset.action){case'menu':showDialog('menu-dialog');break;case'close-dialog':b.closest('dialog').close();break;case'add':add(id);break;case'add-detail':add(id,Number($('#product-quantity').value)||1);break;case'save':{const saving=!state.saved.has(id);saving?state.saved.add(id):state.saved.delete(id);persist();if(route.view==='saved'){render({keepFocus:true});$('h1')?.focus({preventScroll:true})}else $$(`[data-action="save"][data-id="${CSS.escape(id)}"]`).forEach(btn=>{btn.setAttribute('aria-pressed',saving);if(btn.classList.contains('save'))btn.setAttribute('aria-label',`${saving?'Unsave':'Save'} ${byId.get(id).title}`);else btn.innerHTML=icon('heart')+(saving?' Saved to favourites':' Save for later')});break}case'more':{const found=matching(route.params),start=pageSize;pageSize+=24;$('#product-grid').insertAdjacentHTML('beforeend',cards(found.slice(start,pageSize),{slot:'card'}));$('#shown-count').textContent=`Showing ${Math.min(pageSize,found.length)} of ${found.length} pieces`;const first=$$('#product-grid .product-card')[start]?.querySelector('a');if(pageSize>=found.length)b.remove();first?.focus({preventScroll:true});remember();break}case'filters':{filterDraft={...route.params};$('#filter-collection').innerHTML='<option value="">All collections</option>'+collections.map(c=>`<option value="${c.id}" ${c.id===filterDraft.collection?'selected':''}>${esc(c.name)} (${c.count})</option>`).join('');$('#filter-sub').innerHTML=subOptions(filterDraft.collection,filterDraft.sub);updateFilterCount();showDialog('filter-dialog');break}case'reset-filters':$('#filter-collection').value='';$('#filter-sub').innerHTML=subOptions('');filterDraft={q:route.params.q,sort:route.params.sort};updateFilterCount();break;case'zoom':openImageViewer(byId.get(id),$('img',b));break;case'quantity':{const input=$('input',b.closest('.quantity'));changeQuantity(input,Number(input.value)+Number(b.dataset.step));break}case'remove':{removed={id,q:state.cart[id]};delete state.cart[id];persist();render({keepFocus:true});$('h1')?.focus({preventScroll:true});notice('Piece removed from your cart.','<button data-action="undo">Undo</button>');break}case'undo':if(removed){state.cart[removed.id]=removed.q;removed=null;persist();render({keepFocus:true});notice('Piece restored to your cart.')}break;case'enquire-product':draftPreview(itemMessage([[id,Number($('#product-quantity').value)||1]]));break;case'enquire-cart':draftPreview(itemMessage(Object.entries(state.cart),state.notes));break;case'enquire-general':draftPreview('Hello Vriksha, I would like to speak with your studio about your pieces.');break;case'copy-enquiry':{const value=$('#enquiry-text').value;navigator.clipboard?.writeText(value).then(()=>{$('#copy-status').textContent='Message copied.'}).catch(()=>{selectMessage()});if(!navigator.clipboard)selectMessage();break}}});
+  const b=event.target.closest('[data-action]');if(!b)return;const id=b.dataset.id;switch(b.dataset.action){case'menu':showDialog('menu-dialog');break;case'close-dialog':b.closest('dialog').close();break;case'add':add(id);break;case'add-detail':add(id,Number($('#product-quantity').value)||1);break;case'save':{const saving=!state.saved.has(id);saving?state.saved.add(id):state.saved.delete(id);persist();if(route.view==='saved'){render({keepFocus:true});$('h1')?.focus({preventScroll:true})}else $$(`[data-action="save"][data-id="${CSS.escape(id)}"]`).forEach(btn=>{btn.setAttribute('aria-pressed',saving);if(btn.classList.contains('save'))btn.setAttribute('aria-label',`${saving?'Unsave':'Save'} ${byId.get(id).title}`);else btn.innerHTML=icon('heart')+(saving?' Saved to favourites':' Save for later')});break}case'more':{const found=matching(route.params),start=pageSize;pageSize+=24;$('#product-grid').insertAdjacentHTML('beforeend',cards(found.slice(start,pageSize),{slot:'card'}));$('#shown-count').textContent=`Showing ${Math.min(pageSize,found.length)} of ${found.length} pieces`;const first=$$('#product-grid .product-card')[start]?.querySelector('a');if(pageSize>=found.length)b.remove();first?.focus({preventScroll:true});remember();break}case'filters':{filterDraft={...route.params};$('#filter-collection').innerHTML='<option value="">All Collections</option>'+collections.map(c=>`<option value="${c.id}" ${c.id===filterDraft.collection?'selected':''}>${esc(c.name)} (${c.count})</option>`).join('');$('#filter-sub').innerHTML=subOptions(filterDraft.collection,filterDraft.sub);updateFilterCount();showDialog('filter-dialog');break}case'reset-filters':$('#filter-collection').value='';$('#filter-sub').innerHTML=subOptions('');filterDraft={q:route.params.q,sort:route.params.sort};updateFilterCount();break;case'zoom':openImageViewer(byId.get(id),$('img',b));break;case'quantity':{const input=$('input',b.closest('.quantity'));changeQuantity(input,Number(input.value)+Number(b.dataset.step));break}case'remove':{removed={id,q:state.cart[id]};delete state.cart[id];persist();render({keepFocus:true});$('h1')?.focus({preventScroll:true});notice('Piece removed from your cart.','<button data-action="undo">Undo</button>');break}case'undo':if(removed){state.cart[removed.id]=removed.q;removed=null;persist();render({keepFocus:true});notice('Piece restored to your cart.')}break;case'enquire-product':draftPreview(itemMessage([[id,Number($('#product-quantity').value)||1]]));break;case'enquire-cart':draftPreview(itemMessage(Object.entries(state.cart),state.notes));break;case'enquire-general':draftPreview('Hello Vriksha, I would like to speak with your studio about your pieces.');break;case'copy-enquiry':{const value=$('#enquiry-text').value;navigator.clipboard?.writeText(value).then(()=>{$('#copy-status').textContent='Message copied.'}).catch(()=>{selectMessage()});if(!navigator.clipboard)selectMessage();break}}});
  // Image zoom is relative to the initial fit-to-window size.
  const zoom={scale:1,x:0,y:0,pointers:new Map(),pinch:null};
  const viewport=$('#zoom-viewport'),imageDialog=$('#image-dialog');

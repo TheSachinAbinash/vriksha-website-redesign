@@ -1,12 +1,13 @@
 function createVrikshaRoutes({products,collections,subs}) {
  const pages = {
   '/': {view:'home', title:'Vriksha — Indian Home Décor', description:'Explore Vriksha’s Indian home décor, brass art and personalised gifting. Discover a piece and speak with our Chennai studio.'},
-  '/products/': {view:'browse', title:'All collections', description:'Browse Vriksha’s Indian home décor, from brass and silk to serving trays and personalised mementos.'},
-  '/story/': {view:'story', title:'Our story', description:'Meet Vasumathi and Ramesh Kannan, the founders behind Vriksha’s Chennai creative studio.'},
-  '/gifting/': {view:'gifting', title:'Custom gifting', description:'Discuss personalised mementos and keepsakes for weddings, milestones and celebrations with Vriksha.'},
-  '/contact/': {view:'contact', title:'Visit & contact', description:'Find Vriksha’s Chennai studio, get directions or contact the team about a piece or a gift.'},
-  '/saved/': {view:'saved', title:'Saved pieces', description:'Revisit the Vriksha pieces you’ve saved on this device.', noindex:true},
-  '/cart/': {view:'cart', title:'Your cart', description:'Review the Vriksha pieces you’ve selected and prepare a WhatsApp enquiry.', noindex:true}
+  '/products/': {view:'browse', title:'All Collections', description:'Browse Vriksha’s Indian home décor, from brass and silk to serving trays and personalised mementos.'},
+  '/studio-picks/': {view:'picks', title:'Studio Picks', description:'A small selection of brass art, serving trays and keepsakes from the Vriksha catalogue.'},
+  '/story/': {view:'story', title:'Our Story', description:'Meet Vasumathi and Ramesh Kannan, the founders behind Vriksha’s Chennai creative studio.'},
+  '/gifting/': {view:'gifting', title:'Custom Gifting', description:'Discuss personalised mementos and keepsakes for weddings, milestones and celebrations with Vriksha.'},
+  '/contact/': {view:'contact', title:'Visit & Contact', description:'Find Vriksha’s Chennai studio, get directions or contact the team about a piece or a gift.'},
+  '/saved/': {view:'saved', title:'Saved Pieces', description:'Revisit the Vriksha pieces you’ve saved on this device.', noindex:true},
+  '/cart/': {view:'cart', title:'Your Cart', description:'Review the Vriksha pieces you’ve selected and prepare a WhatsApp enquiry.', noindex:true}
  };
  const notFound = {view:'missing', title:'Page unavailable', description:'Explore Vriksha’s collections or contact our Chennai studio for help.', noindex:true};
  const imageRoot = '/assets/images';

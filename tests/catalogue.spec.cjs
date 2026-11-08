@@ -13,7 +13,7 @@ test('direct product links work on reload, with page metadata and a matching Wha
  const path='/pieces/brass-idols-on-gold-metal-art/1/';
  const response=await page.goto(path);
  expect(response.status()).toBe(200);
- expect(await response.text()).toContain('<title>Aiyappa on Gold (16x16) | Brass Idols on Gold Metal Art — Vriksha</title>');
+ expect(await response.text()).toContain('<title>Aiyappa on Gold (16x16) | Brass Idols On Gold Metal Art — Vriksha</title>');
  await page.reload();
  await expect(page.getByRole('heading',{level:1})).toHaveText('Aiyappa on Gold (16x16)');
  await expect(page.locator('.detail img')).toHaveJSProperty('complete',true);
@@ -52,6 +52,31 @@ test('all audited catalogue URLs resolve and legacy bookmarks retain their filte
 
 test.describe('mobile browsing',()=>{
  test.use({viewport:{width:390,height:844},deviceScaleFactor:2});
+
+ test('featured pieces scroll and wrap, and See More opens the curated selection',async({page})=>{
+  await go(page,'home');
+  const carousel=page.getByRole('group',{name:'Featured Pieces',exact:true});
+  const position=carousel.locator('.hero-position');
+  await expect(carousel.getByRole('button',{name:'Play featured pieces'})).toBeVisible();
+  await expect(position).toHaveText('1 of 4');
+  await carousel.getByRole('button',{name:'Previous featured piece'}).click();
+  await expect(position).toHaveText('4 of 4');
+  await carousel.getByRole('button',{name:'Next featured piece'}).click();
+  await expect(position).toHaveText('1 of 4');
+  await carousel.locator('.hero-track').evaluate(track=>track.scrollLeft=track.clientWidth);
+  await expect(position).toHaveText('2 of 4');
+  await carousel.getByRole('link',{name:/Buddha with Tree of Life/}).click();
+  await expect(page).toHaveURL(/\/pieces\/gold-metal-art\/4\/$/);
+  await page.goBack();
+  await expect(position).toHaveText('2 of 4');
+
+  await page.getByRole('link',{name:'See More',exact:true}).click();
+  await expect(page).toHaveURL(/\/studio-picks\/$/);
+  await expect(page.getByRole('heading',{name:'Studio Picks',exact:true})).toBeVisible();
+  await expect(page.locator('.product-card')).toHaveCount(8);
+  expect((await page.reload()).status()).toBe(200);
+  await expect(page.locator('.product-card')).toHaveCount(8);
+ });
 
  test('collections are one tap away and sort and filters stay within reach',async({page})=>{
   await go(page,'browse');
@@ -116,6 +141,35 @@ test.describe('mobile browsing',()=>{
  });
 });
 
+test('desktop navigation and all eight collection headings use the same labels',async({page})=>{
+ await go(page,'home');
+ const mainNav=page.getByRole('navigation',{name:'Main navigation'});
+ await expect(mainNav.getByRole('link')).toHaveText(['All Collections','Brass Idols On Silk','Gold Metal Art','Pooja Room Series','Custom Gifting','Our Story','Visit & Contact']);
+ const links=await page.getByRole('navigation',{name:'Explore collections',exact:true}).getByRole('link')
+  .evaluateAll(anchors=>anchors.map(anchor=>({path:anchor.getAttribute('href'),name:anchor.textContent.trim()})));
+ expect(links).toHaveLength(8);
+ expect(links[0].name).toBe('Brass Idols On Silk');
+ for(const {path,name} of links){
+  await page.goto(path);
+  await expect(page.getByRole('heading',{level:1})).toHaveText(name);
+ }
+});
+
+test('featured pieces rotate automatically and pause for keyboard focus',async({page})=>{
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await page.clock.install();
+ await go(page,'home');
+ const carousel=page.getByRole('group',{name:'Featured Pieces',exact:true});
+ const position=carousel.locator('.hero-position');
+ await expect(position).toHaveText('1 of 4');
+ await page.clock.fastForward(6600);
+ await expect(position).toHaveText('2 of 4');
+ await carousel.getByRole('button',{name:'Next featured piece'}).focus();
+ await expect(carousel.getByRole('button',{name:'Play featured pieces'})).toBeVisible();
+ await page.clock.fastForward(13000);
+ await expect(position).toHaveText('2 of 4');
+});
+
 test('all product images and local fonts are available without the old site',async({page,request})=>{
  await go(page,'home');
  const products=await page.evaluate(()=>VRIKSHA_DATA.products);
@@ -123,8 +177,9 @@ test('all product images and local fonts are available without the old site',asy
  const files=[...new Set(products.map(p=>'assets/images'+p.img))];let next=0;
  await Promise.all(Array.from({length:8},async()=>{while(next<files.length){const url=files[next++],response=await request.get('/'+url);expect(response.ok(),url).toBeTruthy();expect(response.headers()['content-type']).toMatch(/^image\//);expect((await response.body()).length).toBeGreaterThan(0)}}));
  expect(await page.evaluate(()=>document.fonts.check('400 16px "Lora"')&&document.fonts.check('400 16px "Nunito Sans"'))).toBeTruthy();
- await expect(page.locator('.landing-hero img')).toHaveJSProperty('complete',true);
- expect(await page.locator('.landing-hero img').evaluate(i=>i.naturalWidth)).toBeGreaterThan(0);
+ const featured=page.locator('.hero-slide').first().locator('img');
+ await expect(featured).toHaveJSProperty('complete',true);
+ expect(await featured.evaluate(i=>i.naturalWidth)).toBeGreaterThan(0);
 });
 
 test('live search keeps focus, limits suggestions and preserves collection filters',async({page})=>{
@@ -158,5 +213,5 @@ test('gifting generates a complete enquiry without contacting an external servic
 });
 
 for(const width of [320,390,768,1440])test(`all pages reflow at ${width}px with local assets`,async({page})=>{
- await page.setViewportSize({width,height:1000});for(const route of ['home','browse','product','story','gifting','contact','saved','cart']){await go(page,route);expect(await page.evaluate(()=>document.documentElement.scrollWidth),route).toBeLessThanOrEqual(width);const visibleImages=page.locator('img:visible');await expect.poll(async()=>visibleImages.evaluateAll(images=>images.filter(i=>i.complete&&!i.naturalWidth).length)).toBe(0)}
+ await page.setViewportSize({width,height:1000});for(const route of ['home','browse','product','studio-picks','story','gifting','contact','saved','cart']){await go(page,route);expect(await page.evaluate(()=>document.documentElement.scrollWidth),route).toBeLessThanOrEqual(width);const visibleImages=page.locator('img:visible');await expect.poll(async()=>visibleImages.evaluateAll(images=>images.filter(i=>i.complete&&!i.naturalWidth).length)).toBe(0)}
 });
