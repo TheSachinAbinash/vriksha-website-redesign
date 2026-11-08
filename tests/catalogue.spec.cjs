@@ -13,7 +13,7 @@ test('direct product links work on reload, with page metadata and a matching Wha
  const path='/pieces/brass-idols-on-gold-metal-art/1/';
  const response=await page.goto(path);
  expect(response.status()).toBe(200);
- expect(await response.text()).toContain('<title>Aiyappa on Gold (16x16) | Brass Idols On Gold Metal Art — Vriksha</title>');
+ expect(await response.text()).toContain('<title>Aiyappa on Gold (16x16) | Brass Idols on Gold Metal Art — Vriksha</title>');
  await page.reload();
  await expect(page.getByRole('heading',{level:1})).toHaveText('Aiyappa on Gold (16x16)');
  await expect(page.locator('.detail img')).toHaveJSProperty('complete',true);
@@ -57,20 +57,25 @@ test.describe('mobile browsing',()=>{
   await go(page,'home');
   const carousel=page.getByRole('group',{name:'Featured Pieces',exact:true});
   const position=carousel.locator('.hero-position');
+  const dots=carousel.getByRole('group',{name:'Choose a featured piece'});
+  await expect(dots.getByRole('button')).toHaveCount(8);
   await expect(carousel.getByRole('button',{name:'Play featured pieces'})).toBeVisible();
-  await expect(carousel.locator('.hero-progress')).toBeVisible();
-  await expect(carousel.locator('.hero-progress-fill')).toHaveCSS('transform','matrix(0, 0, 0, 1, 0, 0)');
-  await expect(position).toHaveText('1 of 4');
+  await expect(dots.locator('[aria-current="true"] .hero-dot-fill')).toHaveCSS('transform','matrix(0, 0, 0, 1, 0, 0)');
+  await expect(position).toHaveText('1 of 8');
   await carousel.getByRole('button',{name:'Previous featured piece'}).click();
-  await expect(position).toHaveText('4 of 4');
+  await expect(position).toHaveText('8 of 8');
   await carousel.getByRole('button',{name:'Next featured piece'}).click();
-  await expect(position).toHaveText('1 of 4');
+  await expect(position).toHaveText('1 of 8');
+  await dots.getByRole('button',{name:'Show Aiyappa on Gold (16x16)'}).click();
+  await expect(position).toHaveText('5 of 8');
+  await dots.getByRole('button',{name:'Show Ganesha Face'}).click();
+  await expect(position).toHaveText('1 of 8');
   await carousel.locator('.hero-track').evaluate(track=>track.scrollLeft=track.clientWidth);
-  await expect(position).toHaveText('2 of 4');
+  await expect(position).toHaveText('2 of 8');
   await carousel.getByRole('link',{name:/Buddha with Tree of Life/}).click();
   await expect(page).toHaveURL(/\/pieces\/gold-metal-art\/4\/$/);
   await page.goBack();
-  await expect(position).toHaveText('2 of 4');
+  await expect(position).toHaveText('2 of 8');
 
   await page.getByRole('link',{name:'See More',exact:true}).click();
   await expect(page).toHaveURL(/\/studio-picks\/$/);
@@ -146,26 +151,30 @@ test.describe('mobile browsing',()=>{
 test('desktop navigation and all eight collection headings use the same labels',async({page})=>{
  await go(page,'home');
  const mainNav=page.getByRole('navigation',{name:'Main navigation'});
- await expect(mainNav.getByRole('link')).toHaveText(['All Collections','Brass Idols On Silk','Gold Metal Art','Pooja Room Series','Custom Gifting','Our Story','Visit & Contact']);
+ await expect(mainNav.getByRole('link')).toHaveText(['All Collections','Brass Idols on Silk','Gold Metal Art','Pooja Room Series','Custom Gifting','Our Story','Visit & Contact']);
  const links=await page.getByRole('navigation',{name:'Explore collections',exact:true}).getByRole('link')
   .evaluateAll(anchors=>anchors.map(anchor=>({path:anchor.getAttribute('href'),name:anchor.textContent.trim()})));
  expect(links).toHaveLength(8);
- expect(links[0].name).toBe('Brass Idols On Silk');
+ expect(links[0].name).toBe('Brass Idols on Silk');
  for(const {path,name} of links){
   await page.goto(path);
   await expect(page.getByRole('heading',{level:1})).toHaveText(name);
  }
+ await page.goto('/products/indian-art-on-prabhavali/');
+ await expect(page.locator('#desktop-sub option')).toContainText(['Indian Gods with Gold on Prabhavali']);
+ await page.goto('/products/brass-idols-on-silk/?q=ganesha%20with%20bell');
+ await expect(page.locator('.product-title')).toHaveText('Ganesha with Bell');
 });
 
-test('desktop hero advances with its progress line and pauses for hover and keyboard focus',async({page})=>{
+test('desktop hero advances with its animated dots and pauses for hover and keyboard focus',async({page})=>{
  await page.emulateMedia({reducedMotion:'no-preference'});
  await go(page,'home');
  const carousel=page.getByRole('group',{name:'Featured Pieces',exact:true});
  const position=carousel.locator('.hero-position');
- const fill=carousel.locator('.hero-progress-fill');
+ const fill=carousel.locator('.hero-dot-fill');
  const elapsed=()=>fill.evaluate(element=>element.getAnimations()[0].currentTime);
  const animationState=()=>fill.evaluate(element=>element.getAnimations()[0].playState);
- await expect(position).toHaveText('1 of 4');
+ await expect(position).toHaveText('1 of 8');
  await expect.poll(elapsed).toBeGreaterThan(250);
  await carousel.hover();
  await expect.poll(animationState).toBe('paused');
@@ -174,16 +183,21 @@ test('desktop hero advances with its progress line and pauses for hover and keyb
   await animation.ready;
   return animation.currentTime;
  });
- await expect(position).toHaveText('1 of 4');
+ await expect(position).toHaveText('1 of 8');
  expect(await elapsed()).toBe(pausedAt);
  await page.mouse.move(20,20);
  await expect.poll(elapsed).toBeGreaterThan(pausedAt);
- await expect(position).toHaveText('2 of 4',{timeout:9000});
+ await expect(position).toHaveText('2 of 8',{timeout:9000});
+ await expect(carousel.locator('.hero-dot[aria-current]')).toHaveAccessibleName('Pause featured pieces, Buddha with Tree of Life');
  expect(await elapsed()).toBeLessThan(1000);
  await carousel.getByRole('button',{name:'Next featured piece'}).focus();
  await expect(carousel.getByRole('button',{name:'Play featured pieces'})).toBeVisible();
  await expect.poll(animationState).toBe('paused');
- await expect(position).toHaveText('2 of 4');
+ await expect(position).toHaveText('2 of 8');
+ await carousel.getByRole('button',{name:'Play featured pieces'}).press('Enter');
+ await expect.poll(animationState).toBe('running');
+ await carousel.getByRole('button',{name:'Pause featured pieces'}).press('Enter');
+ await expect.poll(animationState).toBe('paused');
 });
 
 test('all product images and local fonts are available without the old site',async({page,request})=>{

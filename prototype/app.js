@@ -16,7 +16,11 @@
   'pooja-room-series__ashtalakshmi-series__1','serving-trays__direct__1',
   'indian-art-on-prabhavali__gods-on-prabhavali__3','mementos__direct__1'
  ].map(id=>byId.get(id));
- const featuredPieces=[homeFeatureId,'gold-metal-art__direct__4','pooja-room-series__ashtalakshmi-series__1','serving-trays__direct__1'].map(id=>byId.get(id));
+ const featuredPieces=[
+  homeFeatureId,'gold-metal-art__direct__4','pooja-room-series__ashtalakshmi-series__1','serving-trays__direct__1',
+  'brass-idols-on-gold-metal-art__direct__1','brass-on-solid-wood__direct__5',
+  'indian-art-on-prabhavali__gods-on-prabhavali__3','mementos__direct__1'
+ ].map(id=>byId.get(id));
  const searchText=new Map(products.map(p=>[p.id,`${p.title} ${nameOf(p.categorySlug)} ${subs[p.subcategorySlug]||''}`.toLocaleLowerCase()]));
  const countPieces=()=>Object.values(state.cart).reduce((n,q)=>n+q,0);
  let storageOK=true;
@@ -166,13 +170,14 @@
  function featuredCarousel(){
   return `<div class="hero-carousel" role="group" aria-roledescription="carousel" aria-label="Featured Pieces">
    <div class="hero-controls">
-    <button class="text-button hero-rotation" type="button" aria-controls="hero-track">Pause</button>
-    <div class="hero-step-controls">
-     <button class="icon-button hero-prev" type="button" aria-label="Previous featured piece" aria-controls="hero-track">${icon('arrow')}</button>
-     <span class="hero-progress" aria-hidden="true"><span class="hero-progress-fill"></span></span>
-     <span class="hero-position sr-only" aria-live="off" aria-atomic="true">1 of ${featuredPieces.length}</span>
-     <button class="icon-button hero-next" type="button" aria-label="Next featured piece" aria-controls="hero-track">${icon('arrow')}</button>
+    <button class="icon-button hero-prev" type="button" aria-label="Previous featured piece" aria-controls="hero-track">${icon('arrow')}</button>
+    <div class="hero-dots" role="group" aria-label="Choose a featured piece">
+     ${featuredPieces.map((piece,index)=>`<button class="hero-dot" type="button" aria-controls="hero-track" aria-label="Show ${esc(piece.title)}" title="Show ${esc(piece.title)}" ${index?'':'aria-current="true"'}>
+      <span class="hero-dot-mark" aria-hidden="true">${index?'':'<span class="hero-dot-fill"></span>'}</span>
+     </button>`).join('')}
     </div>
+    <button class="icon-button hero-next" type="button" aria-label="Next featured piece" aria-controls="hero-track">${icon('arrow')}</button>
+    <span class="hero-position sr-only" aria-live="off" aria-atomic="true">1 of ${featuredPieces.length}</span>
    </div>
    <div id="hero-track" class="hero-track" data-active="0">
     ${featuredPieces.map((piece,index)=>`<div class="hero-slide" role="group" aria-roledescription="slide" aria-label="${index+1} of ${featuredPieces.length}" ${index?'inert':''}>
@@ -193,10 +198,11 @@
   const carousel=$('.hero-carousel');
   const track=$('.hero-track',carousel);
   const slides=$$('.hero-slide',track);
-  const rotation=$('.hero-rotation',carousel);
+  const dots=$$('.hero-dot',carousel);
+  const fill=$('.hero-dot-fill',carousel);
   const position=$('.hero-position',carousel);
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
-  const progress=$('.hero-progress-fill',carousel).animate(
+  const progress=fill.animate(
    [{transform:'scaleX(0)'},{transform:'scaleX(1)'}],
    {duration:6500,fill:'both'}
   );
@@ -205,11 +211,21 @@
   let active=0,target=null;
   let inView=false,hovering=false,rotating=!motion.matches&&(featuredRotation??true);
 
+  function labelDot(index,current){
+   const action=current?(rotating?'Pause featured pieces':'Play featured pieces'):'Show '+featuredPieces[index].title;
+   dots[index].title=action;
+   dots[index].setAttribute('aria-label',current?`${action}, ${featuredPieces[index].title}`:action);
+   if(current)dots[index].setAttribute('aria-current','true');
+   else dots[index].removeAttribute('aria-current');
+  }
   function setActive(index){
    if(index===active)return;
    slides[active].inert=true;
    slides[index].inert=false;
+   labelDot(active,false);
    active=index;
+   labelDot(active,true);
+   dots[active].firstElementChild.append(fill);
    track.dataset.active=index;
    position.textContent=`${index+1} of ${slides.length}`;
    progress.currentTime=0;
@@ -235,8 +251,7 @@
   }
   progress.onfinish=()=>{if(canRotate()&&progress.playState==='finished')step(1)};
   function updateRotation(){
-   rotation.textContent=rotating?'Pause':'Play';
-   rotation.setAttribute('aria-label',rotating?'Pause featured pieces':'Play featured pieces');
+   labelDot(active,true);
    position.setAttribute('aria-live',rotating?'off':'polite');
    syncRotation();
   }
@@ -255,7 +270,10 @@
   carousel.addEventListener('focusin',event=>{if(event.target.matches(':focus-visible'))toggleRotation(false)});
   carousel.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'){hovering=true;syncRotation()}});
   carousel.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse'){hovering=false;syncRotation()}});
-  rotation.addEventListener('click',()=>toggleRotation(!rotating));
+  dots.forEach((dot,index)=>dot.addEventListener('click',()=>{
+   if(index===active&&target===null)toggleRotation(!rotating);
+   else{toggleRotation(false);show(index,false)}
+  }));
   $('.hero-prev',carousel).addEventListener('click',()=>{toggleRotation(false);step(-1)});
   $('.hero-next',carousel).addEventListener('click',()=>{toggleRotation(false);step(1)});
   function motionChanged(){if(motion.matches)toggleRotation(false)}
